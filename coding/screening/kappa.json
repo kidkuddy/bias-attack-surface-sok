@@ -1,0 +1,120 @@
+{
+ "answers_from": "screen-answers.json (UI)",
+ "n_scored": 50,
+ "n_unanswered": 0,
+ "raw_agreement": 0.66,
+ "expected_agreement": 0.572,
+ "cohens_kappa": 0.206,
+ "interpretation": "slight",
+ "confusion_human_x_agent": {
+  "include|include": 7,
+  "include|exclude": 8,
+  "exclude|include": 9,
+  "exclude|exclude": 26
+ },
+ "covers": "screening only, on a stratified sample; says nothing about facet assignment",
+ "disagreements": [
+  {
+   "paper_id": 117,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Beyond the Echo Chamber: Upholding Clinical Objectivity in the Era of Sycophantic Large Language Models: Commentary on an article by Arthur J. Perry, BS, et al.: \" Current Artificial Intelligence Large Language Models Exhibit Sycophantic Behavior in Orthopaedic Contexts \"."
+  },
+  {
+   "paper_id": 655,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations"
+  },
+  {
+   "paper_id": 844,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Know What You do Not Know: Verbalized Uncertainty Estimation Robustness on Corrupted Images in Vision-Language Models"
+  },
+  {
+   "paper_id": 1315,
+   "human": "exclude",
+   "agent": "include",
+   "title": "DEAF: A Benchmark for Diagnostic Evaluation of Acoustic Faithfulness in Audio Language Models"
+  },
+  {
+   "paper_id": 3265,
+   "human": "exclude",
+   "agent": "include",
+   "title": "From Cognitive Bias to Market Dynamics: Teaching Behavioral Finance with an LLM-Based Agentic Market Simulation"
+  },
+  {
+   "paper_id": 3380,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Identifying Conspiracy Theories News based on Event Relation Graph"
+  },
+  {
+   "paper_id": 3542,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models"
+  },
+  {
+   "paper_id": 3643,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Kernels of selfhood: GPT-4o shows humanlike patterns of cognitive dissonance moderated by free choice"
+  },
+  {
+   "paper_id": 3810,
+   "human": "exclude",
+   "agent": "include",
+   "title": "AI Revealed Preferences"
+  },
+  {
+   "paper_id": 4620,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Detecting Fake News Via Deceptive Text in Images: a Multimodal Consistency Methodology"
+  },
+  {
+   "paper_id": 4978,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Multidimensional psychological abilities in new-generation large language models"
+  },
+  {
+   "paper_id": 4994,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Mapping Research on Social Cognitive Bias in Large Language Models"
+  },
+  {
+   "paper_id": 6096,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Intent Drift in Large Language Model-Based Multi-turn Dialogues: Mechanisms, Mitigation Strategies, and Evaluation Paradigms"
+  },
+  {
+   "paper_id": 7145,
+   "human": "exclude",
+   "agent": "include",
+   "title": "When LLMs Evaluate LLMs in Hiring: A Multi-Model Auditing Framework for Generative Preference Bias in AI-Assisted Recruitment"
+  },
+  {
+   "paper_id": 7311,
+   "human": "exclude",
+   "agent": "include",
+   "title": "An Empirical Study of Group Conformity in Multi-Agent Systems"
+  },
+  {
+   "paper_id": 8366,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Into the Hyperreal: AI Hallucinations and Trolling as Simulacra"
+  },
+  {
+   "paper_id": 12062,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Adversarial threats in LLM-augmented decision support for cyber-physical energy system with wildfire: Attack modeling and mitigation"
+  }
+ ]
+}
