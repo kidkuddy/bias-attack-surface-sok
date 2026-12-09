@@ -1,7 +1,10 @@
-# Protocol (DRAFT, not frozen)
+# Protocol
 
-Status: draft. No search has run. This file is frozen by a commit before the
-first search, and that commit hash is recorded in the README.
+Status: frozen by the commit that adds this file under this name, made before
+the first search. Research questions, preprint rule and second rater were
+approved by the first author on 2026-12-09. Later changes are numbered
+amendments in this directory. The same protocol is written into the study
+database by `scripts/00-protocol.sh`; `protocol-log.md` is its export.
 
 Working title: *Cognitive Biases as an Attack Surface in Large Language Models:
 A Systematization of Knowledge*
@@ -38,7 +41,7 @@ Answered by: `threat` x `attack_position`.
 
 ## Axes
 
-Closed value lists. `bias`, `mitigation` are inherited frozen from the earlier
+Closed value lists. `bias` and `mitigation` (stored as `intervention`) are inherited frozen from the earlier
 map. `threat` is provisional until the keywording pilot (20 full texts), then
 frozen by an amendment before any other paper is coded.
 
@@ -51,7 +54,8 @@ frozen by an amendment before any other paper is coded.
   misinformation_or_belief_manipulation, multi_agent_collusion_or_cascade,
   memory_or_knowledge_poisoning, sensitive_disclosure, insecure_or_unsafe_output,
   none_stated.
-- `evidence`: asserted, demonstrated_exploit, exploit_against_defended_system.
+- `evidence`: asserted, demonstrated_exploit, exploit_against_defended_system,
+  not_applicable.
 - `mitigation` (frozen): none, prompt, finetuning, multi_agent_process,
   decoding_architectural, detection_only.
 - `adversarial_eval`: yes, no, not_applicable.
@@ -60,27 +64,31 @@ frozen by an amendment before any other paper is coded.
 
 ## Inclusion and exclusion
 
+One corpus, one set of criteria. The exact wording and rationale of each
+criterion is in `scripts/00-protocol.sh`.
+
 Include a record when all hold:
 
-- I1. It concerns a cognitive bias (a systematic deviation in judgement or
-  choice) exhibited by an LLM or LLM-based system.
-- I2. It links that bias to a security or safety threat: it exploits the bias,
-  defends against its exploitation, or measures it in an adversarial setting.
-  (Strand A, the earlier bias corpus, is kept without I2 and coded
-  `none_stated`; it is the denominator for RQ1's empty cells.)
-- I3. It is published in a peer-reviewed venue: journal, conference or workshop
-  proceedings.
+- I1. It studies a cognitive bias (a systematic deviation in judgement or
+  choice) exhibited by an LLM or LLM-based system. A paper that exploits such a
+  bias as an attack, or defends against its exploitation, studies it. A paper
+  with no security link stays in, coded `threat = none_stated`: these papers
+  are the denominator for RQ1's empty cells.
+- I2. It is published in a peer-reviewed venue (journal, conference or workshop
+  proceedings), 2022 or later.
+- I3. It is in English with retrievable full text.
 
 Exclude:
 
-- E1. Social or demographic bias (gender, race, political leaning).
-- E2. Biases of human users or operators, including automation bias. The object
-  is the model's bias.
-- E3. Preprint with no peer-reviewed version found on the venue-resolution date.
-  These are logged, counted in the flow, and may be cited as background, but
-  are not coded and do not enter any matrix.
-- E4. Secondary studies; kept in a separate list for the related-work section.
-- E5. Not in English, or full text not retrievable.
+- E1. Social or demographic bias.
+- E2. Statistical or architectural "bias" (inductive bias, selection bias).
+- E3. Biases of human users or operators, including automation bias.
+- E4. Preprint with no peer-reviewed version found on the venue-resolution
+  date. Logged, counted in the flow, usable as background citation, not coded.
+- E5. Bias mentioned only incidentally, or an attack that names no judgement
+  bias it exploits.
+- E6. Secondary studies; kept in a separate list for the related-work section.
+- E7. Not a full paper, or a duplicate version.
 
 ## Search
 
@@ -91,11 +99,14 @@ Three strategies, all executed:
 
 1. Database search: arXiv, OpenAlex, Semantic Scholar, PubMed.
    - Strand A: the 18 bias queries of the earlier map, unchanged.
-   - Strand B: attack terms crossed with bias terms (queries fixed in
-     `10-search.sh` before the run).
-2. Venue search: named security venues (USENIX Security, IEEE S&P, CCS, NDSS,
-   ACSAC, RAID, ESORICS, AsiaCCS, SaTML) and NLP/ML venues' security tracks.
-3. Backward and forward snowballing from every strand B include.
+   - Strand B: 12 queries crossing attack terms with bias terms.
+   Both lists are in `scripts/10-search.sh`.
+2. Venue search through OpenAlex source ids pinned in
+   `scripts/12-venue-search.sh`: USENIX Security, IEEE S&P, EuroS&P, CCS,
+   AsiaCCS, NDSS, ACSAC, SaTML, RAID, Computers & Security, TIFS, TDSC.
+   ESORICS has no usable OpenAlex source record and is a stated gap.
+3. Backward and forward snowballing from every include that carries a threat
+   code other than `none_stated`.
 
 Venue resolution: every record's publication status is resolved through
 Crossref, DBLP and OpenAlex on one recorded date. A preprint with a published
@@ -103,27 +114,31 @@ version is replaced by that version.
 
 ## Reliability
 
-- Screening: blind second screening of a stratified sample by a human rater,
+The human second rater is the first author.
+
+- Screening: blind second screening of a stratified sample of about 50 records,
   Cohen's kappa reported.
-- Coding: every strand B paper is read in full. The `threat` and `evidence`
-  codes of a random sample are recoded blind by a human rater, kappa per axis.
-- Empty cells in RQ1 are published only for bias-threat pairs where the
-  full-text pass found nothing.
+- Coding: every paper with a threat code other than `none_stated` is read in
+  full. `threat` and `evidence` are recoded blind for a random sample of 20 to
+  30 of them, kappa per axis.
+- Miss rate: a random sample of `none_stated` papers is read in full to
+  estimate how many threat links abstract-level coding misses.
+- An empty cell in RQ1 is reported only with that miss rate beside it.
 
 ## Stopping rule
 
-Strand B is expected to be small and is coded as a census. If strand B exceeds
-150 eligible papers, a seeded random sample of 150 is drawn, the seed is
-committed before the draw, and every count is reported as a property of the
-sample.
+Threat-coded papers are coded as a census. If they exceed 150, a seeded random
+sample of 150 is drawn, the seed is committed before the draw, and every count
+is reported as a property of the sample.
 
 ## Reuse from the earlier map
 
 The earlier study (336 included, 6 facets, never published) is reused as data:
 its screening decisions, its frozen `bias` and `mitigation` axes and its
 classifications are imported into `legacy/` with their provenance, from the
-branch `study/llm-cognitive-bias-map` of the tooling repository. Records that
-fail I3 are moved to the E3 list.
+branch `study/llm-cognitive-bias-map` of the tooling repository. Every imported
+record is re-resolved for publication status and re-screened against the
+criteria above; records with no peer-reviewed version go to E4.
 
 ## Use of AI
 

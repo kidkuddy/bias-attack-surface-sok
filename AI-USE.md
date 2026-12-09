@@ -21,7 +21,7 @@ a resolved DOI or venue entry.
 
 | Date | Stage | Model | Notes |
 |---|---|---|---|
-| 2026-12-09 | Protocol draft, repository scaffold | Claude Fable 5.2 (Claude Code) | Draft only; not frozen |
+| 2026-12-09 | Protocol, search scripts, repository scaffold | Claude Fable 5.2 (Claude Code) | Research questions, preprint rule and second rater approved by the first author before the freeze |
 
 ## Text for the paper
 
