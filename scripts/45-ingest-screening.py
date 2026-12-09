@@ -6,7 +6,7 @@ Nothing is written unless every batch that has a decision file passes:
   - decision is include or exclude; criteria are known labels;
   - an exclude cites exactly one criterion; the reason is a real sentence.
 
-Writes coding/screening/screening-includes.json (with the threat signal) and
+Writes coding/screening/screening-includes.json (with security_kind and bias_named) and
 coding/screening/screening-summary.json. Idempotent: a paper already decided by
 this reviewer is skipped.
 
@@ -19,7 +19,7 @@ S = os.path.join(ROOT, "coding", "screening")
 os.environ["PHD_ENV"] = os.path.join(ROOT, "phd.env")
 os.environ["EPT_DATA"] = os.path.join(ROOT, "data")
 TOPIC = dict(l.strip().split("=", 1) for l in open(os.path.join(ROOT, "scripts", "ids.env")))["TOPIC_ID"]
-REVIEWER = "agent:screener"
+REVIEWER = "agent:screener-v3"   # round 1 (guide v1-v2) is in the database as agent:screener
 
 crit = json.loads(subprocess.run(["phd", "criterion", "list", "-topic-id", TOPIC], capture_output=True, text=True).stdout)["criteria"]
 LABEL = {c["text"].split(":")[0]: c["id"] for c in crit if c.get("stage") == "screening"}
@@ -50,8 +50,11 @@ for bf in sorted(glob.glob(os.path.join(S, "batches", "screen-*.json"))):
             problems.append("%s/%s: an exclude cites one criterion, got %r" % (name, pid, cs))
         if len((d.get("reason") or "").split()) < 6:
             problems.append("%s/%s: reason too short" % (name, pid))
-        if not isinstance(d.get("threat_signal"), bool):
-            problems.append("%s/%s: threat_signal not boolean" % (name, pid))
+        if not isinstance(d.get("bias_named"), bool):
+            problems.append("%s/%s: bias_named not boolean" % (name, pid))
+        kinds = ("attack_on_llm", "llm_misuse", "llm_for_security")
+        if (d.get("decision") == "include") != (d.get("security_kind") in kinds):
+            problems.append("%s/%s: security_kind %r on a %s" % (name, pid, d.get("security_kind"), d.get("decision")))
         decisions.append(dict(d, batch=name))
 
 print("%d decision files, %d batches without one, %d decisions, %d problems"
@@ -80,7 +83,9 @@ inc = [d for d in decisions if d["decision"] == "include"]
 exc = collections.Counter(d["criteria"][0] for d in decisions if d["decision"] == "exclude")
 summary = {"screened": len(decisions), "included": len(inc), "excluded": len(decisions) - len(inc),
            "excluded_by_criterion": dict(exc.most_common()),
-           "threat_signal": sum(1 for d in inc if d["threat_signal"]),
+           "bias_named": sum(1 for d in inc if d["bias_named"]),
+           "by_security_kind": dict(collections.Counter(d["security_kind"] for d in inc).most_common()),
+           "bias_named_by_kind": dict(collections.Counter(d["security_kind"] for d in inc if d["bias_named"]).most_common()),
            "low_confidence": sum(1 for d in decisions if d.get("confidence") == "low"),
            "batches_missing": missing, "written_to_db_this_run": written}
 json.dump(inc, open(os.path.join(S, "screening-includes.json"), "w"), indent=1)

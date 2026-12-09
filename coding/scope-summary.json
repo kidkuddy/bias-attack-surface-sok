@@ -1,19 +1,20 @@
 {
  "records_in_database": 9398,
- "dropped_by_scope_filter": 3799,
- "passed_scope_filter": 5599,
- "duplicates_collapsed": 1014,
- "duplicate_groups": 909,
- "entering_next_stage": 4585,
- "no_abstract": 114,
+ "dropped_by_scope_filter": 4418,
+ "passed_scope_filter": 4980,
+ "duplicates_collapsed": 581,
+ "duplicate_groups": 536,
+ "entering_next_stage": 4399,
+ "no_abstract": 120,
  "by_branch": {
-  "named": 3534,
-  "generic": 602,
-  "attack": 221,
-  "generic+named": 195,
-  "attack+named": 16,
-  "attack+generic": 12,
-  "attack+generic+named": 5
+  "security": 2375,
+  "named": 1310,
+  "psych": 250,
+  "generic": 170,
+  "named+psych": 156,
+  "generic+psych": 54,
+  "generic+named": 49,
+  "generic+named+psych": 35
  },
- "attack_branch_only": 221
+ "security_term_only": 2375
 }

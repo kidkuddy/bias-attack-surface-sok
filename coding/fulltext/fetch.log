@@ -163,3 +163,22 @@
 [161/180] 3683  ok (arxiv-title)
 [162/180] 3816  FAILED  error: paper has no pdf_url
 [163/180] 4065  FAILED  error: paper has no pdf_url
+[164/180] 4238  FAILED  error: download: download 403
+[165/180] 4253  ok (direct)
+[166/180] 4347  FAILED  error: download: download: Get "https://vestnik.pstu.ru/get/
+[167/180] 4496  FAILED  error: paper has no pdf_url
+[168/180] 4809  ok (direct)
+[169/180] 5020  ok (direct)
+[170/180] 5083  ok (direct)
+[171/180] 5123  FAILED  error: paper has no pdf_url
+[172/180] 5164  ok (direct)
+[173/180] 5517  ok (direct)
+[174/180] 6696  ok (direct)
+[175/180] 6734  ok (direct)
+[176/180] 6809  ok (direct)
+[177/180] 6848  ok (direct)
+[178/180] 7038  FAILED  error: paper has no pdf_url
+[179/180] 8006  ok (direct)
+[180/180] 9019  FAILED  error: download: download 403
+
+sought 180   retrieved 107   not retrieved 73

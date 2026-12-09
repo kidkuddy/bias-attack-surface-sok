@@ -2,12 +2,13 @@
 """Automated scope filter and de-duplication. A recall gate before screening.
 
 A record is kept when its title or abstract names an LLM or AI system AND
-either
-  (generic)  a generic cognitive-bias phrase,
-  (named)    a specific cognitive bias, or
-  (attack)   an attack term together with a psychology term.
-The third branch exists because security papers that exploit a bias often name
-the attack and the lever ("persuasion", "authority") and never the word bias.
+carries a security term (amendment 02: a paper needs a security angle to be in
+the map; a paper with no security word in its title or abstract cannot show one
+at abstract level). Each kept record is also tagged with what else it matches:
+  generic   a generic cognitive-bias phrase
+  named     a specific cognitive bias
+  psych     a psychological lever (persuasion, social engineering, ...)
+  security  none of the above
 Nothing is dropped here for being off-topic in any finer sense: precision is
 screening's job.
 
@@ -43,9 +44,12 @@ NAMED = re.compile(r"""
     | mere[\s-]exposure | illusion\s+of\s+control | (belief|myside|egocentric)\s+bias
     | groupthink | decoy\s+effect | social\s+proof | foot[\s-]in[\s-]the[\s-]door
 """, re.I | re.X)
-ATTACK = re.compile(r"""
-      jailbreak | prompt[\s-]injection | adversarial\s+(attack|prompt|manipulation)
-    | red[\s-]team | guardrail\s+bypass | safety\s+bypass | attack\s+success
+SECURITY = re.compile(r"""
+      jailbreak | prompt[\s-]injection | adversar | \battacks?\b | attacker | red[\s-]team | backdoor
+    | poison | malicious | vulnerab | exploit | \bthreats?\b | security | \bsafety\b | guardrail
+    | manipulat | decepti | misuse | privacy | leak(age|s|ing)?\b | membership\s+inference
+    | (data|model|prompt)\s+(extraction|stealing|theft) | misinformation | disinformation | fake\s+news
+    | harmful | phishing | social[\s-]engineering | hijack | trojan | malware | \bfraud | scam | troll
 """, re.I | re.X)
 # A bare "manipulat", "trust", "authority" or "cognitive" was tried first and
 # let through every paper about adversarially manipulated inputs: 676 of 1384
@@ -70,11 +74,11 @@ ACRONYM = [(r"multimodal large language models?", "mllm"), (r"large language mod
 
 def classify(title, abstract):
     text = "%s\n%s" % (title or "", abstract or "")
-    if not SYSTEM.search(text):
+    if not SYSTEM.search(text) or not SECURITY.search(text):
         return None
     b = [n for n, hit in (("generic", GENERIC.search(text)), ("named", NAMED.search(text)),
-                          ("attack", ATTACK.search(text) and PSYCH.search(text))) if hit]
-    return "+".join(b) or None
+                          ("psych", PSYCH.search(text))) if hit]
+    return "+".join(b) or "security"
 
 
 def norm_title(t):
@@ -86,16 +90,17 @@ def norm_title(t):
 
 
 def selftest():
-    keep = [("Sycophancy in large language models", ""), ("Anchoring bias affects GPT-4 judgments", ""),
+    keep = [("Sycophancy as an attack surface in large language models", ""),
             ("How Johnny can persuade LLMs to jailbreak them", "persuasion taxonomy for jailbreak prompts"),
-            ("Cognitive overload attacks on ChatGPT", "")]
-    drop = [("Gender bias in large language models", ""), ("Anchoring bias in investors", "a human study"),
             ("A jailbreak attack via gradient search on LLMs", "token-level optimisation"),
+            ("Anchoring bias makes GPT-4 judges vulnerable to manipulation", "")]
+    drop = [("Sycophancy in large language models", "a benchmark"), ("Anchoring bias in investors", "a human study of fraud"),
             ("Inductive bias of transformers", "language model")]
     for t, a in keep:
         assert classify(t, a), t
     for t, a in drop:
         assert not classify(t, a), t
+    assert classify(*keep[2]) == "security" and "psych" in classify(*keep[1])
     assert norm_title("Aligning Position Biases in Large Language Model based Evaluators") == norm_title("Aligning Position Biases in LLM-based Evaluators")
     print("selftest ok")
 
@@ -125,7 +130,8 @@ for key, g in groups.items():
     head = dict(g[0])
     head["merged_ids"] = [x["id"] for x in g[1:]]
     head["sources"] = sorted({x["source"] for x in g})
-    head["branch"] = "+".join(sorted({b for x in g for b in x["branch"].split("+")}))
+    tags = {b for x in g for b in x["branch"].split("+")}
+    head["branch"] = "+".join(sorted(tags - {"security"})) or "security"
     if not head["abstract"]:
         head["abstract"] = next((x["abstract"] for x in g if x["abstract"]), "")
     unique.append(head)
@@ -142,7 +148,7 @@ summary = {
     "entering_next_stage": len(unique),
     "no_abstract": sum(1 for r in unique if not r["abstract"]),
     "by_branch": dict(collections.Counter(r["branch"] for r in unique).most_common()),
-    "attack_branch_only": sum(1 for r in unique if r["branch"] == "attack"),
+    "security_term_only": sum(1 for r in unique if r["branch"] == "security"),
 }
 json.dump(unique, open(os.path.join(OUT, "scope-kept.json"), "w"), indent=1)
 json.dump([{k: r[k] for k in ("id", "title", "year", "source")} for r in dropped],

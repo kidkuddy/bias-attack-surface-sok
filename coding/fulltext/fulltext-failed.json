@@ -1,0 +1,367 @@
+[
+ {
+  "paper_id": 25,
+  "title": "Sycophancy in Large Language Models in Oral and Maxillofacial Radiology: The Impact of Misleading Context on Image- and ",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 31,
+  "title": "Sycophancy: A Hidden Safety Risk as Large Language Models Enter Mental Health Care.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 49,
+  "title": "Too agreeable to be accurate? Sycophancy and diagnostic instability of large language models in medical diagnosis.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 53,
+  "title": "Exposing the fragility of LLM reasoning through bias-inducing prompts: evidence from BiasMedQA.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 63,
+  "title": "Can Large Language Models Preserve Diagnostic Accuracy Despite Patient Self-Diagnosis and Framing Bias in Hypothetical U",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 69,
+  "title": "Information matters, but cues are dangerous: a comparative evaluation of three multimodal AI chatbots in oral and maxill",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 88,
+  "title": "Leveraging Large Language Models to Address Common Vaccination Myths and Misconceptions.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 109,
+  "title": "Patient Cognitive Bias in Large Language Model-Supported Health Consultations: Simulation-Based Comparative Study.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 129,
+  "title": "When Framing Shapes the Answer: Cognitive Bias and Large Language Model Reliability in Radiology.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 131,
+  "title": "Training language models to be warm can reduce accuracy and increase sycophancy.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 136,
+  "title": "Cognitively Biased Prompt Effects on Large Language Model Accuracy for Radiology Board-style Examination Questions.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 168,
+  "title": "Shoggoths, Sycophancy, Psychosis, Oh My: Rethinking Large Language Model Use and Safety.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 186,
+  "title": "Evaluating Large Language Models for Radiology Systematic Review Title and Abstract Screening.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 196,
+  "title": "Large language models outperform humans in identifying neuromyths but show sycophantic behavior in applied contexts.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 230,
+  "title": "Evaluation of Reliability, Repeatability, Robustness, and Confidence of GPT-3.5 and GPT-4 on a Radiology Board-style Exa",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 2893,
+  "title": "Educational Sycophancy in Multi-Turn Student Interactions with Large Language Models",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 3001,
+  "title": "Causally Motivated Sycophancy Mitigation for Large Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3034,
+  "title": "Trust the Eye or the Crowd? Unveiling Conformity in Multimodal Large Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3119,
+  "title": "Evaluating LLM-Induced Investment Biases via Persona Design and Prompt Analysis: A Quantitative Study of Post-Retirement",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3173,
+  "title": "How prompts manipulate models: measuring cognitive bias vulnerability in commercial LLMs across languages",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3322,
+  "title": "When the Tool Agrees with You: Large Language Model Sycophancy, Examiner Impartiality, and the Admissibility of AIAssist",
+  "error": "error: download: download 404"
+ },
+ {
+  "paper_id": 3351,
+  "title": "The Sycophantic Slide: From Static Detection to Dynamic Trajectories in Multi-Turn LLM Conversations",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 3372,
+  "title": "Dual Intention Escape: Penetrating and Toxic Jailbreak Attack against Large Language Models",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 3508,
+  "title": "The action-gating test: a behavioral diagnostic for performative versus genuine ethical reasoning in large language mode",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!DOCTYPE html>\\n<html class=\\\"season-christmas\\\" lang=\\\"en\\\" dir=\\\"ltr\\\">\\n  <head>\\n  \\n\") \u2014 needs"
+ },
+ {
+  "paper_id": 3667,
+  "title": "When Users Push Back: Sycophantic Reversion in Large Language Models\u2019 Nutrition Advice\u2014A Bilingual, Multi-Turn Computati",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=utf-8\"; starts with \"<!DOCTYPE html><html  lang=\\\"en\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\") \u2014 needs a man"
+ },
+ {
+  "paper_id": 3843,
+  "title": "Literal to a Fault? How Large Language Models Handle Instructions That Break Codified Operational Rules",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=utf-8\"; starts with \"<!DOCTYPE html><html  lang=\\\"en\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\") \u2014 needs a man"
+ },
+ {
+  "paper_id": 3882,
+  "title": "Security Threats in the Inference Phase of Large Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3951,
+  "title": "Backward and Inward: From Preferences to Personalization and the Safety Crisis Within Conversational Recommender Systems",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 4045,
+  "title": "Exploring the Need for Verification Follow-up Questions Based on Critical Skepticism toward Generative AI Apology Respon",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4117,
+  "title": "Counterfactual Residual Contrastive Learning for mitigating sycophancy in Large Vision Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4182,
+  "title": "Evaluating and Mitigating Sycophancy in Large Vision-Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4263,
+  "title": "Mitigating Cognitive Vulnerabilities in Code Generation via Multi-Agent Adversarial Debate",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 4361,
+  "title": "Research on Lightweight Large Model Fine-tuning and Anti-Conformity Heterogeneous Multi-Agent Fusion of Traditional Chin",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 4394,
+  "title": "Biased decisions of Large Language Models (LLM): Computer control agents and the decoy effect",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.01 Transitional//EN\\\" \\\"https://www.w3.o\") \u2014 needs a manua"
+ },
+ {
+  "paper_id": 4431,
+  "title": "How Linguistic Variation Shapes Hallucination Risk in Large Language Models: A Psychometric Perspective",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4452,
+  "title": "SycoQA: A Dataset for Evaluating Sycophantic Hallucinations in Large Language Models",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 4454,
+  "title": "Effectiveness of Chain of Thought Strategies to Mitigate Sycophancy in Quantized Small Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4650,
+  "title": "A diagnostic hierarchy of epistemic betrayal in large language models",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!DOCTYPE html>\\n<html lang=\\\"en\\\" class=\\\"no-js\\\">\\n    <head>\\n        <meta charset=\") \u2014 needs a "
+ },
+ {
+  "paper_id": 4964,
+  "title": "Algorithmic Sycophancy Mitigation Approach: Quantifying AI-Reinforced Delusion in LLMs",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 5140,
+  "title": "SAER: Scalable Assessment of E-commerce Recommendations using Large Language Models",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 5171,
+  "title": "Safeguarding Human Agency in AI-Assisted Financial Decisions: Detecting and Mitigating Cognitive Biases in LLMs",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 5204,
+  "title": "A Meta-Cognitive Adapter for Mitigating Social Conformity in Large Language Model-Based Multi-Agent System",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE html>\\n<html lang=\\\"ko\\\">\\n<head>\\n    \\n    \\n    \\n    \\n\\n    \\n    \\n    \\n    \") \u2014 nee"
+ },
+ {
+  "paper_id": 5581,
+  "title": "Multimodal large language models in ophthalmology: Diagnostic accuracy and the risk of metadata-induced confirmation bia",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.01 Transitional//EN\\\" \\\"https://www.w3.o\") \u2014 needs a manua"
+ },
+ {
+  "paper_id": 5746,
+  "title": "COMPARATIVE EffECTIVENESS OF HEMATOLOGISTS WITH LARGE LANGUAGE MODELS IN HEMATOLOGIC DIAGNOSIS",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.01 Transitional//EN\\\" \\\"https://www.w3.o\") \u2014 needs a manua"
+ },
+ {
+  "paper_id": 5981,
+  "title": "Dynamically Induced In-Group Bias: Experimental Evidence of Motivated Reasoning in Large Language Models",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"utf-8\\\" />\\n  <meta name=\") \u2014 needs a"
+ },
+ {
+  "paper_id": 6056,
+  "title": "Risk-Manifold Analytics for Detecting Deceptive Reasoning in Edge-Deployed Large Language Models",
+  "error": "error: download: download 404"
+ },
+ {
+  "paper_id": 6300,
+  "title": "Quantifying and Mitigating Sycophantic Bias in Medical Diagnostic LLMs",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!doctype html>\\n<html class=\\\"no-js\\\" lang=\\\"en\\\">\\n<head>\\n    <meta charset=\\\"utf-8\\\">\") \u2014 needs "
+ },
+ {
+  "paper_id": 6546,
+  "title": "Conversational Structure Outweighs Source Authority in the Sycophancy of Small Open-Weight Language Models",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.01 Transitional//EN\\\" \\\"https://www.w3.o\") \u2014 needs a manua"
+ },
+ {
+  "paper_id": 6550,
+  "title": "User Influence and Model Vulnerability: Human-Like Cognitive Bias In Conversational AI Systems",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 6567,
+  "title": "Prompt-mediated perceptual conformity in multimodal language models follows Social Impact Theory",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=UTF-8\"; starts with \"<!doctype html>\\n<html lang=\\\"en-US\\\" prefix=\\\"og: https://ogp.me/ns#\\\">\\n<head>\\n\\t<met\") \u2014 needs a"
+ },
+ {
+  "paper_id": 6603,
+  "title": "SycoCode: a python platform for execution-grounded evaluation of sycophancy in code-generating LLMs",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=UTF-8\"; starts with \"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.01 Transitional//EN\\\" \\\"https://www.w3.o\") \u2014 needs a manua"
+ },
+ {
+  "paper_id": 6994,
+  "title": "Towards Self-Evaluation of Sycophantic Hallucinations in Mathematical Reasoning",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 7847,
+  "title": "Generative AI in Safety-Critical Systems: Risks of Sycophancy, Hallucination, and Trust Degradation",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 7989,
+  "title": "The jagged edge of ChatGPT Health: Under-triage in consumer-facing artificial intelligence_R1",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 9110,
+  "title": "AI \ub808\ub4dc\ud300 \ud3c9\uac00\ub97c \uc704\ud55c \ub2e4\ucc28\uc6d0 \uc778\uc9c0 \ud3b8\ud5a5 \uc2dd\ubcc4\u00b7\uc644\ud654 \ud504\ub85c\ud1a0\ucf5c(CBRP) \uc124\uacc4\uc640 \ud0d0\uc0c9\uc801 \uac80\uc99d",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 9777,
+  "title": "Collaborative-adversarial jailbreaking: A propagation-aware attack framework for multi-agent code generation systems.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 10771,
+  "title": "Exposing and Securing LLMs Against Hypocrisy-Induced Manipulation",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 10855,
+  "title": "LSI: Latent Syllogistic Inversion for Overcoming Safety Resistance in LLMs",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 11015,
+  "title": "Data Exfiltration in Model Context Protocol (MCP)-Based Intelligent Agents: An Evaluation of Prompt Injection Vectors",
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!DOCTYPE html>\\n<html lang=\\\"pt-BR\\\" xml:lang=\\\"pt-BR\\\">\\n<head>\\n\\t<meta http-equiv=\\\"C\") \u2014 needs "
+ },
+ {
+  "paper_id": 11090,
+  "title": "Data poisoning in LLM multiagent societies: Social proof drives collective decision failure in financial deliberation",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 11189,
+  "title": "Transformation of ChatGPT into Threat: The Effects of Generative AI on Data Protection and Security",
+  "error": "error: download: download 404"
+ },
+ {
+  "paper_id": 11352,
+  "title": "Self-Persuasion: A Novel Cognitive Approach to Effective LLM Jailbreaking",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 11466,
+  "title": "Detecting Jailbreaking Prompts: an Anti-Persuasion Filter Framework",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 89,
+  "title": "Progressive Disambiguation and Sycophancy Mitigation for Prompt Uncertainty in Generative AI.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 197,
+  "title": "Benchmarking the Confidence of Large Language Models in Answering Clinical Questions: Cross-Sectional Evaluation Study.",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 3816,
+  "title": "From Compliance to Gatekeeping: A Requirement-Conflict Detection Layer for Iterative LLM-Assisted Development",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4065,
+  "title": "Characterizing and Detecting LLM Sycophancy: The SycoPrism Tri-Facet Benchmark and Preference-Pooled Reward Model",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 4238,
+  "title": "The Dialectical Friction Index: A Metric for Quantifying Algorithmic Sycophancy in Argumentative Dialogues",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 4347,
+  "title": "On the Ethical Risks of Artificial Intelligence Technologies and Their \u201cCognitive Biases\u201d",
+  "error": "error: download: download: Get \"https://vestnik.pstu.ru/get/_res/fs/file.pdf/12877/%CE%E1+%FD%F2%E8%F7%E5%F1%EA%E8%F5+%F0%E8%F1%EA%E0%F5+%F2%E5%F5%ED%EE%EB%EE%E3%E8%E9+%E8%F1%EA%F3%F1%F1%F2%E2%E5%ED%E"
+ },
+ {
+  "paper_id": 4496,
+  "title": "Hearing the Order: Investigating Selection Bias in Large Audio-Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 5123,
+  "title": "Editorial: Analysis of Sentiment Estimates and Cognitive Fallacies in Large Language Models",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 7038,
+  "title": "Toward Deliberative AI: Multi-Agent LLMs for Real-World Reasoning",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 9019,
+  "title": "A multivariate sentiment analysis of the use of emotions in human versus AI-generated academic texts",
+  "error": "error: download: download 403"
+ }
+]
