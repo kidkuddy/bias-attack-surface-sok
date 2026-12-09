@@ -21,10 +21,6 @@ HERE = ROOT / "coding" / "fulltext"
 HERE.mkdir(parents=True, exist_ok=True)
 os.environ["PHD_ENV"] = str(ROOT / "phd.env")
 os.environ["EPT_DATA"] = str(ROOT / "data")
-    if _line.startswith("export "):
-        _k, _, _v = _line[len("export "):].partition("=")
-        os.environ[_k] = os.path.expandvars(_v.strip().strip('"'))
-IDS = dict(l.strip().split("=") for l in (HERE / "ids.env").read_text().splitlines() if "=" in l)
 
 
 def has_pages(pid):
