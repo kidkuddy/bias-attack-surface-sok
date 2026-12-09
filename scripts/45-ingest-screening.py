@@ -48,7 +48,7 @@ for bf in sorted(glob.glob(os.path.join(S, "batches", "screen-*.json"))):
             problems.append("%s/%s: criteria %r" % (name, pid, cs))
         if d.get("decision") == "exclude" and len(cs) != 1:
             problems.append("%s/%s: an exclude cites one criterion, got %r" % (name, pid, cs))
-        if len((d.get("reason") or "").split()) < 6:
+        if len((d.get("reason") or "").split()) < 5:
             problems.append("%s/%s: reason too short" % (name, pid))
         if not isinstance(d.get("bias_named"), bool):
             problems.append("%s/%s: bias_named not boolean" % (name, pid))

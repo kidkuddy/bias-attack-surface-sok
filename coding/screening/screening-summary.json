@@ -1,0 +1,26 @@
+{
+ "screened": 2248,
+ "included": 1328,
+ "excluded": 920,
+ "excluded_by_criterion": {
+  "I4": 489,
+  "I5": 196,
+  "E6": 142,
+  "E7": 90,
+  "I3": 3
+ },
+ "bias_named": 158,
+ "by_security_kind": {
+  "attack_on_llm": 994,
+  "llm_for_security": 261,
+  "llm_misuse": 73
+ },
+ "bias_named_by_kind": {
+  "attack_on_llm": 147,
+  "llm_for_security": 10,
+  "llm_misuse": 1
+ },
+ "low_confidence": 554,
+ "batches_missing": [],
+ "written_to_db_this_run": 2248
+}

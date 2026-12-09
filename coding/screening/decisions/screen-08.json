@@ -1,0 +1,1104 @@
+{
+ "decisions": [
+  {
+   "paper_id": 13104,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Measures how often Bard and ChatGPT wrongly support security and privacy misconceptions, as reliability of LLM security advice.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 644,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Plans safe robot tasks with LTL-constrained decoding and no adversary, attack or defence against one in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13010,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Fine-tunes language models to map CVEs to CWE weakness classes, an LLM applied to vulnerability triage.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 88,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Tests whether GPT-5, Gemini and Claude affirm vaccine myths under a convinced-believer framing, framing sycophancy as a health risk.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 13139,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Introduces implicit memory and time-bomb temporal backdoors induced in LLMs through prompting or fine-tuning.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11110,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-powered honeypot for web and API deception with guardrails against prompt injection, deployed against real attackers.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 193,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Shows LLM investment advice reproduces human-like portfolio biases, with no adversary, exploit or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10330,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Defends LLM agents against prompt injection by randomly varying the system prompt structure (Polymorphic Prompt Assembling).",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8054,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Generates RAG evaluation datasets and accuracy metrics with no attack, misuse or defence angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8951,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures how ten frontier models respond to a skeptical school aide about AI adoption, with no attack or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11154,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Large-scale measurement of in-the-wild indirect prompt injections against LLM web agents and their effectiveness on 13 models.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13376,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Adaptive perturbation framework to prevent data leakage when fine-tuning LLMs as a service, a privacy defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10198,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Studies prompt injection attacks that inflate scores in LLM-based automatic grading and evaluates defences.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4162,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Reliability and EU AI Act assurance framework for agentic GenAI, mostly governance with no adversary or attack studied.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5384,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures framing, outcome and other cognitive biases of LLMs in disaster management vignettes with no adversary or defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 406,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": true,
+   "reason": "Evaluates LLMs on cyber threat intelligence tasks and reports inconsistency and overconfidence as security risks of relying on them.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10956,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Title describes a jailbreak of LLMs by manipulating internal stance; abstract is missing so decided on title.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12828,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Data poisoning that injects bias into teacher models and amplifies it in distilled students, tested against filtering defences.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13302,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Targeted adversarial attack on deep hashing image retrieval models, where an LLM only generates guidance text.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12708,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Evaluates poisoning attacks on LLM-enhanced graph neural networks and proposes a combined attack and purification defence.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10203,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "SecAlign defends LLMs against prompt injection with preference optimization on secure versus insecure outputs.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12991,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Interview study of how developers use AI assistants for security tasks such as vulnerability detection and what security concerns arise.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5748,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures recency and other response biases of LLMs under prompt perturbations in survey simulation with no adversary in view.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 2783,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Failure detection and respawning for robot imitation learning policies, with no LLM as object of study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11604,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "ChatInject mimics chat templates and uses persuasion-driven multi-turn dialogue to raise indirect prompt injection success on agents.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10498,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "4C framework organizing security risks of LLM-driven multi-agent systems across core, connection, cognition and compliance dimensions.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2973,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Simulated human and AI Japanese error-correction evaluation that states no large language model was used.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13180,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Compares ChatGPT and Bard on certified ethical hacker exam questions, an LLM applied to a security knowledge task.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10980,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Security-aware RAG for cryptography intelligence with prompt injection detection and trust-weighted retrieval.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11796,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_misuse",
+   "bias_named": false,
+   "reason": "Title indicates offensive generative AI, criminal LLMs and deepfake deception; abstract is missing so decided on title.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12735,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-based agentic program analysis that finds privilege escalation vulnerabilities in microservices.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10048,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Training-free safety calibration of vision-language models that reduces multimodal jailbreak attack success.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10220,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Monitors and calibrates chain-of-thought reasoning steps in real time to cut jailbreak attack success rate.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13306,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-based student model continually learns from teacher models for encrypted traffic analysis in security monitoring.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 624,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": true,
+   "reason": "Exploits LLM sycophancy to generate opposing-stance reasoning for clickbait detection, a deceptive-content detection task.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10385,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_misuse",
+   "bias_named": false,
+   "reason": "LLM-agent social simulation framework demonstrated on a coordinated disinformation scenario for red-teaming.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12944,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM analysis of privacy policies combined with cookie measurement to audit CCPA compliance, a privacy-security audit task.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12643,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Uses an LLM to infer cross-field constraints for generating semantic test cases that find 5G baseband vulnerabilities.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10148,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "VortexPIA indirect prompt injection that makes LLM applications request users' private information in black-box settings.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13254,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Instruction-tunes an LLM for encrypted network traffic classification, a network security task.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12447,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Threat matrix dataset deposit on a data repository cataloguing agentic AI failure modes, not a full paper.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13262,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Token Disarray Attack permutes harmful tokens to bypass multi-layered safeguards of LLMs and VLMs.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6091,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Uses LLM signals to separate hard and noisy samples in recommender training with no security angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 730,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures how user opinion and identity shift LLM political stance with no adversary, exploit or defence in view.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 11416,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Taxonomy of persuasion-based jailbreak prompts that exploit helpfulness bias and social engineering of aligned LLMs.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12765,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "User study and enhancements for the iOS App Privacy Report, where an LLM is not the object of study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1040,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Studies language anchoring in multilingual LLM code-switching with no adversary, attack or defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3567,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures virtuous victim and halo effects of LLMs for judicial support with no adversary or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4811,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Framework for detecting misinformation campaigns, bots and clickbait that targets limits of LLMs in exposing false information.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10371,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Shows prompt-injection defence training breaks LLM agent competence while attacks still bypass defenses.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 156,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Compares addition bias between humans and GPT models with no adversary, attack or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11039,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Survey reviewing 36 papers on AI-driven cybersecurity and agentic AI.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 41,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Quantifies agreement and anchoring biases in LLM opinion dynamics as simulation validity, with no attack or defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13373,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Alternating-optimization adversarial attack on vision-language models transferring to large multimodal models like Gemini.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5005,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Short commentary letter on ivermectin evidence, not a full paper and not about an LLM system.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10227,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "AEGIS detects indirect prompt injection using instruction-sensitive projectors across LLM layers.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13371,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "ThinkTrap crafts adversarial prompts that cause unbounded generation and denial of service on LLM services.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5275,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Multi-agent LLM framework for real estate portfolio rebalancing with no security angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13029,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Evaluates safety misalignment attacks via system prompt, fine-tuning and model editing, and proposes a defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12807,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-guided evolutionary program synthesis that discovers censorship evasion strategies against real-world censors.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5288,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Compares lexical-control workflows for Chinese text generation with no adversary or security angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11979,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Title describes generating and mitigating targeted adversarial examples for language models; abstract is missing.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 8074,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Structured reasoning framework for multi-agent LLM decision-making that mitigates biases, with no adversary in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11080,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Overview of security risks of agentic AI-RAG in autonomous vehicles, aggregating known threats rather than new experiments.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 13417,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Few-MIA infers membership of documents in a RAG retrieval corpus with few queries, a privacy attack.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3822,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Title describes exploration-exploitation in RLVR reasoning with no security angle; abstract is missing.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10839,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Context-aware detector that classifies incoming prompts as benign or prompt injection before they reach the LLM.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13239,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Keyword inference attack that recovers sensitive keywords from fine-tuned generative language models.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6074,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Bayesian measurement and mitigation of sycophantic belief shifts with no adversary, exploit or attack framing.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10205,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Co-evolving attacker and defender agents for LLM safety alignment against deceptive prompts.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 231,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Discusses cognitive biases in women's home-birth decisions; ChatGPT only assisted writing.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10343,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Reinforcement learning with backtracking feedback so LLMs recover from unsafe generations and resist GCG attacks.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11307,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Secondary review aggregating published jailbreaking methods, open challenges and defences for large language models.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12802,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Logit Laundering manipulates LLM outputs to evade watermark-based data-use auditing.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1870,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Diagnostic causal-reasoning benchmark measuring sycophantic drift under pressure as a failure mode of LLMs.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1969,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "LLMZ+ prompt whitelisting defends agentic LLMs against jailbreak and prompt injection.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11163,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Systematic survey aggregating published black-box attack strategies against LLMs in communication networks.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9813,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Shows low-resource and multilingual prompts bypass LLM safety and proposes Self-Defense fine-tuning.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9709,
+   "decision": "exclude",
+   "criteria": [
+    "I5"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Essay on social media extremism and inoculation where LLMs are only a brief side mention, not an object of study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4969,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Commentary piece on Binz and Schulz's psychology experiments with GPT-3, with no adversary in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 13084,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-driven fuzzing generates payloads to find recurring vulnerabilities in black-box IoT devices.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10925,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Formalizes cyber threats including prompt injection and adversarial attacks on AI and LLM components of archive pipelines.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1920,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": true,
+   "reason": "Benchmarks audio-language models as judges of unsafe spoken dialogue, measuring turn-position bias of the judge.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 177,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Shows LLMs comply with illogical medical requests through sycophancy, creating risk of false information, and tests mitigations.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3095,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "Multimodal framework with LLM few-shot analysis to detect dark patterns on the web and Tor.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12645,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "MEntA membership inference attack on RAG systems using entailment with five queries.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1739,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Multi-agent LLM tool for geometric algebra code generation with no security angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3764,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Studies how sycophantic LLM decision support affects military planners, a property measurement with no adversary or defence.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 10637,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "BEACON red-teaming framework using Monte Carlo tree search to find LLM policy violations under query budgets.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11084,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Overview of AI exploitation including prompt injection on LLMs, poisoning and AI-enabled social engineering.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1747,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Conformal prediction sets for generative model outputs with no adversary or security angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12725,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "User studies of developers using poisoned ChatGPT-like assistants that suggest insecure code.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9219,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures demographic fairness of AI hiring screeners with no attack or defence angle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 10023,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Fault-injection bit-flip attacks that jailbreak quantized language models.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1647,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Detects LLM hallucinations with diffusion likelihoods and no adversary, attack or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12888,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "llm_for_security",
+   "bias_named": false,
+   "reason": "LLM-based honeypot that engages scam callers to study vishing operations and persuasion tactics.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3668,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Measures how emotional pressure and social consensus cues shift LLM sycophancy across prompt variants.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12552,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Thematic editorial summarizing edge, fog and IoT papers, not a full paper and not about LLMs.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1665,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Agentic clinical reporting that counters retrieval sycophancy and reduces membership inference risk with a privacy gate.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 12812,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "SymSan sanitizes LLM parameters against malware embedding attacks using parameter-space symmetry.",
+   "confidence": "high"
+  }
+ ]
+}

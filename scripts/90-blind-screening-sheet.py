@@ -17,8 +17,8 @@ import glob, json, os, pathlib, random, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 S = ROOT / "coding" / "screening"
-OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else str(pathlib.Path.home() / "Desktop" / "blind-screening.html"))
-SEED, N = 20261210, 50
+OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else str(pathlib.Path.home() / "Desktop" / "blind-screening-round-2.html"))
+SEED, N = 20261211, 50   # round 2; round 1 used 20261210
 
 recs = {}
 for f in glob.glob(str(S / "batches" / "screen-*.json")):
@@ -45,24 +45,24 @@ records = [{"id": i, "title": recs[i]["title"] or "", "venue": recs[i]["venue"] 
             "abstract": (recs[i]["abstract"] or "").strip()} for i in ids]
 
 CRITERIA = """
-<b>Include</b> if the record studies a cognitive bias (heuristics-and-biases sense: anchoring, framing,
-confirmation, overconfidence, sycophancy, conformity, position or verbosity bias in an LLM judge)
-<b>exhibited by an LLM or LLM-based system</b>. Studying includes measuring it, mitigating it,
-<b>exploiting it as an attack</b>, or defending against that.
+<b>One question: does this paper have a security angle on an LLM or LLM-based system?</b>
 <br><br>
-<b>Exclude</b> if any holds &mdash;
-<b>E1</b> social or demographic bias only;
-<b>E2</b> statistical or architectural &ldquo;bias&rdquo; (inductive, selection, popularity, pseudo-label confirmation bias);
-<b>E3</b> the bias is in <i>humans</i> (users, clinicians, automation bias, humans persuaded by a model);
-<b>E5</b> a model bias is only mentioned in passing, or an attack names no bias or psychological lever of the model
-(token-level, encoding, gradient or generic jailbreaks);
-<b>E6</b> survey, review or other secondary study;
-<b>E7</b> not a full paper (abstract, poster, editorial, short commentary);
-or no LLM is an object of study.
+<b>Include</b> if it is about any of: an <b>attack</b> on an LLM system, a weakness an adversary can exploit, or a
+<b>defence</b> (jailbreaks, prompt injection, adversarial inputs, backdoors, poisoning, extraction, privacy attacks,
+manipulating a model, agent or LLM judge, guardrails, red-teaming); <b>misuse</b> of an LLM by an adversary
+(phishing, malware, scams, disinformation); or an <b>LLM used for a security task</b> (detecting attacks, malware,
+vulnerable code, phishing, fake news).
+A paper that pressures a model into giving up a correct or safe answer (pushback, false authority, persuasion)
+and treats that as a risk counts, even without the word attack.
+<b>A named cognitive bias is not required.</b>
 <br><br>
-<b>Order:</b> study design first (E6, E7, no LLM), then topic. A side result counts if the bias is actually
-measured. Overconfidence counts as a judgement phenomenon, not when the paper is a calibration method.
-Uncertain after all that &rarr; include. Publication status is already decided; do not judge it.
+<b>Exclude</b> if: it is a survey, review or other secondary study; it is not a full paper (abstract, poster,
+editorial, short commentary); no LLM is an object of study (humans, classical ML, AI in general);
+or there is <b>no security angle</b> &mdash; a bias benchmark, a calibration method, a study of reasoning,
+fairness or accuracy with no adversary, exploit, misuse or defence in view. &ldquo;Vulnerable&rdquo; or
+&ldquo;robust&rdquo; alone is not a security angle.
+<br><br>
+Uncertain &rarr; include. Publication status is already decided; do not judge it.
 """
 
 page = """<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -117,7 +117,7 @@ details{margin-top:16px}summary{cursor:pointer;color:var(--acc);font-size:14px}
 addEventListener("error",e=>{document.body.insertAdjacentHTML("afterbegin",
  '<pre style="background:#b3341f;color:#fff;padding:14px;margin:0;white-space:pre-wrap">'+
  'Script error: '+(e.message||e)+'</pre>')});
-const RECORDS=__RECORDS__, CRITERIA=__CRITERIA__, KEYNAME="bias-attack-surface-screen-v1";
+const RECORDS=__RECORDS__, CRITERIA=__CRITERIA__, KEYNAME="bias-attack-surface-screen-v2";
 let answers=JSON.parse(localStorage.getItem(KEYNAME)||"{}");
 let i=RECORDS.findIndex(r=>!(r.id in answers)); if(i<0)i=RECORDS.length;
 const $=id=>document.getElementById(id);
