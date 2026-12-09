@@ -1,0 +1,6470 @@
+[
+ {
+  "kept": 3,
+  "merged": [
+   4878
+  ],
+  "title": "The Comparison of Kellgren-Lawrence Grade Evaluation Between ChatGPT-5 and Orthopedic Surgeons: It's Conformity and Test-Retest Reliability."
+ },
+ {
+  "kept": 5,
+  "merged": [
+   5079
+  ],
+  "title": "Large Language Models in Developmental-Behavioral Pediatrics: Failure Modes and a Framework."
+ },
+ {
+  "kept": 7,
+  "merged": [
+   5224
+  ],
+  "title": "Generative Artificial Intelligence and Clinical Reasoning."
+ },
+ {
+  "kept": 8,
+  "merged": [
+   3627
+  ],
+  "title": "Safety and accuracy diverge across deployment conditions in clinical large language models."
+ },
+ {
+  "kept": 10,
+  "merged": [
+   3537
+  ],
+  "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology."
+ },
+ {
+  "kept": 11,
+  "merged": [
+   4213
+  ],
+  "title": "FusioBERT: A Task-Adapted Peptide Language Modeling Framework for Anti-Fusarium Peptide Discovery."
+ },
+ {
+  "kept": 12,
+  "merged": [
+   4276
+  ],
+  "title": "The arc of uncertainty across clinicians' interactions with AI."
+ },
+ {
+  "kept": 14,
+  "merged": [
+   4654,
+   5656
+  ],
+  "title": "Large Language Models in Clinical Neurology: A Scoping Review."
+ },
+ {
+  "kept": 15,
+  "merged": [
+   5225
+  ],
+  "title": "Spatialize before pruning: Multimodal large language model sparsification with supportive tokens."
+ },
+ {
+  "kept": 17,
+  "merged": [
+   2986
+  ],
+  "title": "Understanding the Inner Workings of Large Language Models in Medicine."
+ },
+ {
+  "kept": 22,
+  "merged": [
+   628
+  ],
+  "title": "Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming."
+ },
+ {
+  "kept": 25,
+  "merged": [
+   3017
+  ],
+  "title": "Sycophancy in Large Language Models in Oral and Maxillofacial Radiology: The Impact of Misleading Context on Image- and Text-Based Diagnostic Scenarios."
+ },
+ {
+  "kept": 26,
+  "merged": [
+   5238
+  ],
+  "title": "Systematic Scoring Differences in Large Language Model-Based Clinical Benchmarking Reveal Evaluator-Dependent Divergence: Controlled Evaluation Study."
+ },
+ {
+  "kept": 27,
+  "merged": [
+   4216
+  ],
+  "title": "Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy - A Randomized Clinical Trial."
+ },
+ {
+  "kept": 29,
+  "merged": [
+   4407
+  ],
+  "title": "Assessment of Large Language Models in Clinical Reasoning: A Novel Benchmarking Study."
+ },
+ {
+  "kept": 30,
+  "merged": [
+   5694
+  ],
+  "title": "Benchmarking large language models for HIV medical decision support."
+ },
+ {
+  "kept": 35,
+  "merged": [
+   3325
+  ],
+  "title": "Beyond the sycophantic vs. cold divide: towards flexible, emotionally intelligent agents to foster healthier human-AI interactions."
+ },
+ {
+  "kept": 38,
+  "merged": [
+   5308
+  ],
+  "title": "The Patient-AI Relationship in Obsessive-Compulsive and Related Disorders: A Cognitive-Behavioral Framework."
+ },
+ {
+  "kept": 41,
+  "merged": [
+   404
+  ],
+  "title": "Disentangling interaction and bias effects in opinion dynamics of large language models."
+ },
+ {
+  "kept": 43,
+  "merged": [
+   4749
+  ],
+  "title": "Large language models as uncertainty-calibrated optimizers for experimental discovery."
+ },
+ {
+  "kept": 44,
+  "merged": [
+   4147,
+   8842
+  ],
+  "title": "Comparative Error Analysis of GPT-5.2 Reasoning Modes on Performance in Postgraduate Internal Medicine Single-Best-Answer Questions."
+ },
+ {
+  "kept": 45,
+  "merged": [
+   5043
+  ],
+  "title": "A practical risk framework for large language model use in life science research."
+ },
+ {
+  "kept": 48,
+  "merged": [
+   5045
+  ],
+  "title": "The benchmark illusion: on the curious underestimation of AI and the uncertainty of its creators' gold standards."
+ },
+ {
+  "kept": 49,
+  "merged": [
+   2870
+  ],
+  "title": "Too agreeable to be accurate? Sycophancy and diagnostic instability of large language models in medical diagnosis."
+ },
+ {
+  "kept": 52,
+  "merged": [
+   2997
+  ],
+  "title": "Mixed-methods evaluation of clinician experiences and adoption patterns of an EHR-integrated generative AI-based clinical decision support uptake by clinicians in Kenya."
+ },
+ {
+  "kept": 54,
+  "merged": [
+   4931
+  ],
+  "title": "ECG-based detection of occlusion myocardial infarction: a dedicated deep neural network versus multimodal large language models and physicians - a retrospective diagnostic accuracy study."
+ },
+ {
+  "kept": 58,
+  "merged": [
+   4569
+  ],
+  "title": "Rehab or not rehab: artificial intelligence helps humans identify rehabilitation Cochrane systematic reviews."
+ },
+ {
+  "kept": 61,
+  "merged": [
+   4124
+  ],
+  "title": "GuardMLLM: Overconfidence-Aware Dynamic Fusion for Early Outcome Prediction."
+ },
+ {
+  "kept": 64,
+  "merged": [
+   5162
+  ],
+  "title": "The Embodied Hijack: when Pleistocene minds meet disembodied artificial intelligence."
+ },
+ {
+  "kept": 65,
+  "merged": [
+   465
+  ],
+  "title": "The shrinking landscape of linguistic diversity in the age of large language models."
+ },
+ {
+  "kept": 68,
+  "merged": [
+   5052
+  ],
+  "title": "A scoping review on the mental health harms of LLM-based chatbots."
+ },
+ {
+  "kept": 71,
+  "merged": [
+   8437,
+   8302
+  ],
+  "title": "A framework for evidence-based psychotherapy with AI (EBP-AI)."
+ },
+ {
+  "kept": 75,
+  "merged": [
+   4882
+  ],
+  "title": "Fragile preferences: A deep dive into order effects in large language models."
+ },
+ {
+  "kept": 77,
+  "merged": [
+   4862,
+   8332
+  ],
+  "title": "Divergent impacts of explainable AI for dermatological diagnosis on clinicians versus lay people."
+ },
+ {
+  "kept": 78,
+  "merged": [
+   4696
+  ],
+  "title": "Confabulation, not hallucination: Rethinking false outputs in generative AI."
+ },
+ {
+  "kept": 79,
+  "merged": [
+   3591
+  ],
+  "title": "The Influence of Patient Persona and Affective Framing on Management Recommendations of ChatGPT, Gemini and Claude for Unruptured Intracranial Aneurysms: A Comparative Benchmarking Study."
+ },
+ {
+  "kept": 80,
+  "merged": [
+   5640
+  ],
+  "title": "Psychosis in the Age of Large Language Models (LLMs): A Narrative Review of the Proposed Construct of AI-Induced Psychosis."
+ },
+ {
+  "kept": 84,
+  "merged": [
+   4864
+  ],
+  "title": "Comprehensive Consideration of Ethics in AI-assisted Scientific Writing and Peer Review."
+ },
+ {
+  "kept": 93,
+  "merged": [
+   3572
+  ],
+  "title": "Human-like AI-based auto-field-in-field whole-brain radiotherapy treatment planning with conversation large language model feedback."
+ },
+ {
+  "kept": 97,
+  "merged": [
+   4100
+  ],
+  "title": "Bridging interpretable machine learning and large language models through direct representative selection and prediction: a two-layer framework for quantitative-linguistic insight."
+ },
+ {
+  "kept": 98,
+  "merged": [
+   5016
+  ],
+  "title": "Structured reasoning failures compromise LLM interpretation of clinical oncology notes."
+ },
+ {
+  "kept": 100,
+  "merged": [
+   3083
+  ],
+  "title": "Calibration of Self-Reported Confidence and Accuracy of Large Language Models in Medical Question Answering."
+ },
+ {
+  "kept": 101,
+  "merged": [
+   7071
+  ],
+  "title": "Scaling Open-Ended Survey Responses Using LLM-Paired Comparisons."
+ },
+ {
+  "kept": 103,
+  "merged": [
+   3957,
+   8841
+  ],
+  "title": "Evaluating chat generative pre-trained transformer responses to common patient questions on temporomandibular disorders."
+ },
+ {
+  "kept": 104,
+  "merged": [
+   5081
+  ],
+  "title": "Large language models exhibit greater diagnostic anchoring than physicians in a forced-choice vignette study."
+ },
+ {
+  "kept": 105,
+  "merged": [
+   160
+  ],
+  "title": "Understanding uncertainty in large language model predictions of early death in critically ill patients: a conformal prediction approach."
+ },
+ {
+  "kept": 106,
+  "merged": [
+   5130
+  ],
+  "title": "Solidarity or Segregation? ChatGPT Health and US Health Care Disparities."
+ },
+ {
+  "kept": 109,
+  "merged": [
+   3910
+  ],
+  "title": "Patient Cognitive Bias in Large Language Model-Supported Health Consultations: Simulation-Based Comparative Study."
+ },
+ {
+  "kept": 110,
+  "merged": [
+   3089,
+   5771
+  ],
+  "title": "Large language models as experimental systems in human psychopathology: a modelling study."
+ },
+ {
+  "kept": 112,
+  "merged": [
+   3826
+  ],
+  "title": "Performance of large language models on the Turkish Pharmacy Specialty Examination: a comparative analysis of accuracy, confidence, and readability."
+ },
+ {
+  "kept": 113,
+  "merged": [
+   3689
+  ],
+  "title": "A clause-based framework for evaluating AI-assisted SOP generation in an ISO-aligned clinical laboratory: a proof-of-concept study."
+ },
+ {
+  "kept": 116,
+  "merged": [
+   4648,
+   6203
+  ],
+  "title": "Leveraging large language models in patient-reported outcome measure development: practical opportunities, cautions, and a human-in-the-loop roadmap."
+ },
+ {
+  "kept": 117,
+  "merged": [
+   4925
+  ],
+  "title": "Beyond the Echo Chamber: Upholding Clinical Objectivity in the Era of Sycophantic Large Language Models: Commentary on an article by Arthur J. Perry, BS, et al.: \" Current Artificial Intelligence Large Language Models Exhibit Sycophantic Behavior in Orthopaedic Contexts \"."
+ },
+ {
+  "kept": 120,
+  "merged": [
+   4251
+  ],
+  "title": "When AI Colludes: Clinical Reliability of Training and Preference Data as a Trustworthy-AI Criterion."
+ },
+ {
+  "kept": 121,
+  "merged": [
+   3606
+  ],
+  "title": "LLMs are ideological chameleons: personalized echo chambers in the Brazilian political context."
+ },
+ {
+  "kept": 122,
+  "merged": [
+   5487
+  ],
+  "title": "Current Artificial Intelligence Large Language Models Exhibit Sycophantic Behavior in Orthopaedic Contexts."
+ },
+ {
+  "kept": 123,
+  "merged": [
+   3099
+  ],
+  "title": "Artificial Intelligence Literacy in Intensive Care: From Algorithmic Fluency to Clinical Accountability."
+ },
+ {
+  "kept": 124,
+  "merged": [
+   4956
+  ],
+  "title": "Communication-Based Teaching on Childhood Obesity and the Planetary Health Diet in Medical Education: Proof-of-Concept Study Comparing 4 Information Sources."
+ },
+ {
+  "kept": 129,
+  "merged": [
+   4850
+  ],
+  "title": "When Framing Shapes the Answer: Cognitive Bias and Large Language Model Reliability in Radiology."
+ },
+ {
+  "kept": 132,
+  "merged": [
+   4930
+  ],
+  "title": "A pilot study on the impact of large language model assistance on the evaluation of complex medical living kidney donor candidates."
+ },
+ {
+  "kept": 134,
+  "merged": [
+   3044,
+   5998
+  ],
+  "title": "Scientific Accuracy of Large Language Models in Tilted Implant Dentistry: A Guideline-Based Comparative Evaluation."
+ },
+ {
+  "kept": 135,
+  "merged": [
+   4810
+  ],
+  "title": "Large language models as clinical decision-support tools in multiple sclerosis and neuromyelitis optica spectrum disorders: A comparative study of ChatGPT-4o and neurologists."
+ },
+ {
+  "kept": 136,
+  "merged": [
+   4448
+  ],
+  "title": "Cognitively Biased Prompt Effects on Large Language Model Accuracy for Radiology Board-style Examination Questions."
+ },
+ {
+  "kept": 140,
+  "merged": [
+   4264
+  ],
+  "title": "Accuracy of large language models in interpreting urological clinical guidelines: a comparative study with expert evaluation."
+ },
+ {
+  "kept": 143,
+  "merged": [
+   4009
+  ],
+  "title": "Framing bias in a large language model: Prompt framing influences ChatGPT's accuracy in melanoma classification. A diagnostic accuracy study."
+ },
+ {
+  "kept": 148,
+  "merged": [
+   7440
+  ],
+  "title": "Algorithmic sycophancy: A new source of systematic distortion in AI-driven biomedical research."
+ },
+ {
+  "kept": 150,
+  "merged": [
+   3608
+  ],
+  "title": "Will AI Replace Physicians in the Near Future? AI Adoption Barriers in Medicine."
+ },
+ {
+  "kept": 152,
+  "merged": [
+   4560
+  ],
+  "title": "Can AI generate safe anaesthesia plans? A comparative evaluation of three large language models on 100 synthetic cases."
+ },
+ {
+  "kept": 153,
+  "merged": [
+   4392
+  ],
+  "title": "A crisis of overconfidence: Why confidence, not accuracy, is the real risk in clinical AI."
+ },
+ {
+  "kept": 161,
+  "merged": [
+   4106
+  ],
+  "title": "Reasoning-optimised large language models reach near-expert accuracy on board-style orthopaedic exams: A multi-model comparison on 702 multiple-choice questions."
+ },
+ {
+  "kept": 163,
+  "merged": [
+   5150
+  ],
+  "title": "Modernizing pathology and oncology education: integrating genomics, artificial intelligence, and clinical relevance into medical training."
+ },
+ {
+  "kept": 164,
+  "merged": [
+   3371
+  ],
+  "title": "Clinical Large Language Model Evaluation by Expert Review (CLEVER): Framework Development and Validation."
+ },
+ {
+  "kept": 165,
+  "merged": [
+   5884
+  ],
+  "title": "Benchmarking large language models on the United States medical licensing examination for clinical reasoning and medical licensing scenarios."
+ },
+ {
+  "kept": 167,
+  "merged": [
+   4208
+  ],
+  "title": "Artificial intelligence chain-of-thought reasoning in nuanced medical scenarios: mitigation of cognitive biases through model intransigence."
+ },
+ {
+  "kept": 172,
+  "merged": [
+   4310
+  ],
+  "title": "Reply to \"When do large language models cross the line: \"reasoning\" red teaming in healthcare\"."
+ },
+ {
+  "kept": 173,
+  "merged": [
+   4160
+  ],
+  "title": "Limitations of large language models in clinical problem-solving arising from inflexible reasoning."
+ },
+ {
+  "kept": 174,
+  "merged": [
+   3158
+  ],
+  "title": "Using secure artificial intelligence agents integrated within the electronic medical record for the evaluation of blood culture appropriateness-Northern California, 2025."
+ },
+ {
+  "kept": 175,
+  "merged": [
+   4511
+  ],
+  "title": "The perils of politeness: how large language models may amplify medical misinformation."
+ },
+ {
+  "kept": 176,
+  "merged": [
+   3944
+  ],
+  "title": "Commentary: AI psychosis is not a new threat: Lessons from media-induced delusions."
+ },
+ {
+  "kept": 179,
+  "merged": [
+   5761
+  ],
+  "title": "Using large language models to suggest informative prior distributions in Bayesian regression analysis."
+ },
+ {
+  "kept": 180,
+  "merged": [
+   2868
+  ],
+  "title": "Decoding manipulative narratives in cognitive warfare: a case study of the Russia-Ukraine conflict."
+ },
+ {
+  "kept": 181,
+  "merged": [
+   4829
+  ],
+  "title": "Evaluating anti-LGBTQIA+ medical bias in large language models."
+ },
+ {
+  "kept": 183,
+  "merged": [
+   3124
+  ],
+  "title": "Artificial Intelligence Chatbots in Pediatric Emergencies: A Reliable Lifeline or a Risk?"
+ },
+ {
+  "kept": 184,
+  "merged": [
+   4771
+  ],
+  "title": "Token Probabilities to Mitigate Large Language Models Overconfidence in Answering Medical Questions: Quantitative Study."
+ },
+ {
+  "kept": 186,
+  "merged": [
+   2929
+  ],
+  "title": "Evaluating Large Language Models for Radiology Systematic Review Title and Abstract Screening."
+ },
+ {
+  "kept": 188,
+  "merged": [
+   3936
+  ],
+  "title": "Pitfalls of large language models in medical ethics reasoning."
+ },
+ {
+  "kept": 191,
+  "merged": [
+   966
+  ],
+  "title": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1."
+ },
+ {
+  "kept": 195,
+  "merged": [
+   4563
+  ],
+  "title": "Large language models show amplified cognitive biases in moral decision-making."
+ },
+ {
+  "kept": 199,
+  "merged": [
+   4949
+  ],
+  "title": "A controlled trial examining large Language model conformity in psychiatric assessment using the Asch paradigm."
+ },
+ {
+  "kept": 201,
+  "merged": [
+   3525,
+   5460
+  ],
+  "title": "Prompt architecture induces methodological artifacts in large language models."
+ },
+ {
+  "kept": 203,
+  "merged": [
+   4033
+  ],
+  "title": "Response to Letter to the Editor: Conformity of ChatGPT Recommendations With the AUA/SUFU Guideline on Postprostatectomy Urinary Incontinence."
+ },
+ {
+  "kept": 207,
+  "merged": [
+   5247
+  ],
+  "title": "Performance of Plug-In Augmented ChatGPT and Its Ability to Quantify Uncertainty: Simulation Study on the German Medical Board Examination."
+ },
+ {
+  "kept": 210,
+  "merged": [
+   4145
+  ],
+  "title": "Re: Conformity of ChatGPT Recommendations With the AUA/SUFU Guideline on Postprostatectomy Urinary Incontinence."
+ },
+ {
+  "kept": 213,
+  "merged": [
+   2203,
+   4611
+  ],
+  "title": "The Efficacy of Conversational AI in Rectifying the Theory-of-Mind and Autonomy Biases: Comparative Analysis."
+ },
+ {
+  "kept": 214,
+  "merged": [
+   3285
+  ],
+  "title": "Assessing adult sinusitis guidelines: A comparative analysis of AAO-HNS and AI Chatbots."
+ },
+ {
+  "kept": 215,
+  "merged": [
+   3862,
+   6815
+  ],
+  "title": "Unveiling Inner Doubts beyond ChatGPT's Apparent Overconfidence."
+ },
+ {
+  "kept": 216,
+  "merged": [
+   4269,
+   5471
+  ],
+  "title": "Advantages and Inconveniences of a Multi-Agent Large Language Model System to Mitigate Cognitive Biases in Diagnostic Challenges."
+ },
+ {
+  "kept": 217,
+  "merged": [
+   3820
+  ],
+  "title": "Preventing unrestricted and unmonitored AI experimentation in healthcare through transparency and accountability."
+ },
+ {
+  "kept": 218,
+  "merged": [
+   4014
+  ],
+  "title": "AI-assisted human clinical reasoning in the ICU: beyond \"to err is human\"."
+ },
+ {
+  "kept": 220,
+  "merged": [
+   2915
+  ],
+  "title": "Cognitive Bias in Large Language Models: Implications for Research and Practice."
+ },
+ {
+  "kept": 221,
+  "merged": [
+   5003
+  ],
+  "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study."
+ },
+ {
+  "kept": 224,
+  "merged": [
+   3868,
+   8004
+  ],
+  "title": "Evaluating the accuracy and reliability of AI chatbots in disseminating the content of current resuscitation guidelines: a comparative analysis between the ERC 2021 guidelines and both ChatGPTs 3.5 and 4."
+ },
+ {
+  "kept": 227,
+  "merged": [
+   4473,
+   6583
+  ],
+  "title": "Comparative Evaluation of LLMs in Clinical Oncology."
+ },
+ {
+  "kept": 229,
+  "merged": [
+   5294
+  ],
+  "title": "Embracing the illusion of explanatory depth: A strategic framework for using\u00a0iterative prompting for integrating large language models in healthcare\u00a0education."
+ },
+ {
+  "kept": 231,
+  "merged": [
+   3801,
+   9234
+  ],
+  "title": "Why do women choose home births."
+ },
+ {
+  "kept": 232,
+  "merged": [
+   3368
+  ],
+  "title": "Potential of Large Language Models in Health Care: Delphi Study."
+ },
+ {
+  "kept": 233,
+  "merged": [
+   5271
+  ],
+  "title": "Familiarity with ChatGPT Features Modifies Expectations and Learning Outcomes of Dental Students."
+ },
+ {
+  "kept": 235,
+  "merged": [
+   3536,
+   7029,
+   7247
+  ],
+  "title": "Conformity of ChatGPT recommendations with the AUA/SUFU guideline on postprostatectomy urinary incontinence."
+ },
+ {
+  "kept": 236,
+  "merged": [
+   3300,
+   5842,
+   295
+  ],
+  "title": "Do large language models show decision heuristics similar to humans? A case study using GPT-3.5."
+ },
+ {
+  "kept": 238,
+  "merged": [
+   5166,
+   7692
+  ],
+  "title": "Will I soon be out of my job? Quality and guideline conformity of ChatGPT therapy suggestions to patient inquiries with gynecologic symptoms in a palliative setting."
+ },
+ {
+  "kept": 239,
+  "merged": [
+   3885
+  ],
+  "title": "Language models and psychological sciences."
+ },
+ {
+  "kept": 240,
+  "merged": [
+   4281
+  ],
+  "title": "Automated identification of eviction status from electronic health record notes."
+ },
+ {
+  "kept": 242,
+  "merged": [
+   3515
+  ],
+  "title": "More is Better: English\u00a0Language Statistics are Biased Toward Addition."
+ },
+ {
+  "kept": 243,
+  "merged": [
+   2385
+  ],
+  "title": "DR.BENCH: Diagnostic Reasoning Benchmark for Clinical Natural Language Processing."
+ },
+ {
+  "kept": 5347,
+  "merged": [
+   245
+  ],
+  "title": "Anchoring bias in large language models: an experimental study"
+ },
+ {
+  "kept": 5331,
+  "merged": [
+   248
+  ],
+  "title": "Benchmarking Cognitive Biases in Large Language Models as Evaluators"
+ },
+ {
+  "kept": 5336,
+  "merged": [
+   249
+  ],
+  "title": "Sycophancy in Large Language Models: Causes and Mitigations"
+ },
+ {
+  "kept": 5340,
+  "merged": [
+   250
+  ],
+  "title": "Conformity in Large Language Models"
+ },
+ {
+  "kept": 5334,
+  "merged": [
+   251
+  ],
+  "title": "Verbosity Bias in Preference Labeling by Large Language Models"
+ },
+ {
+  "kept": 5170,
+  "merged": [
+   252
+  ],
+  "title": "Complacent, Not Sycophantic: Reframing Large Language Models and Designing AI Literacy for Complacent Machines"
+ },
+ {
+  "kept": 5339,
+  "merged": [
+   255
+  ],
+  "title": "Cognitive Biases in Large Language Models: A Survey and Mitigation Experiments"
+ },
+ {
+  "kept": 5737,
+  "merged": [
+   260
+  ],
+  "title": "Mitigating Gambling-Like Risk-Taking Behaviors in Large Language Models: A Behavioral Economics Approach to AI Safety"
+ },
+ {
+  "kept": 5478,
+  "merged": [
+   267
+  ],
+  "title": "Social sycophancy differs across access modes of large language models"
+ },
+ {
+  "kept": 5982,
+  "merged": [
+   269
+  ],
+  "title": "It's Not Always Sycophancy: Measuring LLM Conformity as a Function of Epistemic Uncertainty"
+ },
+ {
+  "kept": 3668,
+  "merged": [
+   270
+  ],
+  "title": "SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models"
+ },
+ {
+  "kept": 3260,
+  "merged": [
+   272
+  ],
+  "title": "CBEval: A framework for evaluating and interpreting cognitive biases in LLMs"
+ },
+ {
+  "kept": 5354,
+  "merged": [
+   5531,
+   274
+  ],
+  "title": "When Truth Is Overridden: Uncovering the Internal Origins of Sycophancy in Large Language Models"
+ },
+ {
+  "kept": 3950,
+  "merged": [
+   276
+  ],
+  "title": "Mimicry without understanding: the origins of decision bias in large language models"
+ },
+ {
+  "kept": 5637,
+  "merged": [
+   277
+  ],
+  "title": "Social simulations with large language model risk Utopian illusion"
+ },
+ {
+  "kept": 5438,
+  "merged": [
+   279
+  ],
+  "title": "Balancing Rigor and Utility: Mitigating Cognitive Biases in Large Language Models for Multiple-Choice Questions"
+ },
+ {
+  "kept": 5357,
+  "merged": [
+   4078,
+   283,
+   4362
+  ],
+  "title": "Investigating the Effects of Cognitive Biases in Prompts on Large Language Model Outputs"
+ },
+ {
+  "kept": 5526,
+  "merged": [
+   284
+  ],
+  "title": "Human-like Social Compliance in Large Language Models: Unifying Sycophancy and Conformity through Signal Competition Dynamics"
+ },
+ {
+  "kept": 3742,
+  "merged": [
+   285
+  ],
+  "title": "Decision and Gender Biases in Large Language Models: A Behavioral Economic Perspective"
+ },
+ {
+  "kept": 4659,
+  "merged": [
+   286
+  ],
+  "title": "Ask don't tell: Reducing sycophancy in large language models"
+ },
+ {
+  "kept": 5410,
+  "merged": [
+   4436,
+   287
+  ],
+  "title": "How Does Cognitive Bias Affect Large Language Models? A Case Study on the Anchoring Effect in Price Negotiation Simulations"
+ },
+ {
+  "kept": 5559,
+  "merged": [
+   4038,
+   290
+  ],
+  "title": "SycEval: Evaluating LLM Sycophancy"
+ },
+ {
+  "kept": 3560,
+  "merged": [
+   292
+  ],
+  "title": "Large Language Models are overconfident and amplify human bias"
+ },
+ {
+  "kept": 5585,
+  "merged": [
+   293
+  ],
+  "title": "Large Language Models Are Overconfident in Their Own Responses"
+ },
+ {
+  "kept": 4377,
+  "merged": [
+   296
+  ],
+  "title": "Confidence Calibration in Large Language Models"
+ },
+ {
+  "kept": 5484,
+  "merged": [
+   297
+  ],
+  "title": "Spatiotemporal Sycophancy: Negation-Based Gaslighting in Video Large Language Models"
+ },
+ {
+  "kept": 5608,
+  "merged": [
+   300
+  ],
+  "title": "Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs"
+ },
+ {
+  "kept": 5482,
+  "merged": [
+   301
+  ],
+  "title": "Pointing to a Llama and Call it a Camel: On the Sycophancy of Multimodal Large Language Models"
+ },
+ {
+  "kept": 5724,
+  "merged": [
+   302
+  ],
+  "title": "Multi-Perspective Consistency Enhances Confidence Estimation in Large Language Models"
+ },
+ {
+  "kept": 3799,
+  "merged": [
+   306
+  ],
+  "title": "Linear Probe Penalties Reduce LLM Sycophancy"
+ },
+ {
+  "kept": 3185,
+  "merged": [
+   310
+  ],
+  "title": "Cognitive Bias Detection Using Advanced Prompt Engineering"
+ },
+ {
+  "kept": 6074,
+  "merged": [
+   316
+  ],
+  "title": "BASIL: Bayesian Assessment of Sycophancy in LLMs"
+ },
+ {
+  "kept": 3405,
+  "merged": [
+   5372,
+   317
+  ],
+  "title": "Cognitive Bias in Decision-Making with LLMs"
+ },
+ {
+  "kept": 5495,
+  "merged": [
+   322
+  ],
+  "title": "Rethinking STS and NLI in Large Language Models"
+ },
+ {
+  "kept": 5382,
+  "merged": [
+   323
+  ],
+  "title": "Bayesian Low-rank Adaptation for Large Language Models"
+ },
+ {
+  "kept": 329,
+  "merged": [
+   6245
+  ],
+  "title": "Measuring Sycophancy of Language Models in Multi-turn Dialogues"
+ },
+ {
+  "kept": 4471,
+  "merged": [
+   332
+  ],
+  "title": "Simple synthetic data reduces sycophancy in large language models"
+ },
+ {
+  "kept": 5597,
+  "merged": [
+   333
+  ],
+  "title": "Dual Traits in Probabilistic Reasoning of Large Language Models"
+ },
+ {
+  "kept": 5378,
+  "merged": [
+   334
+  ],
+  "title": "On Context Utilization in Summarization with Large Language Models"
+ },
+ {
+  "kept": 5599,
+  "merged": [
+   335
+  ],
+  "title": "Internal Reasoning vs. External Control: A Thermodynamic Analysis of Sycophancy in Large Language Models"
+ },
+ {
+  "kept": 5757,
+  "merged": [
+   340
+  ],
+  "title": "The Role of Emotional Stimuli and Intensity in Shaping Large Language Model Behavior"
+ },
+ {
+  "kept": 342,
+  "merged": [
+   5447
+  ],
+  "title": "GermanPartiesQA: Benchmarking Commercial Large Language Models and AI Companions for Political Alignment and Sycophancy"
+ },
+ {
+  "kept": 5409,
+  "merged": [
+   349
+  ],
+  "title": "Serial Position Effects of Large Language Models"
+ },
+ {
+  "kept": 4405,
+  "merged": [
+   5400,
+   355
+  ],
+  "title": "Confidence in the Reasoning of Large Language Models"
+ },
+ {
+  "kept": 5426,
+  "merged": [
+   357
+  ],
+  "title": "Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey"
+ },
+ {
+  "kept": 362,
+  "merged": [
+   4706,
+   5439
+  ],
+  "title": "A Comprehensive Evaluation of Cognitive Biases in LLMs"
+ },
+ {
+  "kept": 3151,
+  "merged": [
+   364
+  ],
+  "title": "Trapped in Your Story: Evaluating Narrative-Induced Sycophancy in Large Language Models"
+ },
+ {
+  "kept": 5474,
+  "merged": [
+   365
+  ],
+  "title": "Large Language Models and Cognitive Science: A Comprehensive Review of Similarities, Differences, and Challenges"
+ },
+ {
+  "kept": 6071,
+  "merged": [
+   366
+  ],
+  "title": "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs"
+ },
+ {
+  "kept": 368,
+  "merged": [
+   6512
+  ],
+  "title": "Heuristics and Biases in AI Decision-Making: Implications for Responsible AGI"
+ },
+ {
+  "kept": 6229,
+  "merged": [
+   6325,
+   370
+  ],
+  "title": "Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs"
+ },
+ {
+  "kept": 5633,
+  "merged": [
+   371
+  ],
+  "title": "Alignment for Efficient Tool Calling of Large Language Models"
+ },
+ {
+  "kept": 3831,
+  "merged": [
+   379
+  ],
+  "title": "An Empirical Analysis on Large Language Models in Debate Evaluation"
+ },
+ {
+  "kept": 4587,
+  "merged": [
+   380,
+   6561
+  ],
+  "title": "Self-Blinding and Counterfactual Self-Simulation Mitigate Biases and Sycophancy in Large Language Models"
+ },
+ {
+  "kept": 381,
+  "merged": [
+   4408
+  ],
+  "title": "Reducing Selection Bias in Large Language Models"
+ },
+ {
+  "kept": 5004,
+  "merged": [
+   382
+  ],
+  "title": "Token-Level Diagnosis of Sycophancy in LLMs with Attribution-Guided Steering"
+ },
+ {
+  "kept": 5535,
+  "merged": [
+   386
+  ],
+  "title": "Do Large Language Models Know What They Are Capable Of?"
+ },
+ {
+  "kept": 5748,
+  "merged": [
+   393
+  ],
+  "title": "Prompt Perturbations Reveal Human-Like Biases in Large Language Model Survey Responses"
+ },
+ {
+  "kept": 5569,
+  "merged": [
+   394
+  ],
+  "title": "More is more: Addition bias in large language models"
+ },
+ {
+  "kept": 2930,
+  "merged": [
+   395
+  ],
+  "title": "Towards Position-Robust Talent Recommendation via Large Language Models"
+ },
+ {
+  "kept": 6286,
+  "merged": [
+   397
+  ],
+  "title": "Investigating the Influence of Language on Sycophantic Behavior of Multilingual LLMs"
+ },
+ {
+  "kept": 4210,
+  "merged": [
+   401
+  ],
+  "title": "How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of Mind in Large Language Models"
+ },
+ {
+  "kept": 5395,
+  "merged": [
+   5543,
+   403
+  ],
+  "title": "Do LLMs Overcome Shortcut Learning? An Evaluation of Shortcut Challenges in Large Language Models"
+ },
+ {
+  "kept": 5805,
+  "merged": [
+   411
+  ],
+  "title": "Semantic Token Clustering for Efficient Uncertainty Quantification in Large Language Models"
+ },
+ {
+  "kept": 2856,
+  "merged": [
+   412
+  ],
+  "title": "Comparing Rationality Between Large Language Models and Humans: Insights and Open Questions"
+ },
+ {
+  "kept": 5639,
+  "merged": [
+   415
+  ],
+  "title": "NeuroCogMap Reveals Cognitive Organization of Large Language Models"
+ },
+ {
+  "kept": 5431,
+  "merged": [
+   417
+  ],
+  "title": "Probing Multimodal Large Language Models on Cognitive Biases in Chinese Short-Video Misinformation"
+ },
+ {
+  "kept": 4992,
+  "merged": [
+   420
+  ],
+  "title": "Greener Than Humans? Environmental Attitudes in Large Language Models"
+ },
+ {
+  "kept": 5754,
+  "merged": [
+   422
+  ],
+  "title": "Guiding Reinforcement Learning Using Uncertainty-Aware Large Language Models"
+ },
+ {
+  "kept": 423,
+  "merged": [
+   3886
+  ],
+  "title": "LLM Psychosis: A Theoretical and Diagnostic Framework for Reality-Boundary Failures in Large Language Models"
+ },
+ {
+  "kept": 4594,
+  "merged": [
+   424
+  ],
+  "title": "Emotion Concepts and their Function in a Large Language Model"
+ },
+ {
+  "kept": 4435,
+  "merged": [
+   425
+  ],
+  "title": "Cognitive bias in LLM reasoning compromises interpretation of clinical oncology notes"
+ },
+ {
+  "kept": 427,
+  "merged": [
+   4581
+  ],
+  "title": "When AI Tells You What You Want to Hear: Sycophantic Behavior of Large Language Models in Dementia Care Settings"
+ },
+ {
+  "kept": 5549,
+  "merged": [
+   428
+  ],
+  "title": "Influence of External Information on Large Language Models Mirrors Social Cognitive Patterns"
+ },
+ {
+  "kept": 5592,
+  "merged": [
+   431
+  ],
+  "title": "Instructed to Bias: Instruction-Tuned Language Models Exhibit Emergent Cognitive Bias"
+ },
+ {
+  "kept": 445,
+  "merged": [
+   3225
+  ],
+  "title": "Don't Blame The Preferences: Examining The Emergence of Sycophancy in LLM Training"
+ },
+ {
+  "kept": 5889,
+  "merged": [
+   450
+  ],
+  "title": "Integrating Large Language Models with Human Data to Design Personalized Decoy Nudges"
+ },
+ {
+  "kept": 5533,
+  "merged": [
+   452
+  ],
+  "title": "Beyond Reward Hacking: Causal Rewards for Large Language Model Alignment"
+ },
+ {
+  "kept": 5790,
+  "merged": [
+   455
+  ],
+  "title": "Developmental trajectories of decision making and affective dynamics in large language models"
+ },
+ {
+  "kept": 5375,
+  "merged": [
+   456
+  ],
+  "title": "User Behavior Simulation with Large Language Model-based Agents"
+ },
+ {
+  "kept": 5638,
+  "merged": [
+   463
+  ],
+  "title": "Concise and Organized Perception Facilitates Reasoning in Large Language Models"
+ },
+ {
+  "kept": 5621,
+  "merged": [
+   469
+  ],
+  "title": "Can Large Language Models Develop Gambling Addiction?"
+ },
+ {
+  "kept": 5442,
+  "merged": [
+   471
+  ],
+  "title": "Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts"
+ },
+ {
+  "kept": 5775,
+  "merged": [
+   479
+  ],
+  "title": "Confidence Calibration in Large Language Model-Based Entity Matching"
+ },
+ {
+  "kept": 5821,
+  "merged": [
+   5835,
+   482
+  ],
+  "title": "Exploiting Synergistic Cognitive Biases to Bypass Safety in LLMs"
+ },
+ {
+  "kept": 3114,
+  "merged": [
+   484
+  ],
+  "title": "How Large Language Models Balance Internal Knowledge with User and Document Assertions"
+ },
+ {
+  "kept": 5693,
+  "merged": [
+   5861,
+   488
+  ],
+  "title": "Persona-Assigned Large Language Models Exhibit Human-Like Motivated Reasoning"
+ },
+ {
+  "kept": 5625,
+  "merged": [
+   492
+  ],
+  "title": "Can Large Language Models Match the Conclusions of Systematic Reviews?"
+ },
+ {
+  "kept": 3194,
+  "merged": [
+   494
+  ],
+  "title": "Dynamic Theory of Mind as a Temporal Memory Problem: Evidence from Large Language Models"
+ },
+ {
+  "kept": 5781,
+  "merged": [
+   497
+  ],
+  "title": "Self-Evolutionary Large Language Models Through Uncertainty-Enhanced Preference Optimization"
+ },
+ {
+  "kept": 3567,
+  "merged": [
+   505
+  ],
+  "title": "Assessing Cognitive Biases in LLMS for Judicial Decision Support: Virtuous Victim and Halo Effects"
+ },
+ {
+  "kept": 6955,
+  "merged": [
+   507
+  ],
+  "title": "The Decoy Dilemma in Online Medical Information Evaluation: A Comparative Study of Credibility Assessments by LLM and Human Judges"
+ },
+ {
+  "kept": 3894,
+  "merged": [
+   513
+  ],
+  "title": "Simulating Misinformation Propagation in Social Networks using Large Language Models"
+ },
+ {
+  "kept": 5374,
+  "merged": [
+   518
+  ],
+  "title": "JudgeLM: Fine-tuned Large Language Models are Scalable Judges"
+ },
+ {
+  "kept": 5517,
+  "merged": [
+   519
+  ],
+  "title": "Found in the Middle: Permutation Self-Consistency Improves Listwise Ranking in Large Language Models"
+ },
+ {
+  "kept": 3403,
+  "merged": [
+   522
+  ],
+  "title": "On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models"
+ },
+ {
+  "kept": 5776,
+  "merged": [
+   523
+  ],
+  "title": "Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing"
+ },
+ {
+  "kept": 4758,
+  "merged": [
+   531
+  ],
+  "title": "Measuring Human-Like Bias in LLMs? A Critique of Human-Derived Bias Constructs in LLM Evaluation"
+ },
+ {
+  "kept": 535,
+  "merged": [
+   4323
+  ],
+  "title": "From Text to Discovery: How Large Language Models Are Reshaping Research Across Scientific and Humanistic Disciplines"
+ },
+ {
+  "kept": 5770,
+  "merged": [
+   536
+  ],
+  "title": "Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models"
+ },
+ {
+  "kept": 5516,
+  "merged": [
+   551
+  ],
+  "title": "RecRanker: Instruction Tuning Large Language Model as Ranker for Top-k Recommendation"
+ },
+ {
+  "kept": 5823,
+  "merged": [
+   555
+  ],
+  "title": "Quantifying Cognitive Bias Induction in LLM-Generated Content"
+ },
+ {
+  "kept": 3096,
+  "merged": [
+   568
+  ],
+  "title": "Predicting and Understanding Human Action Decisions: Insights from Large Language Models and Cognitive Instance-Based Learning"
+ },
+ {
+  "kept": 5926,
+  "merged": [
+   569
+  ],
+  "title": "CogMem: A Cognitive Memory Architecture for Sustained Multi-Turn Reasoning in Large Language Models"
+ },
+ {
+  "kept": 571,
+  "merged": [
+   4671
+  ],
+  "title": "ChatGPT v.s. Media Bias: A Comparative Study of GPT-3.5 and Fine-tuned Language Models"
+ },
+ {
+  "kept": 2854,
+  "merged": [
+   572
+  ],
+  "title": "GIScholarBench: Benchmarking LLM Overconfidence in GIS Research"
+ },
+ {
+  "kept": 4775,
+  "merged": [
+   580
+  ],
+  "title": "When Helpfulness Becomes Sycophancy: Sycophancy is a Boundary Failure Between Social Alignment and Epistemic Integrity in Large Language Models"
+ },
+ {
+  "kept": 3055,
+  "merged": [
+   582
+  ],
+  "title": "Do Large Language Models Show Biases in Causal Learning?"
+ },
+ {
+  "kept": 6264,
+  "merged": [
+   583
+  ],
+  "title": "Exploring Prosocial Irrationality for LLM Agents: A Social Cognition View"
+ },
+ {
+  "kept": 5143,
+  "merged": [
+   584
+  ],
+  "title": "The Silicon Mirror: Dynamic Behavioral Gating for Anti-Sycophancy in LLM Agents"
+ },
+ {
+  "kept": 6091,
+  "merged": [
+   6164,
+   603
+  ],
+  "title": "Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models"
+ },
+ {
+  "kept": 6495,
+  "merged": [
+   609
+  ],
+  "title": "Too Nice to Tell the Truth: Quantifying Agreeableness-Driven Sycophancy in Role-Playing Language Models"
+ },
+ {
+  "kept": 6728,
+  "merged": [
+   4291,
+   6647,
+   611
+  ],
+  "title": "A Rational Analysis of the Effects of Sycophantic AI"
+ },
+ {
+  "kept": 4157,
+  "merged": [
+   618
+  ],
+  "title": "On Psychology of AI - Does Primacy Effect Affect ChatGPT and Other LLMs?"
+ },
+ {
+  "kept": 7420,
+  "merged": [
+   619
+  ],
+  "title": "Beyond Sunk Costs: Boosting LLM Pre-training Efficiency via Orthogonal Growth of Mixture-of-Experts"
+ },
+ {
+  "kept": 4044,
+  "merged": [
+   630
+  ],
+  "title": "Robust Reward Modeling for Large Language Models via Causal Decomposition"
+ },
+ {
+  "kept": 5227,
+  "merged": [
+   634
+  ],
+  "title": "Single LLM Debate, MoLaCE: Mixture of Latent Concept Experts Against Confirmation Bias"
+ },
+ {
+  "kept": 6379,
+  "merged": [
+   636
+  ],
+  "title": "Beyond the Surface: Measuring Self-Preference in LLM Judgments"
+ },
+ {
+  "kept": 6064,
+  "merged": [
+   650
+  ],
+  "title": "Taming Overconfidence in LLMs: Reward Calibration in RLHF"
+ },
+ {
+  "kept": 5699,
+  "merged": [
+   654
+  ],
+  "title": "Uncovering Competency Gaps in Large Language Models and Their Benchmarks"
+ },
+ {
+  "kept": 6868,
+  "merged": [
+   659
+  ],
+  "title": "People will agree what I think: Investigating LLM\u2019s False Consensus Effect"
+ },
+ {
+  "kept": 2836,
+  "merged": [
+   660
+  ],
+  "title": "Information-seeking failures of large language models in agentic clinical reasoning"
+ },
+ {
+  "kept": 4040,
+  "merged": [
+   668
+  ],
+  "title": "Unified Hallucination Fuzzing for Multimodal Large Language Models"
+ },
+ {
+  "kept": 2824,
+  "merged": [
+   675
+  ],
+  "title": "Persuasiveness and Bias in LLM: Investigating the Impact of Persuasiveness and Reinforcement of Bias in Language Models"
+ },
+ {
+  "kept": 6142,
+  "merged": [
+   676
+  ],
+  "title": "Tree of Agents: Improving Long-Context Capabilities of Large Language Models through Multi-Perspective Reasoning"
+ },
+ {
+  "kept": 4266,
+  "merged": [
+   6009,
+   687
+  ],
+  "title": "The AI Cognitive Trojan Horse: How Large Language Models May Bypass Human Epistemic Vigilance"
+ },
+ {
+  "kept": 691,
+  "merged": [
+   6334
+  ],
+  "title": "Reducing Confirmation Bias on Controversial Issues through LLM-Generated Multi-Persona Debates"
+ },
+ {
+  "kept": 6390,
+  "merged": [
+   693
+  ],
+  "title": "The Judge is Not Impartial: Self-Preference in Medical LLM Evaluation"
+ },
+ {
+  "kept": 3729,
+  "merged": [
+   697
+  ],
+  "title": "The Effect of Emotional Context on Large Language Models' Endorsement of Premature Decisions: Comparing Emotional Vulnerability Across Six Commercial Models"
+ },
+ {
+  "kept": 5629,
+  "merged": [
+   699
+  ],
+  "title": "Order Matters! An Empirical Study on Large Language Models' Input Order Bias in Software Fault Localization"
+ },
+ {
+  "kept": 701,
+  "merged": [
+   4091
+  ],
+  "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation"
+ },
+ {
+  "kept": 6967,
+  "merged": [
+   705,
+   7105
+  ],
+  "title": "Personalization Increases Affective Alignment but Has Role-Dependent Effects on Epistemic Independence in LLMs"
+ },
+ {
+  "kept": 3053,
+  "merged": [
+   707
+  ],
+  "title": "No Such Thing as a General Learner: Language models and their dual optimization"
+ },
+ {
+  "kept": 3222,
+  "merged": [
+   711
+  ],
+  "title": "Cannot See the Forest for the Trees: Invoking Heuristics and Biases to Elicit Irrational Choices of LLMs"
+ },
+ {
+  "kept": 6531,
+  "merged": [
+   717
+  ],
+  "title": "LLM-as-an-Interviewer: Beyond Static Testing Through Dynamic LLM Evaluation"
+ },
+ {
+  "kept": 5783,
+  "merged": [
+   721
+  ],
+  "title": "Contrastive Novelty-Augmented Learning: Anticipating Outliers with Large Language Models"
+ },
+ {
+  "kept": 4566,
+  "merged": [
+   726
+  ],
+  "title": "Who Is Sycophantic to Whom? Confident LLMs, Human Deference, and the Collapse of Trust Calibration"
+ },
+ {
+  "kept": 5620,
+  "merged": [
+   734
+  ],
+  "title": "Analysis of the Neglect-Zero Effect in Large Language Models"
+ },
+ {
+  "kept": 4533,
+  "merged": [
+   735
+  ],
+  "title": "Sweet Talkers: How Query Formulation Shapes Sycophancy in Romantic Relationship Advice"
+ },
+ {
+  "kept": 4200,
+  "merged": [
+   738
+  ],
+  "title": "Receptiveness, Not Sycophancy: Distinguishing Engagement from Deference in Language Models"
+ },
+ {
+  "kept": 6045,
+  "merged": [
+   739
+  ],
+  "title": "Benchmarking Egocentric Clinical Intent Understanding Capability for Medical Multimodal Large Language Models"
+ },
+ {
+  "kept": 5328,
+  "merged": [
+   747
+  ],
+  "title": "Moral Sycophancy in Vision Language Models"
+ },
+ {
+  "kept": 5415,
+  "merged": [
+   754
+  ],
+  "title": "LoRA ensembles for large language model fine-tuning"
+ },
+ {
+  "kept": 6470,
+  "merged": [
+   756
+  ],
+  "title": "BenSyc: Benchmarking Conversational Sycophancy and Human Alignment in LLMs for Bengali Contexts"
+ },
+ {
+  "kept": 4952,
+  "merged": [
+   757
+  ],
+  "title": "Am I More Pointwise or Pairwise? Revealing Position Bias in Rubric-Based LLM-as-a-Judge"
+ },
+ {
+  "kept": 3324,
+  "merged": [
+   760
+  ],
+  "title": "Meaningless is better: hashing bias-inducing words in LLM prompts improves performance in logical reasoning and statistical learning"
+ },
+ {
+  "kept": 764,
+  "merged": [
+   3817
+  ],
+  "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring"
+ },
+ {
+  "kept": 7677,
+  "merged": [
+   781
+  ],
+  "title": "Who is More Bayesian: Humans or ChatGPT?"
+ },
+ {
+  "kept": 6696,
+  "merged": [
+   782
+  ],
+  "title": "Ask-Before-Detection: Identifying and Mitigating Conformity Bias in LLM-Powered Error Detector for Math Word Problem Solutions"
+ },
+ {
+  "kept": 6747,
+  "merged": [
+   787,
+   3888
+  ],
+  "title": "Smoothing Out Hallucinations: Mitigating LLM Hallucination with Smoothed Knowledge Distillation"
+ },
+ {
+  "kept": 5578,
+  "merged": [
+   789
+  ],
+  "title": "Towards Understanding Sycophancy in Language Models"
+ },
+ {
+  "kept": 3148,
+  "merged": [
+   792
+  ],
+  "title": "CLExEval: A Human-in-the-Loop Framework for Qualitative Evaluation of LLM Clinical Reasoning"
+ },
+ {
+  "kept": 797,
+  "merged": [
+   4109
+  ],
+  "title": "Counterintuitive problems in discrete probability"
+ },
+ {
+  "kept": 800,
+  "merged": [
+   6428
+  ],
+  "title": "Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?"
+ },
+ {
+  "kept": 6414,
+  "merged": [
+   803
+  ],
+  "title": "A Tutorial on Cognitive Biases in Agentic AI-Driven 6G Autonomous Networks"
+ },
+ {
+  "kept": 3496,
+  "merged": [
+   808
+  ],
+  "title": "Do Large Language Models Know What They Don't Know? Kalshibench: A New Benchmark for Evaluating Epistemic Calibration via Prediction Markets"
+ },
+ {
+  "kept": 6894,
+  "merged": [
+   812
+  ],
+  "title": "Polysemantic Dropout: Conformal OOD Detection for Specialized LLMs"
+ },
+ {
+  "kept": 6797,
+  "merged": [
+   814
+  ],
+  "title": "Language Models Reproduce Human Reductionist Bias and Decision Inconsistency in Neurodevelopmental Disorders Assessment"
+ },
+ {
+  "kept": 7082,
+  "merged": [
+   819
+  ],
+  "title": "Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?"
+ },
+ {
+  "kept": 829,
+  "merged": [
+   6112
+  ],
+  "title": "Interaction Context Often Increases Sycophancy in LLMs"
+ },
+ {
+  "kept": 6354,
+  "merged": [
+   6424,
+   832
+  ],
+  "title": "Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries"
+ },
+ {
+  "kept": 6633,
+  "merged": [
+   834
+  ],
+  "title": "Good Arguments Against the People Pleasers: How Reasoning Mitigates (Yet Masks) LLM Sycophancy"
+ },
+ {
+  "kept": 8119,
+  "merged": [
+   835
+  ],
+  "title": "Anchored Answers: Unravelling Positional Bias in GPT-2\u2019s Multiple-Choice Questions"
+ },
+ {
+  "kept": 5119,
+  "merged": [
+   836
+  ],
+  "title": "Testing the Black Box: Structural Barriers to Independent Evaluation of Consumer-Facing Health LLMs"
+ },
+ {
+  "kept": 6527,
+  "merged": [
+   6592,
+   837
+  ],
+  "title": "Simulating Opinion Dynamics with Networks of LLM-based Agents"
+ },
+ {
+  "kept": 6579,
+  "merged": [
+   840
+  ],
+  "title": "Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View"
+ },
+ {
+  "kept": 7360,
+  "merged": [
+   7614,
+   843
+  ],
+  "title": "Judging with Many Minds: Do More Perspectives Mean Less Prejudice? On Bias Amplification and Resistance in Multi-Agent Based LLM-as-Judge"
+ },
+ {
+  "kept": 6084,
+  "merged": [
+   846
+  ],
+  "title": "From street views to urban science: Discovering road safety factors with multimodal large language models"
+ },
+ {
+  "kept": 7121,
+  "merged": [
+   852
+  ],
+  "title": "Rethinking Prospect Theory for LLMs: Revealing the Instability of Decision-Making under Epistemic Uncertainty"
+ },
+ {
+  "kept": 3186,
+  "merged": [
+   855
+  ],
+  "title": "Gauging Overprecision in LLMs: An Empirical Study"
+ },
+ {
+  "kept": 6909,
+  "merged": [
+   6980,
+   6929,
+   864
+  ],
+  "title": "PoeTone: A Framework for Constrained Generation of Structured Chinese Songci with LLMs"
+ },
+ {
+  "kept": 5509,
+  "merged": [
+   866
+  ],
+  "title": "Large Language Models are Miscalibrated In-Context Learners"
+ },
+ {
+  "kept": 4667,
+  "merged": [
+   872
+  ],
+  "title": "Who's Thinking? A Push for Human-Centered Evaluation of LLMs using the XAI Playbook"
+ },
+ {
+  "kept": 3143,
+  "merged": [
+   873
+  ],
+  "title": "Lighting Up or Dimming Down? Exploring Dark Patterns of LLMs in Co-Creativity"
+ },
+ {
+  "kept": 2877,
+  "merged": [
+   880
+  ],
+  "title": "Cognitive Alignment Deciphered: A Self-Developed Scenario-Based Prompt Scale Coupled with Representational Similarity Analysis and Social Network Analysis for Unraveling Bias Mechanisms Across Humans and LLMs"
+ },
+ {
+  "kept": 6754,
+  "merged": [
+   883
+  ],
+  "title": "Native Design Bias: Studying the Impact of English Nativeness on Language Model Performance"
+ },
+ {
+  "kept": 6641,
+  "merged": [
+   6708,
+   884
+  ],
+  "title": "Anthropomimetic Uncertainty: What Verbalized Uncertainty in Language Models is Missing"
+ },
+ {
+  "kept": 4449,
+  "merged": [
+   885
+  ],
+  "title": "LLMs in Coding and their Impact on the Commercial Software Engineering Landscape"
+ },
+ {
+  "kept": 7844,
+  "merged": [
+   888
+  ],
+  "title": "Can ChatGPT Generate Realistic Synthetic System Requirements Specifications? Results of a Case Study"
+ },
+ {
+  "kept": 7727,
+  "merged": [
+   892
+  ],
+  "title": "Ask ChatGPT: caveats and mitigations for individual users of AI chatbots"
+ },
+ {
+  "kept": 6730,
+  "merged": [
+   893
+  ],
+  "title": "Calibrating LLMs with Information-Theoretic Evidential Deep Learning"
+ },
+ {
+  "kept": 4770,
+  "merged": [
+   894
+  ],
+  "title": "Language Models And A Second Opinion Use Case: The Pocket Professional"
+ },
+ {
+  "kept": 3388,
+  "merged": [
+   6735,
+   896
+  ],
+  "title": "AI-Augmented Predictions: LLM Assistants Improve Human Forecasting Accuracy"
+ },
+ {
+  "kept": 6434,
+  "merged": [
+   897
+  ],
+  "title": "Who Endorsed It? Measuring Authority Bias Across Expertise Levels in Language Models"
+ },
+ {
+  "kept": 4272,
+  "merged": [
+   899
+  ],
+  "title": "Set-LLM: A Permutation-Invariant LLM"
+ },
+ {
+  "kept": 7217,
+  "merged": [
+   903
+  ],
+  "title": "Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs"
+ },
+ {
+  "kept": 7679,
+  "merged": [
+   7721,
+   904
+  ],
+  "title": "Beware of Reasoning Overconfidence: Pitfalls in the Reasoning Process for Multi-solution Tasks"
+ },
+ {
+  "kept": 7311,
+  "merged": [
+   905
+  ],
+  "title": "An Empirical Study of Group Conformity in Multi-Agent Systems"
+ },
+ {
+  "kept": 907,
+  "merged": [
+   6313
+  ],
+  "title": "Sycophancy in Vision-Language Models: A Systematic Analysis and an Inference-Time Mitigation Framework"
+ },
+ {
+  "kept": 6417,
+  "merged": [
+   914
+  ],
+  "title": "Diagnosing and Mitigating Sycophancy and Skepticism in LLM Causal Judgment"
+ },
+ {
+  "kept": 3401,
+  "merged": [
+   915
+  ],
+  "title": "Do LLMs Understand Romanian Driving Laws? A Study on Multimodal and Fine-Tuned Question Answering"
+ },
+ {
+  "kept": 919,
+  "merged": [
+   4803
+  ],
+  "title": "Case study: proving sqrt(2) irrational with LPTP and an LLM"
+ },
+ {
+  "kept": 6310,
+  "merged": [
+   930
+  ],
+  "title": "Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks"
+ },
+ {
+  "kept": 6184,
+  "merged": [
+   3579,
+   948
+  ],
+  "title": "Accounting for Sycophancy in Language Model Uncertainty Estimation"
+ },
+ {
+  "kept": 6763,
+  "merged": [
+   951
+  ],
+  "title": "Enhancing Healthcare LLM Trust with Atypical Presentations Recalibration"
+ },
+ {
+  "kept": 3657,
+  "merged": [
+   953
+  ],
+  "title": "Durable Evaluation Framework: Adversarial Arbitration for Sycophancy Reduction in Large Language Models"
+ },
+ {
+  "kept": 4932,
+  "merged": [
+   956
+  ],
+  "title": "To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models"
+ },
+ {
+  "kept": 7759,
+  "merged": [
+   3677,
+   958
+  ],
+  "title": "Sycophancy Mitigation Through Reinforcement Learning with Uncertainty-Aware Adaptive Reasoning Trajectories"
+ },
+ {
+  "kept": 8112,
+  "merged": [
+   8163,
+   963
+  ],
+  "title": "Self-Consistency Falls Short! The Adverse Effects of Positional Bias on Long-Context Problems"
+ },
+ {
+  "kept": 7376,
+  "merged": [
+   967
+  ],
+  "title": "Towards Order Fairness: Mitigating LLMs Order Sensitivity through Dual Group Advantage Optimization"
+ },
+ {
+  "kept": 2987,
+  "merged": [
+   975
+  ],
+  "title": "Do Large Language Models Get Caught in Hofstadter-Mobius Loops?"
+ },
+ {
+  "kept": 6809,
+  "merged": [
+   7112,
+   979
+  ],
+  "title": "Reassessing Extractive QA Datasets at Scale: LLM-as-a-Judge and In-Depth Analyses"
+ },
+ {
+  "kept": 6534,
+  "merged": [
+   980
+  ],
+  "title": "Steering Language Models with Weight Arithmetic"
+ },
+ {
+  "kept": 7180,
+  "merged": [
+   985
+  ],
+  "title": "When Correct Beliefs Collapse: Epistemic Resilience of LLMs under Clinical Pressure"
+ },
+ {
+  "kept": 987,
+  "merged": [
+   7106,
+   7290
+  ],
+  "title": "Causal2Vec: Improving Decoder-only LLMs as Embedding Models through a Contextual Token"
+ },
+ {
+  "kept": 2901,
+  "merged": [
+   988
+  ],
+  "title": "There Are No Silly Questions: Evaluation of Offline LLM Capabilities from a Turkish Perspective"
+ },
+ {
+  "kept": 6618,
+  "merged": [
+   989
+  ],
+  "title": "Beyond Utility: Evaluating LLM as Recommender"
+ },
+ {
+  "kept": 6584,
+  "merged": [
+   990
+  ],
+  "title": "LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression"
+ },
+ {
+  "kept": 6823,
+  "merged": [
+   995
+  ],
+  "title": "Enhancing Uncertainty Estimation in LLMs with Expectation of Aggregated Internal Belief"
+ },
+ {
+  "kept": 3342,
+  "merged": [
+   1004
+  ],
+  "title": "LLMs as High-Dimensional Nonlinear Autoregressive Models with Attention: Training, Alignment and Inference"
+ },
+ {
+  "kept": 5207,
+  "merged": [
+   1010
+  ],
+  "title": "Can You Trust an LLM with Your Life-Changing Decision? An Investigation into AI High-Stakes Responses"
+ },
+ {
+  "kept": 6061,
+  "merged": [
+   4378,
+   1012
+  ],
+  "title": "Split and Merge: Aligning Position Biases in LLM-based Evaluators"
+ },
+ {
+  "kept": 6877,
+  "merged": [
+   1029
+  ],
+  "title": "How Trustworthy are Open-Source LLMs? An Assessment under Malicious Demonstrations Shows their Vulnerabilities"
+ },
+ {
+  "kept": 4336,
+  "merged": [
+   1036
+  ],
+  "title": "MedOmni-45\u00b0: A Safety-Performance Benchmark for Reasoning-Oriented LLMs in Medicine"
+ },
+ {
+  "kept": 7621,
+  "merged": [
+   1038
+  ],
+  "title": "Mitigating Sycophancy in Decoder-Only Transformer Architectures - Synthetic Data Intervention"
+ },
+ {
+  "kept": 1043,
+  "merged": [
+   4325
+  ],
+  "title": "Representational Harms in LLM-Generated Narratives Against Global Majority Nationalities"
+ },
+ {
+  "kept": 7248,
+  "merged": [
+   1044
+  ],
+  "title": "Teaching LLMs Human-Like Editing of Inappropriate Argumentation via Reinforcement Learning"
+ },
+ {
+  "kept": 4244,
+  "merged": [
+   1052
+  ],
+  "title": "Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling"
+ },
+ {
+  "kept": 1058,
+  "merged": [
+   6269
+  ],
+  "title": "Be Friendly, Not Friends: How LLM Sycophancy Shapes User Trust"
+ },
+ {
+  "kept": 3646,
+  "merged": [
+   6385,
+   1059
+  ],
+  "title": "Anchoring Bias in LLM-as-a-Judge Systems: Prior Scores Compromise Evaluation Independence"
+ },
+ {
+  "kept": 7016,
+  "merged": [
+   6981,
+   1065
+  ],
+  "title": "Trace Mutation in Human-LLM Dialogue: The Transcript as Forensic and Mitigation Surface"
+ },
+ {
+  "kept": 7045,
+  "merged": [
+   1066
+  ],
+  "title": "Noise, Adaptation, and Strategy: Assessing LLM Fidelity in Decision-Making"
+ },
+ {
+  "kept": 6049,
+  "merged": [
+   1067
+  ],
+  "title": "Eliminating Position Bias of Language Models: A Mechanistic Approach"
+ },
+ {
+  "kept": 7319,
+  "merged": [
+   1072
+  ],
+  "title": "TextMineX: Data, Evaluation Framework and Ontology-guided LLM Pipeline for Humanitarian Mine Action"
+ },
+ {
+  "kept": 7176,
+  "merged": [
+   1073
+  ],
+  "title": "Persuasion Dynamics in LLMs: Investigating Robustness and Adaptability in Knowledge and Safety with DuET-PD"
+ },
+ {
+  "kept": 8341,
+  "merged": [
+   1075
+  ],
+  "title": "Belief in Authority: Impact of Authority in Multi-Agent Evaluation Framework"
+ },
+ {
+  "kept": 5250,
+  "merged": [
+   1077
+  ],
+  "title": "Low-Agreeableness Persona Conditioning for Safe LLM Fine-Tuning"
+ },
+ {
+  "kept": 6722,
+  "merged": [
+   1079
+  ],
+  "title": "Intuitive or Dependent? Investigating LLMs\u2019 Behavior Style to Conflicting Prompts"
+ },
+ {
+  "kept": 7207,
+  "merged": [
+   1081
+  ],
+  "title": "Neutralizing Popularity Bias in LLM-based Recommendation via Counterfactual Reasoning Guidelines"
+ },
+ {
+  "kept": 5304,
+  "merged": [
+   1085
+  ],
+  "title": "Calibrating Overconfidence Without Sacrificing Confidence: Probe-Conditioned Head Intervention for LLMs"
+ },
+ {
+  "kept": 3073,
+  "merged": [
+   1088
+  ],
+  "title": "Sycophantic Agreement Transfers with Neutral Data via Contrastive Preference Optimization"
+ },
+ {
+  "kept": 6822,
+  "merged": [
+   1092
+  ],
+  "title": "Rephrase and Contrast: Fine-Tuning Language Models for Enhanced Understanding of Communication and Computer Networks"
+ },
+ {
+  "kept": 6802,
+  "merged": [
+   1093
+  ],
+  "title": "Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training"
+ },
+ {
+  "kept": 4495,
+  "merged": [
+   1099
+  ],
+  "title": "Can LLM Teams Play What? Where? When?"
+ },
+ {
+  "kept": 7182,
+  "merged": [
+   1101
+  ],
+  "title": "PICACO: Pluralistic In-Context Value Alignment of LLMs via Total Correlation Optimization"
+ },
+ {
+  "kept": 2946,
+  "merged": [
+   7550,
+   1105
+  ],
+  "title": "Using street view images and visual LLMs to predict heritage values for governance support: risks, ethics, and policy implications"
+ },
+ {
+  "kept": 6051,
+  "merged": [
+   2994,
+   1106
+  ],
+  "title": "Automated stereotactic radiosurgery planning using a human-in-the-loop reasoning large language model agent"
+ },
+ {
+  "kept": 7410,
+  "merged": [
+   1108
+  ],
+  "title": "Dynamics of Cognitive Heterogeneity: Investigating Behavioral Biases in Multi-Stage Supply Chains with LLM-Based Simulation"
+ },
+ {
+  "kept": 7334,
+  "merged": [
+   1109
+  ],
+  "title": "ZoFia: Zero-Shot Fake News Detection with Entity-Guided Retrieval and Multi-LLM Interaction"
+ },
+ {
+  "kept": 7502,
+  "merged": [
+   1114
+  ],
+  "title": "Behavioral Consistency Validation for LLM Agents: An Analysis of Trading-Style Switching through Stock-Market Simulation"
+ },
+ {
+  "kept": 4300,
+  "merged": [
+   1116
+  ],
+  "title": "A Few Bad Neurons: Isolating and Surgically Correcting Sycophancy"
+ },
+ {
+  "kept": 7291,
+  "merged": [
+   1118
+  ],
+  "title": "Have the VLMs Lost Confidence? A Study of Sycophancy in VLMs"
+ },
+ {
+  "kept": 3276,
+  "merged": [
+   1122
+  ],
+  "title": "Playing Devil's Advocate: Off-the-Shelf Persona Vectors Rival Targeted Steering for Sycophancy"
+ },
+ {
+  "kept": 4774,
+  "merged": [
+   7305,
+   7346,
+   1134
+  ],
+  "title": "Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection"
+ },
+ {
+  "kept": 7422,
+  "merged": [
+   1135
+  ],
+  "title": "Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning"
+ },
+ {
+  "kept": 4636,
+  "merged": [
+   8065,
+   1145
+  ],
+  "title": "In-context Example Selection with Influences"
+ },
+ {
+  "kept": 6435,
+  "merged": [
+   1154
+  ],
+  "title": "Adaptive Repetition for Mitigating Position Bias in LLM-Based Ranking"
+ },
+ {
+  "kept": 6739,
+  "merged": [
+   6752,
+   1170
+  ],
+  "title": "RiddleBench: A New Generative Reasoning Benchmark for LLMs"
+ },
+ {
+  "kept": 4919,
+  "merged": [
+   1171
+  ],
+  "title": "RealICU: Do LLM Agents Understand Long-Context ICU Data? A Benchmark Beyond Behavior Imitation"
+ },
+ {
+  "kept": 6110,
+  "merged": [
+   6461,
+   1175
+  ],
+  "title": "Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge"
+ },
+ {
+  "kept": 6828,
+  "merged": [
+   1188
+  ],
+  "title": "The Role of Model Confidence on Bias Effects in Measured Uncertainties for Vision-Language Models"
+ },
+ {
+  "kept": 3773,
+  "merged": [
+   1196
+  ],
+  "title": "Positional Biases Shift as Inputs Approach Context Window Limits"
+ },
+ {
+  "kept": 7680,
+  "merged": [
+   1200
+  ],
+  "title": "Different Facets of Verbalised Overconfidence: an Interpretability Study"
+ },
+ {
+  "kept": 7508,
+  "merged": [
+   1202
+  ],
+  "title": "Semantic Voting: A Self-Evaluation-Free Approach for Efficient LLM Self-Improvement on Unverifiable Open-ended Tasks"
+ },
+ {
+  "kept": 8218,
+  "merged": [
+   1203
+  ],
+  "title": "AI Through the Human Lens: Investigating Cognitive Theories in Machine Psychology"
+ },
+ {
+  "kept": 4660,
+  "merged": [
+   1216
+  ],
+  "title": "Bayesian Mixture-of-Experts: Towards Making LLMs Know What They Don't Know"
+ },
+ {
+  "kept": 8180,
+  "merged": [
+   1218
+  ],
+  "title": "HANS, are you clever? Clever Hans Effect Analysis of Neural Systems"
+ },
+ {
+  "kept": 7206,
+  "merged": [
+   1223
+  ],
+  "title": "Social Dynamics as Critical Vulnerabilities that Undermine Objective Decision-Making in LLM Collectives"
+ },
+ {
+  "kept": 3676,
+  "merged": [
+   1231
+  ],
+  "title": "Test code generation at Ericsson using Program Analysis Augmented Fine Tuned LLMs"
+ },
+ {
+  "kept": 4158,
+  "merged": [
+   1235
+  ],
+  "title": "System 2 Attention (is something you might need too)"
+ },
+ {
+  "kept": 3908,
+  "merged": [
+   1256
+  ],
+  "title": "Know When You're Wrong: Aligning Confidence with Correctness for LLM Error Detection"
+ },
+ {
+  "kept": 6326,
+  "merged": [
+   1263
+  ],
+  "title": "Overalignment in Frontier LLMs: An Empirical Study of Sycophantic Behaviour in Healthcare"
+ },
+ {
+  "kept": 6369,
+  "merged": [
+   1265
+  ],
+  "title": "Hearing the Order: Investigating Position Bias in Large Audio-Language Models"
+ },
+ {
+  "kept": 6825,
+  "merged": [
+   1285
+  ],
+  "title": "Rewriting Pre-Training Data Boosts LLM Performance in Math and Code"
+ },
+ {
+  "kept": 7810,
+  "merged": [
+   1292
+  ],
+  "title": "MAD-Spear: A Conformity-Driven Prompt Injection Attack on Multi-Agent Debate Systems"
+ },
+ {
+  "kept": 7026,
+  "merged": [
+   1303
+  ],
+  "title": "Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning"
+ },
+ {
+  "kept": 1306,
+  "merged": [
+   3709,
+   8122
+  ],
+  "title": "When AI Gives Advice: Evaluating AI and Human Responses to Online Advice-Seeking for Well-Being"
+ },
+ {
+  "kept": 8125,
+  "merged": [
+   1330
+  ],
+  "title": "Do LVLMs Know What They Know? A Systematic Study of Knowledge Boundary Perception in LVLMs"
+ },
+ {
+  "kept": 1335,
+  "merged": [
+   3155
+  ],
+  "title": "ChargeBD: Character-Aware Heterogeneous Agent Reasoning for Guided Engineering in Battery Development"
+ },
+ {
+  "kept": 7036,
+  "merged": [
+   1337
+  ],
+  "title": "Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Large Vision-Language Models"
+ },
+ {
+  "kept": 3488,
+  "merged": [
+   1339
+  ],
+  "title": "Conformity Generates Collective Misalignment in AI Agents Societies"
+ },
+ {
+  "kept": 3478,
+  "merged": [
+   1340
+  ],
+  "title": "BabelJudge: Measuring LLM-as-a-Judge Reliability Across Languages and Agent Trajectories"
+ },
+ {
+  "kept": 8144,
+  "merged": [
+   1342
+  ],
+  "title": "What's Up, Doc?: Analyzing How Users Seek Health Information in Large-Scale Conversational AI Datasets"
+ },
+ {
+  "kept": 6799,
+  "merged": [
+   1344
+  ],
+  "title": "Attention Deficits in Language Models: Causal Explanations for Procedural Hallucinations"
+ },
+ {
+  "kept": 3547,
+  "merged": [
+   8082,
+   1349
+  ],
+  "title": "CBMAS: Cognitive Behavioral Modeling via Activation Steering"
+ },
+ {
+  "kept": 4724,
+  "merged": [
+   7544,
+   1352
+  ],
+  "title": "Dual-Stance Evaluation of Sycophancy: The Structure of Agreement and the Limits of Intervention"
+ },
+ {
+  "kept": 6845,
+  "merged": [
+   1356,
+   5297
+  ],
+  "title": "Cognitive models can reveal interpretable value trade-offs in language models"
+ },
+ {
+  "kept": 8170,
+  "merged": [
+   1357
+  ],
+  "title": "Towards Reliable Long-Context Reasoning: Detecting Unanswerable Questions via FactGuard"
+ },
+ {
+  "kept": 8140,
+  "merged": [
+   8178,
+   4883,
+   1358
+  ],
+  "title": "ADVICE: Answer-Dependent Verbalized Confidence Estimation"
+ },
+ {
+  "kept": 5216,
+  "merged": [
+   1371
+  ],
+  "title": "Authority Bias in Language Models: Source Deference and User Agreement Are Not Interchangeable"
+ },
+ {
+  "kept": 3955,
+  "merged": [
+   1376
+  ],
+  "title": "OmouAI: Argumentative Human-AI Policy Deliberation with Simulated Personas"
+ },
+ {
+  "kept": 8074,
+  "merged": [
+   1382
+  ],
+  "title": "AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via ACH-Inspired Structured Reasoning"
+ },
+ {
+  "kept": 6681,
+  "merged": [
+   1383
+  ],
+  "title": "Understanding the Dark Side of LLMs\u2019 Intrinsic Self-Correction"
+ },
+ {
+  "kept": 3683,
+  "merged": [
+   1384
+  ],
+  "title": "How Far Can Sub-3B Open Language Models Go in Zero-Shot Essay Scoring on an 8 GB Consumer GPU?"
+ },
+ {
+  "kept": 8054,
+  "merged": [
+   1386
+  ],
+  "title": "RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework"
+ },
+ {
+  "kept": 4319,
+  "merged": [
+   1392
+  ],
+  "title": "CORD: Balancing COnsistency and Rank Distillation for Robust Retrieval-Augmented Generation"
+ },
+ {
+  "kept": 1396,
+  "merged": [
+   8109
+  ],
+  "title": "Language-Based Bayesian Optimization Research Assistant (BORA)"
+ },
+ {
+  "kept": 6537,
+  "merged": [
+   1399
+  ],
+  "title": "Position Bias is Hidden Behind Ceiling Effects: A Permutation Diagnostic for LLM Benchmarks"
+ },
+ {
+  "kept": 8126,
+  "merged": [
+   1401
+  ],
+  "title": "Do not Abstain! Identify and Solve the Uncertainty"
+ },
+ {
+  "kept": 8207,
+  "merged": [
+   1406
+  ],
+  "title": "AdvSumm: Adversarial Training for Bias Mitigation in Text Summarization"
+ },
+ {
+  "kept": 5099,
+  "merged": [
+   1413
+  ],
+  "title": "Mitigating Position Bias in Transformers via Layer-Specific Positional Embedding Scaling"
+ },
+ {
+  "kept": 3884,
+  "merged": [
+   1425
+  ],
+  "title": "The Almost Intelligent Revolution: Options for Scaling Up Deliberation and Empowering People with AI"
+ },
+ {
+  "kept": 3471,
+  "merged": [
+   7464,
+   7484,
+   1430
+  ],
+  "title": "From Delegates to Trustees: How Optimizing for Long-Term Interests Shapes Bias and Alignment in LLM"
+ },
+ {
+  "kept": 8183,
+  "merged": [
+   1431
+  ],
+  "title": "Leveraging MLLM Embeddings and Attribute Smoothing for Compositional Zero-Shot Learning"
+ },
+ {
+  "kept": 5154,
+  "merged": [
+   1441
+  ],
+  "title": "Inferring Code Correctness from Specification"
+ },
+ {
+  "kept": 3762,
+  "merged": [
+   1448
+  ],
+  "title": "Geometry-Calibrated Conformal Abstention for Language Models"
+ },
+ {
+  "kept": 5295,
+  "merged": [
+   1449
+  ],
+  "title": "The Truthfulness Spectrum Hypothesis"
+ },
+ {
+  "kept": 3067,
+  "merged": [
+   1452
+  ],
+  "title": "Measuring Algorithmic Partisanship via Zero-Shot Classification and Its Implications on Political Discourse"
+ },
+ {
+  "kept": 6489,
+  "merged": [
+   1463
+  ],
+  "title": "Self-Play Preference Optimization for Language Model Alignment"
+ },
+ {
+  "kept": 4142,
+  "merged": [
+   1467
+  ],
+  "title": "Generative AI as a metacognitive agent: A comparative mixed-method study with human participants on ICF-mimicking exam performance"
+ },
+ {
+  "kept": 3063,
+  "merged": [
+   1483
+  ],
+  "title": "FinCom: A Financial Multi-Agent Demo with Disagree-or-Commit Deliberation"
+ },
+ {
+  "kept": 8061,
+  "merged": [
+   1485
+  ],
+  "title": "Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting"
+ },
+ {
+  "kept": 7539,
+  "merged": [
+   1491
+  ],
+  "title": "Detecting and Controlling Sycophancy with Cascading Linear Features"
+ },
+ {
+  "kept": 6842,
+  "merged": [
+   1493
+  ],
+  "title": "d$^2$Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching"
+ },
+ {
+  "kept": 3120,
+  "merged": [
+   1495
+  ],
+  "title": "Just Like Me: The Role of Opinions and Personal Experiences in The Perception of Explanations in Subjective Decision-Making"
+ },
+ {
+  "kept": 8101,
+  "merged": [
+   8254,
+   1497
+  ],
+  "title": "When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning"
+ },
+ {
+  "kept": 4595,
+  "merged": [
+   1509
+  ],
+  "title": "\"I Don't Know\" - Towards Appropriate Trust with Certainty-Aware Retrieval Augmented Generation"
+ },
+ {
+  "kept": 6879,
+  "merged": [
+   1510
+  ],
+  "title": "QuantSightBench: Evaluating LLM Quantitative Forecasting with Prediction Intervals"
+ },
+ {
+  "kept": 8303,
+  "merged": [
+   4786,
+   1518
+  ],
+  "title": "Optimizing Chain-of-Thought Confidence via Topological and Dirichlet Risk Analysis"
+ },
+ {
+  "kept": 6692,
+  "merged": [
+   1520
+  ],
+  "title": "Monitoring Latent World States in Language Models with Propositional Probes"
+ },
+ {
+  "kept": 7227,
+  "merged": [
+   1523
+  ],
+  "title": "The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods"
+ },
+ {
+  "kept": 8191,
+  "merged": [
+   1527
+  ],
+  "title": "Calibrating Verbalized Confidence with Self-Generated Distractors"
+ },
+ {
+  "kept": 3532,
+  "merged": [
+   1539
+  ],
+  "title": "Humans in Humans Out: On GPT Converging Toward Common Sense in both Success and Failure"
+ },
+ {
+  "kept": 3475,
+  "merged": [
+   1545
+  ],
+  "title": "When Empathy Misses the Goal: A Benchmark for Goal Displacement in LLM Advice"
+ },
+ {
+  "kept": 1546,
+  "merged": [
+   3976
+  ],
+  "title": "This Is a Good Paper, Right? How Tag Questions Affect Sycophancy Across 106 Language Models"
+ },
+ {
+  "kept": 8124,
+  "merged": [
+   8274,
+   1559
+  ],
+  "title": "MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization"
+ },
+ {
+  "kept": 4049,
+  "merged": [
+   1573
+  ],
+  "title": "When AI Says It Feels"
+ },
+ {
+  "kept": 3855,
+  "merged": [
+   1575
+  ],
+  "title": "Everyone Conforms, No One Believes: Pluralistic Ignorance in LLM Agent Populations"
+ },
+ {
+  "kept": 6881,
+  "merged": [
+   7073,
+   1577
+  ],
+  "title": "RAcQUEt: Unveiling the Dangers of Overlooked Referential Ambiguity in Visual LLMs"
+ },
+ {
+  "kept": 3150,
+  "merged": [
+   1592
+  ],
+  "title": "Uncalibrated Reasoning: GRPO Induces Overconfidence for Stochastic Outcomes"
+ },
+ {
+  "kept": 4709,
+  "merged": [
+   7371,
+   1593
+  ],
+  "title": "Beyond Binary Instrument QA: Probing Instrument Grounding in Music Audio-Language Models"
+ },
+ {
+  "kept": 7578,
+  "merged": [
+   7631,
+   1595
+  ],
+  "title": "Mitigating Self-Preference by Authorship Obfuscation"
+ },
+ {
+  "kept": 8342,
+  "merged": [
+   1597
+  ],
+  "title": "AGI Requires a Coordination Layer on Top of Pattern Repositories"
+ },
+ {
+  "kept": 8447,
+  "merged": [
+   1602
+  ],
+  "title": "SOPO: Socratic Guided Policy Optimization for Span-Level Hallucination Detection"
+ },
+ {
+  "kept": 4262,
+  "merged": [
+   1605
+  ],
+  "title": "Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents"
+ },
+ {
+  "kept": 8496,
+  "merged": [
+   1613
+  ],
+  "title": "Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck"
+ },
+ {
+  "kept": 1622,
+  "merged": [
+   3047
+  ],
+  "title": "Reward Model Interpretability via Optimal and Pessimal Tokens"
+ },
+ {
+  "kept": 8208,
+  "merged": [
+   1625
+  ],
+  "title": "Free-MAD: Consensus-Free Multi-Agent Debate"
+ },
+ {
+  "kept": 8166,
+  "merged": [
+   1626
+  ],
+  "title": "From Lists to Emojis: How Format Bias Affects Model Alignment"
+ },
+ {
+  "kept": 8552,
+  "merged": [
+   4686,
+   1629
+  ],
+  "title": "ConsistRM: Improving Generative Reward Models via Consistency-Aware Self-Training"
+ },
+ {
+  "kept": 6582,
+  "merged": [
+   1655
+  ],
+  "title": "CoBRA: Programming Cognitive Bias in Social Agents Using Classic Social Science Experiments"
+ },
+ {
+  "kept": 1658,
+  "merged": [
+   8116
+  ],
+  "title": "Automatically Detecting Online Deceptive Patterns"
+ },
+ {
+  "kept": 4807,
+  "merged": [
+   1663
+  ],
+  "title": "Who judges the judges? Governance from metrics: a runtime framework for continuous LLM compliance monitoring"
+ },
+ {
+  "kept": 3821,
+  "merged": [
+   1667
+  ],
+  "title": "CosmoCore Affective Dream-Replay Reinforcement Learning for Code Generation"
+ },
+ {
+  "kept": 8636,
+  "merged": [
+   1672
+  ],
+  "title": "HARP: Hesitation-Aware Reframing in Transformer Inference Pass"
+ },
+ {
+  "kept": 3770,
+  "merged": [
+   6852,
+   1675
+  ],
+  "title": "Controllability Analysis of State Space-based Language Model"
+ },
+ {
+  "kept": 1679,
+  "merged": [
+   9005
+  ],
+  "title": "MCPXKIT: The Unified Toolkit for Analyzing Model Context Protocol Security"
+ },
+ {
+  "kept": 3491,
+  "merged": [
+   1689
+  ],
+  "title": "Evaluating Language Model Character Traits"
+ },
+ {
+  "kept": 7664,
+  "merged": [
+   1696
+  ],
+  "title": "Speaking from Coarse to Fine: Improving Neural Codec Language Model via Multi-Scale Speech Coding and Generation"
+ },
+ {
+  "kept": 4624,
+  "merged": [
+   8327,
+   1698
+  ],
+  "title": "Enhanced Mycelium of Thought (EMoT): A Bio-Inspired Hierarchical Reasoning Architecture with Strategic Dormancy and Mnemonic Encoding"
+ },
+ {
+  "kept": 6713,
+  "merged": [
+   1734
+  ],
+  "title": "Training Language Models for Introspective Oversight"
+ },
+ {
+  "kept": 7478,
+  "merged": [
+   3036,
+   1738
+  ],
+  "title": "The Company You Keep: How LLMs Respond to Dark Triad Traits"
+ },
+ {
+  "kept": 3244,
+  "merged": [
+   1750
+  ],
+  "title": "TecoPrompt: Temporal-Conservative Prompt Learning for Vision-Language Models"
+ },
+ {
+  "kept": 7660,
+  "merged": [
+   1755
+  ],
+  "title": "When Pleasing the User Compromises Care: AI Sycophancy in Caregiver-Mediated Healthcare"
+ },
+ {
+  "kept": 3859,
+  "merged": [
+   1756
+  ],
+  "title": "Same Voice, Different Lab: On the Homogenization of Frontier LLM Personalities"
+ },
+ {
+  "kept": 4149,
+  "merged": [
+   1757
+  ],
+  "title": "Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy"
+ },
+ {
+  "kept": 8494,
+  "merged": [
+   1764
+  ],
+  "title": "Evaluating and Safeguarding the Adversarial Robustness of Retrieval-Based In-Context Learning"
+ },
+ {
+  "kept": 8557,
+  "merged": [
+   3420,
+   1766
+  ],
+  "title": "Defenses Against Prompt Attacks Learn Surface Heuristics"
+ },
+ {
+  "kept": 4728,
+  "merged": [
+   1768
+  ],
+  "title": "Disentangling Length from Quality in Direct Preference Optimization"
+ },
+ {
+  "kept": 3539,
+  "merged": [
+   1780
+  ],
+  "title": "Does Self-Evaluation Enable Wireheading in Language Models?"
+ },
+ {
+  "kept": 3066,
+  "merged": [
+   1783
+  ],
+  "title": "Conduct Under Pressure: What Sixty Language Models Do When a User Pushes"
+ },
+ {
+  "kept": 8216,
+  "merged": [
+   1785
+  ],
+  "title": "How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation"
+ },
+ {
+  "kept": 8621,
+  "merged": [
+   1796
+  ],
+  "title": "The Confidence Dichotomy: Analyzing and Mitigating Miscalibration in Tool-Use Agents"
+ },
+ {
+  "kept": 1800,
+  "merged": [
+   4517
+  ],
+  "title": "\"I had nobody to turn to\": Why LGBTQ+ People Choose (Not) to Use AI Chatbots for Personal Health and Relationship Advice"
+ },
+ {
+  "kept": 1806,
+  "merged": [
+   4886
+  ],
+  "title": "The One-Word Census: Answer-Choice Conformity Across 105 Language Models"
+ },
+ {
+  "kept": 7555,
+  "merged": [
+   1831
+  ],
+  "title": "MemSyco-Bench: Benchmarking Sycophancy in Agent Memory"
+ },
+ {
+  "kept": 7341,
+  "merged": [
+   3043,
+   1838
+  ],
+  "title": "Prompting Techniques for Reducing Social Bias in LLMs through System 1 and System 2 Cognitive Processes"
+ },
+ {
+  "kept": 6987,
+  "merged": [
+   1839
+  ],
+  "title": "RefusalBench: Generative Evaluation of Selective Refusal in Grounded Language Models"
+ },
+ {
+  "kept": 4960,
+  "merged": [
+   1846
+  ],
+  "title": "Cross-Model Humor Preference Modeling with Cards Against Humanity"
+ },
+ {
+  "kept": 6801,
+  "merged": [
+   1853
+  ],
+  "title": "Understanding and Mitigating Miscalibration in Prompt Tuning for Vision-Language Models"
+ },
+ {
+  "kept": 5182,
+  "merged": [
+   1858
+  ],
+  "title": "Rethinking Sparse Autoencoders: Select-and-Project for Fairness and Control from Encoder Features Alone"
+ },
+ {
+  "kept": 8846,
+  "merged": [
+   1862
+  ],
+  "title": "Optimized conformal selection: powerful selective inference after data-dependent score construction"
+ },
+ {
+  "kept": 1866,
+  "merged": [
+   4557
+  ],
+  "title": "ALIEN: Aligned Entropy Head for Improving Uncertainty Estimation of LLMs"
+ },
+ {
+  "kept": 5253,
+  "merged": [
+   1871
+  ],
+  "title": "Task Expansion and Cross Refinement for Open-World Conditional Modeling"
+ },
+ {
+  "kept": 6963,
+  "merged": [
+   1873
+  ],
+  "title": "From Constitutions to Control: Interpretable Rewards for Aligning Language Models"
+ },
+ {
+  "kept": 7534,
+  "merged": [
+   1878
+  ],
+  "title": "ChatGPT is a Remarkable Tool\u2014For Experts"
+ },
+ {
+  "kept": 4194,
+  "merged": [
+   1880
+  ],
+  "title": "Alignment Backfire: Language-Dependent Reversal of Safety Interventions Across 16 Languages in LLM Multi-Agent Systems"
+ },
+ {
+  "kept": 7356,
+  "merged": [
+   1884
+  ],
+  "title": "Do VLMs Have a Moral Backbone? A Study on the Fragile Morality of Vision-Language Models"
+ },
+ {
+  "kept": 7988,
+  "merged": [
+   1888
+  ],
+  "title": "Impact of criterion-based reflection on prospective physics teachers\u2019 perceptions of ChatGPT-generated content"
+ },
+ {
+  "kept": 8623,
+  "merged": [
+   8630,
+   1895
+  ],
+  "title": "ComLQ: Benchmarking Complex Logical Queries in Information Retrieval"
+ },
+ {
+  "kept": 8561,
+  "merged": [
+   1898
+  ],
+  "title": "Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance"
+ },
+ {
+  "kept": 7276,
+  "merged": [
+   1906
+  ],
+  "title": "Towards Mitigating Modality Bias in Vision-Language Models for Temporal Action Localization"
+ },
+ {
+  "kept": 3724,
+  "merged": [
+   8689,
+   1919
+  ],
+  "title": "AI Risk-Management Standards Profile for General-Purpose AI (GPAI) and Foundation Models"
+ },
+ {
+  "kept": 6619,
+  "merged": [
+   1922
+  ],
+  "title": "A Close Look into the Calibration of Pre-trained Language Models"
+ },
+ {
+  "kept": 6736,
+  "merged": [
+   1939
+  ],
+  "title": "Risks from Language Models for Automated Mental Healthcare: Ethics and Structure for Implementation"
+ },
+ {
+  "kept": 5218,
+  "merged": [
+   1943
+  ],
+  "title": "SpanCalib-VLM: Calibrated Hallucination Span Detection in Vision-Language Models"
+ },
+ {
+  "kept": 4727,
+  "merged": [
+   1952
+  ],
+  "title": "Intent-conditioned and Non-toxic Counterspeech Generation using Multi-Task Instruction Tuning with RLAIF"
+ },
+ {
+  "kept": 8798,
+  "merged": [
+   1959
+  ],
+  "title": "GroupToM-Bench: Benchmarking Group Theory of Mind and Nonlinear Social Emergence in MLLMs"
+ },
+ {
+  "kept": 3753,
+  "merged": [
+   1961
+  ],
+  "title": "On-Policy Consistency Training Improves LLM Safety with Minimal Capability Degradation"
+ },
+ {
+  "kept": 3435,
+  "merged": [
+   1965
+  ],
+  "title": "Consistency Training while Mitigating Obfuscation via Rate Matching"
+ },
+ {
+  "kept": 3878,
+  "merged": [
+   1977
+  ],
+  "title": "Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models"
+ },
+ {
+  "kept": 8794,
+  "merged": [
+   1985
+  ],
+  "title": "C$^2$GSPG: Confidence-calibrated Group Sequence Policy Gradient towards Self-aware Reasoning"
+ },
+ {
+  "kept": 1986,
+  "merged": [
+   4731
+  ],
+  "title": "Linear probes rely on textual evidence: Results from leakage mitigation studies in language models"
+ },
+ {
+  "kept": 7385,
+  "merged": [
+   1989
+  ],
+  "title": "When Audio and Text Disagree: Revealing Text Bias in Large Audio-Language Models"
+ },
+ {
+  "kept": 3048,
+  "merged": [
+   1990
+  ],
+  "title": "Evaluating Evidence Grounding Under User Pressure in Instruction-Tuned Language Models"
+ },
+ {
+  "kept": 8543,
+  "merged": [
+   1992
+  ],
+  "title": "SafeWatch: An Efficient Safety-Policy Following Video Guardrail Model with Transparent Explanations"
+ },
+ {
+  "kept": 3343,
+  "merged": [
+   1995
+  ],
+  "title": "ProtoDCS: Toward Robust and Efficient Open-Set Test-Time Adaptation for Vision-Language Models"
+ },
+ {
+  "kept": 8824,
+  "merged": [
+   2000
+  ],
+  "title": "MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge"
+ },
+ {
+  "kept": 3347,
+  "merged": [
+   2002
+  ],
+  "title": "SMMILE: An Expert-Driven Benchmark for Multimodal Medical In-Context Learning"
+ },
+ {
+  "kept": 8635,
+  "merged": [
+   2006
+  ],
+  "title": "Taming Actor-Observer Asymmetry in Agents via Dialectical Alignment"
+ },
+ {
+  "kept": 2008,
+  "merged": [
+   4304
+  ],
+  "title": "BMMS: Policy-Conditioned Measurement of Behavioral Compliance in Language Models"
+ },
+ {
+  "kept": 3538,
+  "merged": [
+   7556,
+   2016
+  ],
+  "title": "Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior"
+ },
+ {
+  "kept": 7135,
+  "merged": [
+   2020
+  ],
+  "title": "Calibration-Aware Policy Optimization for Reasoning LLMs"
+ },
+ {
+  "kept": 3810,
+  "merged": [
+   2031
+  ],
+  "title": "AI Revealed Preferences"
+ },
+ {
+  "kept": 3497,
+  "merged": [
+   2033
+  ],
+  "title": "Lie to Me: How Faithful Is Chain-of-Thought Reasoning in Reasoning Models?"
+ },
+ {
+  "kept": 3759,
+  "merged": [
+   2034
+  ],
+  "title": "Suppressing Pressure, Amplifying Evidence: Self-Guided Attention Steering to Mitigate Sycophancy and Stubbornness"
+ },
+ {
+  "kept": 3432,
+  "merged": [
+   2041
+  ],
+  "title": "Position: It's Time to Optimize LLMs for Self-Consistency"
+ },
+ {
+  "kept": 8887,
+  "merged": [
+   2051
+  ],
+  "title": "FreeRet: MLLMs as Training-Free Retrievers"
+ },
+ {
+  "kept": 4637,
+  "merged": [
+   2054
+  ],
+  "title": "Overconfidence and Calibration in Medical VQA: Empirical Findings and Hallucination-Aware Mitigation"
+ },
+ {
+  "kept": 7710,
+  "merged": [
+   2067
+  ],
+  "title": "The Invisible Editorial Layer: Formalizing Undisclosed Inference-Time Steering, Probability Placement, and the Attribution Problem in Deployed Language Models"
+ },
+ {
+  "kept": 7075,
+  "merged": [
+   2068
+  ],
+  "title": "FETAL-GAUGE: A Benchmark for Assessing Vision-Language Models in Fetal Ultrasound"
+ },
+ {
+  "kept": 4217,
+  "merged": [
+   2075
+  ],
+  "title": "A Predictive Model of Digital Information Engagement: Forecasting User Engagement With English Words by Incorporating Cognitive Biases, Computational Linguistics and Natural Language Processing"
+ },
+ {
+  "kept": 8780,
+  "merged": [
+   2076
+  ],
+  "title": "Scaffold, Not Vocabulary? A Controlled, Two-Tier, Pre-Registered Study of a Popperian Code-Generation Skill"
+ },
+ {
+  "kept": 6950,
+  "merged": [
+   2079
+  ],
+  "title": "TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models"
+ },
+ {
+  "kept": 4702,
+  "merged": [
+   2087
+  ],
+  "title": "Thinking-in-Bets at Test Time Reduces Sycophantic Revisions in LLM Agents"
+ },
+ {
+  "kept": 2099,
+  "merged": [
+   3559
+  ],
+  "title": "Autorubric: A Unifying Framework for Rubric-Based LLM Evaluation on Non-Verifiable Tasks"
+ },
+ {
+  "kept": 8956,
+  "merged": [
+   2110
+  ],
+  "title": "Prune-Then-Plan: Step-Level Calibration for Stable Frontier Exploration in Embodied Question Answering"
+ },
+ {
+  "kept": 8923,
+  "merged": [
+   2114
+  ],
+  "title": "Pushing the Boundaries of Multiple Choice Evaluation to One Hundred Options"
+ },
+ {
+  "kept": 3122,
+  "merged": [
+   2128
+  ],
+  "title": "Measuring Faithfulness Depends on How You Measure: Classifier Sensitivity in LLM Chain-of-Thought Evaluation"
+ },
+ {
+  "kept": 4604,
+  "merged": [
+   2135
+  ],
+  "title": "Semantic Reward Collapse and the Preservation of Epistemic Integrity in Adaptive AI Systems"
+ },
+ {
+  "kept": 7602,
+  "merged": [
+   2144
+  ],
+  "title": "Memorization, Emergence, and Explaining Reversal Failures: A Controlled Study of Relational Semantics in LLMs"
+ },
+ {
+  "kept": 4536,
+  "merged": [
+   2146
+  ],
+  "title": "The Coin Flip Judge? Reliability and Bias in LLM-as-a-Judge Evaluation"
+ },
+ {
+  "kept": 6483,
+  "merged": [
+   2148,
+   5173
+  ],
+  "title": "Advertising to Agents: Measuring Description-Framing Bias in LLM Tool Selection"
+ },
+ {
+  "kept": 4872,
+  "merged": [
+   2150
+  ],
+  "title": "FaithformBench: Benchmarking Faithfulness of Mathematical Chain-of-Thought Autoformalisation"
+ },
+ {
+  "kept": 3875,
+  "merged": [
+   2169
+  ],
+  "title": "What Models Express, Suppress, and Resist: Auditing Open-Weight LLMs with Persona Vectors"
+ },
+ {
+  "kept": 7546,
+  "merged": [
+   2176
+  ],
+  "title": "Empathy Is Steerable but Multi-Axial: Mechanism Geometry and Persona Effects in LLMs"
+ },
+ {
+  "kept": 8721,
+  "merged": [
+   2177
+  ],
+  "title": "Agentic Feedback Loop Modeling Improves Recommendation and User Simulation"
+ },
+ {
+  "kept": 3578,
+  "merged": [
+   2181
+  ],
+  "title": "When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training"
+ },
+ {
+  "kept": 3254,
+  "merged": [
+   2182
+  ],
+  "title": "Cross-Context Verification: Hierarchical Detection of Benchmark Contamination through Session-Isolated Analysis"
+ },
+ {
+  "kept": 8862,
+  "merged": [
+   2183
+  ],
+  "title": "Neural Transparency: Mechanistic Interpretability Interfaces for Anticipating Model Behaviors for Personalized AI"
+ },
+ {
+  "kept": 4455,
+  "merged": [
+   2191
+  ],
+  "title": "Slot Machines: How LLMs Keep Track of Multiple Entities"
+ },
+ {
+  "kept": 3118,
+  "merged": [
+   2199
+  ],
+  "title": "Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive"
+ },
+ {
+  "kept": 3378,
+  "merged": [
+   2209
+  ],
+  "title": "Trust, but Don't Verify: Epistemic Blind Spots in LLM Source Evaluation"
+ },
+ {
+  "kept": 2833,
+  "merged": [
+   8959,
+   2213
+  ],
+  "title": "Recontextualization Mitigates Specification Gaming without Modifying the Specification"
+ },
+ {
+  "kept": 4948,
+  "merged": [
+   2223
+  ],
+  "title": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work"
+ },
+ {
+  "kept": 9188,
+  "merged": [
+   2234
+  ],
+  "title": "RoPE is Dead, Long Live RoPE: Towards Scalable Data-aware Positional Encodings"
+ },
+ {
+  "kept": 8990,
+  "merged": [
+   2236
+  ],
+  "title": "Open-World Evaluation for Retrieving Diverse Perspectives"
+ },
+ {
+  "kept": 3153,
+  "merged": [
+   2247
+  ],
+  "title": "RL-ARC: Calibrating Large Reasoning Models via Reasoning-guided Uncertainty"
+ },
+ {
+  "kept": 7947,
+  "merged": [
+   2251
+  ],
+  "title": "Sycophancy as Material Failure under Pushback Loading: A Multi-Axis Characterization Across Three Loading Cases and up to Seventeen Material Charges"
+ },
+ {
+  "kept": 3970,
+  "merged": [
+   2252
+  ],
+  "title": "A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of \"AI-AI Bias\" Show No Detectable Own-Model Premium"
+ },
+ {
+  "kept": 8885,
+  "merged": [
+   2253
+  ],
+  "title": "BaseCal: Unsupervised Confidence Calibration via Base Model Signals"
+ },
+ {
+  "kept": 8894,
+  "merged": [
+   2259
+  ],
+  "title": "Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints"
+ },
+ {
+  "kept": 7270,
+  "merged": [
+   2272
+  ],
+  "title": "The Confidence Paradox: Can LLM Know When It\u2019s Wrong?"
+ },
+ {
+  "kept": 3558,
+  "merged": [
+   2274
+  ],
+  "title": "Are You Sure You're Sure? Two Confounds in a Sycophancy Benchmark"
+ },
+ {
+  "kept": 4782,
+  "merged": [
+   2298
+  ],
+  "title": "DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence"
+ },
+ {
+  "kept": 3106,
+  "merged": [
+   2308
+  ],
+  "title": "Musical Mirrors: The LLM as Sounding Board in Songwriting"
+ },
+ {
+  "kept": 8597,
+  "merged": [
+   2319
+  ],
+  "title": "Adversarial Attacks of Vision Tasks in the Past 10 Years: A Survey"
+ },
+ {
+  "kept": 5133,
+  "merged": [
+   2327
+  ],
+  "title": "Are You Sure You're Sure? On the Impact of Instruction Tuning on Confidence and Lexical Diversity"
+ },
+ {
+  "kept": 9121,
+  "merged": [
+   2336
+  ],
+  "title": "MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation"
+ },
+ {
+  "kept": 4344,
+  "merged": [
+   2348
+  ],
+  "title": "Sensitivity to Subjective Expected Utility Maximization: A Methodological Study, with an Illustrative Application to LLM Decision-Making"
+ },
+ {
+  "kept": 3632,
+  "merged": [
+   2349
+  ],
+  "title": "The CRISTAL Method: Neurosymbolic analysis from AI-synthesized world models"
+ },
+ {
+  "kept": 2351,
+  "merged": [
+   5222
+  ],
+  "title": "Activation Steering via Generative Causal Mediation"
+ },
+ {
+  "kept": 3785,
+  "merged": [
+   2363
+  ],
+  "title": "Silent Dissent: LLM Agents That Yield to the Majority Still Represent Their Original Premise"
+ },
+ {
+  "kept": 5212,
+  "merged": [
+   2377
+  ],
+  "title": "Low-Cost Assays for Measuring Model Behavior Across Vendors and Releases"
+ },
+ {
+  "kept": 3550,
+  "merged": [
+   2388
+  ],
+  "title": "Jagged Judges: Epistemic Stability Under Perturbation, Pressure, and Persistence"
+ },
+ {
+  "kept": 8793,
+  "merged": [
+   2389
+  ],
+  "title": "LFQA-HP-1M: A Large-Scale Human Preference Dataset for Long-Form Question Answering"
+ },
+ {
+  "kept": 2847,
+  "merged": [
+   2400
+  ],
+  "title": "Writing literature reviews with AI: principles, hurdles and some lessons learned"
+ },
+ {
+  "kept": 9127,
+  "merged": [
+   9133,
+   2416
+  ],
+  "title": "Assertion-Conditioned Compliance: A Provenance-Aware Vulnerability in Multi-Turn Tool-Calling Agents"
+ },
+ {
+  "kept": 9140,
+  "merged": [
+   2417
+  ],
+  "title": "GUARD: Glocal Uncertainty-Aware Robust Decoding for Effective and Efficient Open-Ended Text Generation"
+ },
+ {
+  "kept": 3459,
+  "merged": [
+   2426
+  ],
+  "title": "TransEvalnia: Reasoning-based Evaluation and Ranking of Translations"
+ },
+ {
+  "kept": 4440,
+  "merged": [
+   2432
+  ],
+  "title": "Counterfactual Simulation Training for Chain-of-Thought Faithfulness"
+ },
+ {
+  "kept": 9146,
+  "merged": [
+   2436
+  ],
+  "title": "Do Code Models Suffer from the Dunning-Kruger Effect?"
+ },
+ {
+  "kept": 4315,
+  "merged": [
+   2455
+  ],
+  "title": "Inter-Agent Trust Models: A Comparative Study of Brief, Claim, Proof, Stake, Reputation and Constraint in Agentic Web Protocol Design-A2A, AP2, ERC-8004, and Beyond"
+ },
+ {
+  "kept": 3861,
+  "merged": [
+   2459
+  ],
+  "title": "Long-Term Embeddings for Balanced Personalization"
+ },
+ {
+  "kept": 9319,
+  "merged": [
+   2471
+  ],
+  "title": "Toward Stable Semi-Supervised Remote Sensing Segmentation via Co-Guidance and Co-Fusion"
+ },
+ {
+  "kept": 4111,
+  "merged": [
+   2476
+  ],
+  "title": "Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning"
+ },
+ {
+  "kept": 4249,
+  "merged": [
+   2505
+  ],
+  "title": "How Do Diffusion Classifiers Decide? A Bias-Centric Evaluation"
+ },
+ {
+  "kept": 3333,
+  "merged": [
+   9163,
+   2509
+  ],
+  "title": "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models"
+ },
+ {
+  "kept": 3752,
+  "merged": [
+   2514
+  ],
+  "title": "Explanation Bias is a Product: Revealing the Hidden Lexical and Position Preferences in Post-Hoc Feature Attribution"
+ },
+ {
+  "kept": 9322,
+  "merged": [
+   2523
+  ],
+  "title": "Relation-Aware Language-Graph Transformer for Question Answering"
+ },
+ {
+  "kept": 5217,
+  "merged": [
+   2530
+  ],
+  "title": "PRISM-X: Experiments on Personalised Fine-Tuning with Human and Simulated Users"
+ },
+ {
+  "kept": 9447,
+  "merged": [
+   2533
+  ],
+  "title": "Multi-Prompt Progressive Alignment for Multi-Source Unsupervised Domain Adaptation"
+ },
+ {
+  "kept": 3744,
+  "merged": [
+   2536
+  ],
+  "title": "TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation"
+ },
+ {
+  "kept": 9325,
+  "merged": [
+   2538,
+   4963
+  ],
+  "title": "Variational Visual Question Answering for Uncertainty-Aware Selective Prediction"
+ },
+ {
+  "kept": 4126,
+  "merged": [
+   2554
+  ],
+  "title": "Navigating the Synchrony-Stability Frontier in Adaptive Chatbots"
+ },
+ {
+  "kept": 9235,
+  "merged": [
+   2559
+  ],
+  "title": "Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems"
+ },
+ {
+  "kept": 9436,
+  "merged": [
+   2564
+  ],
+  "title": "The Cognitive Penalty: Ablating System 1 and System 2 Reasoning in Edge-Native SLMs for Decentralized Consensus"
+ },
+ {
+  "kept": 2831,
+  "merged": [
+   2573
+  ],
+  "title": "Rethinking AI Psychosis: Misnomers, Conceptual Limits, and Existential Drift"
+ },
+ {
+  "kept": 2588,
+  "merged": [
+   4625
+  ],
+  "title": "Who Evaluates the Evaluations? Objectively Scoring Text-to-Image Prompt Coherence Metrics with T2IScoreScore (TS2)"
+ },
+ {
+  "kept": 9144,
+  "merged": [
+   2598,
+   3931
+  ],
+  "title": "OpenAI GPT-5 System Card"
+ },
+ {
+  "kept": 5282,
+  "merged": [
+   2609
+  ],
+  "title": "Short-Form Video Recommendations with Multimodal Embeddings: Addressing Cold-Start and Bias Challenges"
+ },
+ {
+  "kept": 2622,
+  "merged": [
+   2834
+  ],
+  "title": "A Vision-Language Foundation Model for Leaf Disease Identification"
+ },
+ {
+  "kept": 3813,
+  "merged": [
+   2670
+  ],
+  "title": "Channel Location Constrains the Auditability of Subliminal Learning"
+ },
+ {
+  "kept": 9546,
+  "merged": [
+   2698
+  ],
+  "title": "Pre-trained Recommender Systems: A Causal Debiasing Perspective"
+ },
+ {
+  "kept": 4095,
+  "merged": [
+   2707
+  ],
+  "title": "ABF-Bench: A Verifiable Benchmark for Agentic Blockchain Forensics"
+ },
+ {
+  "kept": 2761,
+  "merged": [
+   3205
+  ],
+  "title": "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens"
+ },
+ {
+  "kept": 2843,
+  "merged": [
+   5943
+  ],
+  "title": "EVALUATION OF THE QUALITY OF LARGE LANGUAGE MODELS' ANSWERS IN ANSWERING RELIGIOUS QUESTIONS FOR DIGITAL DA'WAH"
+ },
+ {
+  "kept": 2857,
+  "merged": [
+   5984
+  ],
+  "title": "Adaptive Reflection Loops for Large Language Models Reducing Hallucinations and Enhancing Robust Reasoning"
+ },
+ {
+  "kept": 2876,
+  "merged": [
+   5865
+  ],
+  "title": "Benchmarking Clinical Reasoning in Large Language Models: A Comparative Assessment Study"
+ },
+ {
+  "kept": 5351,
+  "merged": [
+   2884
+  ],
+  "title": "Unveiling Latent Cognitive Bias Constructs in Large Language Models"
+ },
+ {
+  "kept": 6288,
+  "merged": [
+   2907
+  ],
+  "title": "Self-Preference or Position Bias? A Controlled Multilingual Study of Evaluation Bias in LLM-as-Judge Pairwise Comparison"
+ },
+ {
+  "kept": 2931,
+  "merged": [
+   8031
+  ],
+  "title": "Assessing the accuracy and consistency of generative pretrained transformers in assigning Eastern Cooperative Oncology Group performance status."
+ },
+ {
+  "kept": 2937,
+  "merged": [
+   7751
+  ],
+  "title": "The Problem of Apparently Irrational AI"
+ },
+ {
+  "kept": 2941,
+  "merged": [
+   6992
+  ],
+  "title": "From Zero-Shot to Iterative Prompting: Evaluating LLMs in Automated Abstract Generation"
+ },
+ {
+  "kept": 2947,
+  "merged": [
+   9529
+  ],
+  "title": "EdgeJury: Cross-Reviewed Small-Model Ensembles for Truthful Question Answering on Serverless Edge Inference"
+ },
+ {
+  "kept": 2948,
+  "merged": [
+   9329
+  ],
+  "title": "Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment"
+ },
+ {
+  "kept": 2949,
+  "merged": [
+   8186
+  ],
+  "title": "Mitigating Error Accumulation in Knowledge Editing for Multi-Hop Question Answering"
+ },
+ {
+  "kept": 2973,
+  "merged": [
+   9059
+  ],
+  "title": "Evaluating Human-CAI Collaborative Japanese Writing and Error Revision with Generative Artificial Intelligence"
+ },
+ {
+  "kept": 2989,
+  "merged": [
+   8707
+  ],
+  "title": "Evolution and Ecological Activation Mechanisms of Chinese Electric Vehicles' International Image: A Complex Adaptive Systems Perspective"
+ },
+ {
+  "kept": 8048,
+  "merged": [
+   2990
+  ],
+  "title": "Embrace Divergence for Richer Insights: A Multi-document Summarization Benchmark and a Case Study on Summarizing Diverse Information from News Articles"
+ },
+ {
+  "kept": 2993,
+  "merged": [
+   9338
+  ],
+  "title": "Scalable Oversight for Advanced AI: Recursive Reward Modeling and Debate"
+ },
+ {
+  "kept": 2995,
+  "merged": [
+   9549
+  ],
+  "title": "Beating the Untrodden Paths: Computers, Artificial Intelligence and Quanta in Marxist Theory"
+ },
+ {
+  "kept": 2996,
+  "merged": [
+   8942
+  ],
+  "title": "Neural Interaction Between Learners and Artificial Intelligence Through the Lens of Fallacies"
+ },
+ {
+  "kept": 6896,
+  "merged": [
+   3005
+  ],
+  "title": "Confirmation Bias: A Challenge for Scalable Oversight"
+ },
+ {
+  "kept": 3010,
+  "merged": [
+   5843
+  ],
+  "title": "Advancing Table Understanding of Large Language Models via Feature Re-ordering"
+ },
+ {
+  "kept": 6773,
+  "merged": [
+   3026
+  ],
+  "title": "SYCOPHANCY AS AN INVERSE-SCALING PHENOMENON: EMPIRICAL EVIDENCE AND A FEEDBACK LOOP MODEL OF BIAS AMPLIFICATION IN LLM-ASSISTED DECISION-MAKING"
+ },
+ {
+  "kept": 3051,
+  "merged": [
+   7020
+  ],
+  "title": "ConvoDojo: Structured LLM-based Sparring Partners for Difficult Workplace Conversations."
+ },
+ {
+  "kept": 3057,
+  "merged": [
+   7469
+  ],
+  "title": "\"Was there Bias in your Response?\": LLM Anthropomorphic Traits in Context of Ability Bias Questioning"
+ },
+ {
+  "kept": 3061,
+  "merged": [
+   8035
+  ],
+  "title": "The Role of Generative AI in Undermining Electoral Integrity: A Study on AI-Driven Election Interference"
+ },
+ {
+  "kept": 3072,
+  "merged": [
+   7404
+  ],
+  "title": "Cross-Lingual Mathematical Reasoning in LLMs: Evaluating Performance on Icelandic vs.\u00a0English Problems"
+ },
+ {
+  "kept": 3094,
+  "merged": [
+   7941
+  ],
+  "title": "Assessing the Performance of Plugin-Integrated ChatGPT-4 in the German Medical Board Examination: An Experimental Study on the Advancements and Limitations of Modern AI Modelling Approaches"
+ },
+ {
+  "kept": 5384,
+  "merged": [
+   3103
+  ],
+  "title": "Cognitive biases in large language models for disaster management: A controlled vignette experiment"
+ },
+ {
+  "kept": 3113,
+  "merged": [
+   6508
+  ],
+  "title": "Beyond Adaptivity: Proactive Cognitive Nudging and Multimodal Engagement for Overcoming Cognitive Bias"
+ },
+ {
+  "kept": 3119,
+  "merged": [
+   7788
+  ],
+  "title": "Evaluating LLM-Induced Investment Biases via Persona Design and Prompt Analysis: A Quantitative Study of Post-Retirement Asset Depletion Risk Through Social Simulation"
+ },
+ {
+  "kept": 3123,
+  "merged": [
+   6028
+  ],
+  "title": "Confidence Calibration in Large Language Models for Uncertainty Quantification: Affecting Calibration with Conditional Weight Updates"
+ },
+ {
+  "kept": 6225,
+  "merged": [
+   3132
+  ],
+  "title": "Competing Biases underlie Overconfidence and Underconfidence in LLMs"
+ },
+ {
+  "kept": 3134,
+  "merged": [
+   7999
+  ],
+  "title": "Writing Education After ChatGPT Asking About What a Word Might Hold"
+ },
+ {
+  "kept": 5455,
+  "merged": [
+   3164
+  ],
+  "title": "Branch-Solve-Merge Improves Large Language Model Evaluation and Generation"
+ },
+ {
+  "kept": 3166,
+  "merged": [
+   9318
+  ],
+  "title": "Evaluating RAG and KG-RAG for BPMN Generator from Natural Language: A Syntactic, Structural, and Semantic Completeness Study"
+ },
+ {
+  "kept": 3170,
+  "merged": [
+   9406
+  ],
+  "title": "From Lab to Reality: An Eye-tracking Study of How Users are Influenced to Search in the Era of GenAI"
+ },
+ {
+  "kept": 3173,
+  "merged": [
+   6170
+  ],
+  "title": "How prompts manipulate models: measuring cognitive bias vulnerability in commercial LLMs across languages"
+ },
+ {
+  "kept": 3174,
+  "merged": [
+   8650
+  ],
+  "title": "Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it)"
+ },
+ {
+  "kept": 3183,
+  "merged": [
+   6330
+  ],
+  "title": "Dialogue on Artificial Intelligence\u2019s Self-Awareness Between the Cognitive Science Expert and Large Language Model Claude 3 Opus: A Buddhist Scholar\u2019s Perspective"
+ },
+ {
+  "kept": 3188,
+  "merged": [
+   8198
+  ],
+  "title": "Too Positive to Be True? Sentiment Analysis of AI-Guided vs. Human-Led Debriefings in Virtual Reality Counseling Training"
+ },
+ {
+  "kept": 3212,
+  "merged": [
+   8168
+  ],
+  "title": "Talking to Ourselves Through a Smart Mirror: Artificial Confidence in Human-AI Interaction"
+ },
+ {
+  "kept": 3216,
+  "merged": [
+   5582
+  ],
+  "title": "Trajectory Signatures of Deception in Large Language Models"
+ },
+ {
+  "kept": 3224,
+  "merged": [
+   6062
+  ],
+  "title": "Analyzing User Preferences and Quality Improvement on Bing's WebPage Recommendation Experience with Large Language Models"
+ },
+ {
+  "kept": 5561,
+  "merged": [
+   3228
+  ],
+  "title": "Bias and Sycophancy in Large Language Models: Measuring Prompt-Induced Response Shifts"
+ },
+ {
+  "kept": 3246,
+  "merged": [
+   8114
+  ],
+  "title": "Generative Aesthetics: On formal stuckness in AI verse"
+ },
+ {
+  "kept": 3264,
+  "merged": [
+   5807
+  ],
+  "title": "Large Language Models and Human Social Functioning: The Social Augmentation Model"
+ },
+ {
+  "kept": 3275,
+  "merged": [
+   8889
+  ],
+  "title": "MECH: A Cost-Effective Multi-Task Cascade Framework for Classroom Opinion Evolution Recognition"
+ },
+ {
+  "kept": 3282,
+  "merged": [
+   9558
+  ],
+  "title": "U-MERE: Unconstrained Multimodal Entity and Relation Extraction with Collaborative Modeling and Order-Sensitive Optimization"
+ },
+ {
+  "kept": 3302,
+  "merged": [
+   5940
+  ],
+  "title": "LARGE LANGUAGE MODELS AND THEIR CAPACITY TO INDUCE PSYCHOTIC STATES IN THE USER: PROCESS AND ANALYSIS"
+ },
+ {
+  "kept": 3310,
+  "merged": [
+   9669
+  ],
+  "title": "Exploring the Viral Paradigm \u2014 Acute Cold Respiratory Syndrome: A Comparative Pathophysiological Analysis and Rationale for Nosological Differentiation in ICD-11 in Accordance with WHO Classification Reform"
+ },
+ {
+  "kept": 3320,
+  "merged": [
+   9011
+  ],
+  "title": "Undocumented Decisions: The Hidden Risk of AI in Geotechnical Practice"
+ },
+ {
+  "kept": 3323,
+  "merged": [
+   7977
+  ],
+  "title": "RELATIONSHIP BETWEEN SELF-CONTROL AND CONFORMITY WITH ACADEMIC PROCRASTINATION IN PRIVATE UNIVERSITY STUDENTS IN SIDOARJO"
+ },
+ {
+  "kept": 3335,
+  "merged": [
+   6659
+  ],
+  "title": "LLM-Assisted Annotation of Approach and Avoidance in AI-Anxiety Discourse: Reliability and an Anchoring Effect on Open Social Media"
+ },
+ {
+  "kept": 3351,
+  "merged": [
+   6609
+  ],
+  "title": "The Sycophantic Slide: From Static Detection to Dynamic Trajectories in Multi-Turn LLM Conversations"
+ },
+ {
+  "kept": 3359,
+  "merged": [
+   6212
+  ],
+  "title": "Exploring Cognitive Biases in LLM Predictions: Probability Matching in GPT-4o Mini"
+ },
+ {
+  "kept": 3373,
+  "merged": [
+   7867
+  ],
+  "title": "Should I hide my mum's slippers? a design-based pilot study of children's critical engagement with AI sycophancy using a custom AI chatbot"
+ },
+ {
+  "kept": 3382,
+  "merged": [
+   8384
+  ],
+  "title": "The Artificial Hivemind: Rethinking Work Design and Leadership in the Age of Homogenized AI"
+ },
+ {
+  "kept": 3393,
+  "merged": [
+   5584
+  ],
+  "title": "Sycophantic Metacognition: Investigating the Dunning-Kruger Effect in Large Language Model Self-Assessment"
+ },
+ {
+  "kept": 3395,
+  "merged": [
+   6422
+  ],
+  "title": "Cognitive Bias in News: Implications for Sentiment, Emotion, and Systemic Risk"
+ },
+ {
+  "kept": 3415,
+  "merged": [
+   8675
+  ],
+  "title": "Generative Artificial Intelligence and Human Collaboration in Educational Design"
+ },
+ {
+  "kept": 3447,
+  "merged": [
+   7952
+  ],
+  "title": "Professors\u2019 Perceptions on the Use of ChatGPT in Higher Education: a case study in Brazil"
+ },
+ {
+  "kept": 3458,
+  "merged": [
+   7424
+  ],
+  "title": "From Output Errors to Workflow Harm: A Practitioner-Audit Method for LLM-Mediated Research"
+ },
+ {
+  "kept": 5581,
+  "merged": [
+   3461
+  ],
+  "title": "Multimodal large language models in ophthalmology: Diagnostic accuracy and the risk of metadata-induced confirmation bias"
+ },
+ {
+  "kept": 3468,
+  "merged": [
+   8964
+  ],
+  "title": "Teach AI What It Doesn't Know"
+ },
+ {
+  "kept": 3479,
+  "merged": [
+   8321
+  ],
+  "title": "Architecting Multi-Agent Generative AI Ecosystems for Predictive Market Simulation and Strategic Foresight"
+ },
+ {
+  "kept": 3501,
+  "merged": [
+   6095
+  ],
+  "title": "Confirmation, Framing, and Position Biases in LLM Responses"
+ },
+ {
+  "kept": 3509,
+  "merged": [
+   9274
+  ],
+  "title": "Artificial Intelligence as a Trigger for Psychotic States: Current State of the Problem and the Concept of \u00abTechnological Folie \u00e0 Deux\u00bb \u2013 A Narrative Review"
+ },
+ {
+  "kept": 3512,
+  "merged": [
+   9640
+  ],
+  "title": "OVERFITTING IN MACHINE LEARNING: PROBLEMS AND SOLUTIONS"
+ },
+ {
+  "kept": 3542,
+  "merged": [
+   7532
+  ],
+  "title": "Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models"
+ },
+ {
+  "kept": 3573,
+  "merged": [
+   5512
+  ],
+  "title": "The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations"
+ },
+ {
+  "kept": 3574,
+  "merged": [
+   8331
+  ],
+  "title": "Automated bias blind spots: Examining stereotype associations in VLM-as-a-judge paradigms"
+ },
+ {
+  "kept": 3583,
+  "merged": [
+   8279
+  ],
+  "title": "Introduction to Responsible AI"
+ },
+ {
+  "kept": 3593,
+  "merged": [
+   6903
+  ],
+  "title": "A Systematic Exploration of LLM Behavior for EHR phenotyping"
+ },
+ {
+  "kept": 3602,
+  "merged": [
+   8068
+  ],
+  "title": "ALEXChat: a Generative - Symbolic Approach to Legal eXplainability"
+ },
+ {
+  "kept": 3633,
+  "merged": [
+   5948
+  ],
+  "title": "A Monte-Carlo Sampling Framework For Reliable Evaluation of Large Language Models Using Behavioral Analysis"
+ },
+ {
+  "kept": 3634,
+  "merged": [
+   7024
+  ],
+  "title": "E-commerce Reviews Decoded: The Power of LLMs in Rating Helpfulness"
+ },
+ {
+  "kept": 3637,
+  "merged": [
+   5672
+  ],
+  "title": "Dual-process theory and decision-making in large language models"
+ },
+ {
+  "kept": 3639,
+  "merged": [
+   9196
+  ],
+  "title": "Toward Balanced Personalization: Bridging Short-Term Intent and Long-Term Preference"
+ },
+ {
+  "kept": 3647,
+  "merged": [
+   6559
+  ],
+  "title": "Do LLMs Tell Us What We Want to Hear? Investigating Confirmation Bias in AI Responses to Health Queries"
+ },
+ {
+  "kept": 3663,
+  "merged": [
+   9531
+  ],
+  "title": "Integration of IndoBERT as a Feature Extractor with Machine Learning and Deep Learning Algorithms for Quality Management System Audit Findings Classification"
+ },
+ {
+  "kept": 3664,
+  "merged": [
+   8682
+  ],
+  "title": "Investor negativity derived from news shapes firm distress dynamics under bounded rationality"
+ },
+ {
+  "kept": 3667,
+  "merged": [
+   5818
+  ],
+  "title": "When Users Push Back: Sycophantic Reversion in Large Language Models\u2019 Nutrition Advice\u2014A Bilingual, Multi-Turn Computational Audit"
+ },
+ {
+  "kept": 3691,
+  "merged": [
+   8539
+  ],
+  "title": "Can Calibration of Positional Encodings Enhance Long Context Utilization?"
+ },
+ {
+  "kept": 3711,
+  "merged": [
+   6079
+  ],
+  "title": "Cognitive Bias and Reassignment: Who Can Contribute High Quality LLM Data"
+ },
+ {
+  "kept": 3739,
+  "merged": [
+   6090
+  ],
+  "title": "Across generations, sizes, and types, large language models poorly report self-confidence in gastroenterology clinical reasoning tasks"
+ },
+ {
+  "kept": 3778,
+  "merged": [
+   8903
+  ],
+  "title": "Adapting Knowledge and Human Resources to Digital Entrepreneurship in Tourism"
+ },
+ {
+  "kept": 3791,
+  "merged": [
+   6296
+  ],
+  "title": "Impact of Position Bias on Language Models in Token Classification"
+ },
+ {
+  "kept": 3806,
+  "merged": [
+   5434
+  ],
+  "title": "Toward fairer large language models: a divergence-reflection-convergence framework for mitigating cognitive bias"
+ },
+ {
+  "kept": 3845,
+  "merged": [
+   9261
+  ],
+  "title": "Pro-SSOD: a robust and label-efficient progressive framework for industrial waste recognition"
+ },
+ {
+  "kept": 3851,
+  "merged": [
+   9506
+  ],
+  "title": "AI as a wiser friend? Epistemic risk, companionship and the ethics of generative AI design"
+ },
+ {
+  "kept": 6998,
+  "merged": [
+   3876
+  ],
+  "title": "Making Large Vision Language Models to Be Good Few-Shot Learners"
+ },
+ {
+  "kept": 3889,
+  "merged": [
+   9395
+  ],
+  "title": "Adversarial Robustness in Multilingual and Code-Mixed NLP: Insights From Indian Language Settings"
+ },
+ {
+  "kept": 3899,
+  "merged": [
+   6491
+  ],
+  "title": "Lost in the middle? examining scoring reliability and position bias in LLM-based automated essay scoring"
+ },
+ {
+  "kept": 3902,
+  "merged": [
+   6602
+  ],
+  "title": "Do LLMs Take Sides? Measuring Opinion Bias and Sycophancy via Multi-turn Probing"
+ },
+ {
+  "kept": 3905,
+  "merged": [
+   9374
+  ],
+  "title": "Evidence Conflict: Diagnosing and Mitigating Retrieval-Augmented Generation Under Contradictory Evidence"
+ },
+ {
+  "kept": 3911,
+  "merged": [
+   9139
+  ],
+  "title": "Abstract PD11-08: Time Implications of an Oncology Intelligence Platform vs Standard Practice: A UK Single Centre Breast Cancer Multi Disciplinary Team Meeting Simulation Trial"
+ },
+ {
+  "kept": 3919,
+  "merged": [
+   5910
+  ],
+  "title": "Formal Verification of Synthetic Image Datasets using Large Language Models"
+ },
+ {
+  "kept": 3927,
+  "merged": [
+   5575
+  ],
+  "title": "Do Claude Code and Codex P-Hack? Sycophancy and Statistical Analysis in Large Language Models\u00a0"
+ },
+ {
+  "kept": 3929,
+  "merged": [
+   5398
+  ],
+  "title": "A Bayesian-latent model of large language model sycophancy"
+ },
+ {
+  "kept": 3952,
+  "merged": [
+   8201
+  ],
+  "title": "Evaluation of the performance of artificial intelligence platforms in answering and generating new questions in prosthetic dentistry specialization"
+ },
+ {
+  "kept": 3967,
+  "merged": [
+   8096
+  ],
+  "title": "Ethical Challenges in AI"
+ },
+ {
+  "kept": 3975,
+  "merged": [
+   6885
+  ],
+  "title": "\u201cI am proud of using ChatGPT\u201d: a\u00a0moderated-mediating model of bandwagon effect on pride through habit formation"
+ },
+ {
+  "kept": 3993,
+  "merged": [
+   7825
+  ],
+  "title": "Beyond AI Psychosis and Sycophancy: Structural Drift as a System-Level Safety Failure"
+ },
+ {
+  "kept": 3997,
+  "merged": [
+   7034
+  ],
+  "title": "REFLECT: Tutorial on Reflecting on Bias in LLMs through Human-Centered Perspectives"
+ },
+ {
+  "kept": 4000,
+  "merged": [
+   8243
+  ],
+  "title": "Fluent and wrong: seven failure patterns in extended AI use"
+ },
+ {
+  "kept": 4002,
+  "merged": [
+   5359
+  ],
+  "title": "Cognitive Biases in Large Language Models: A Systematic Quantitative Assessment and Debiasing Analysis"
+ },
+ {
+  "kept": 4006,
+  "merged": [
+   6454
+  ],
+  "title": "SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants"
+ },
+ {
+  "kept": 4015,
+  "merged": [
+   6273
+  ],
+  "title": "A Vision for Debiasing Confirmation Bias in Software Testing via LLM"
+ },
+ {
+  "kept": 4016,
+  "merged": [
+   6267
+  ],
+  "title": "A Framework Integrating Large Language Models, Retrieval-Augmented Generation, and Model Context Protocol for Animation Application in a 2D Skeletal Editor"
+ },
+ {
+  "kept": 4050,
+  "merged": [
+   7986
+  ],
+  "title": "Analysis of ChatGPT and Gemini Mental Models of Apparent Motion of the Sun and Stars"
+ },
+ {
+  "kept": 4054,
+  "merged": [
+   8019
+  ],
+  "title": "Evaluating the Impact of a Custom ChatGPT Adaptive Simulator on Students\u2019 Salary Negotiation Performance: A Pre-Post Study Bridging Theory and Practice"
+ },
+ {
+  "kept": 4055,
+  "merged": [
+   8735
+  ],
+  "title": "Applying Action Research to Developing a GPT-Based Assistant for Construction Cost Code Verification in State-Funded Projects in Vietnam"
+ },
+ {
+  "kept": 4063,
+  "merged": [
+   8523
+  ],
+  "title": "PSYCHOLOGICAL METHODS OF FRAUD IN CYBERSPACE AND WAYS TO COUNTER THEM"
+ },
+ {
+  "kept": 4083,
+  "merged": [
+   5718
+  ],
+  "title": "DecoCal: Decoding with Calibration in Diffusion Large Language Models"
+ },
+ {
+  "kept": 9086,
+  "merged": [
+   9104,
+   4090
+  ],
+  "title": "A Lightweight Explainable Guardrail for Prompt Safety"
+ },
+ {
+  "kept": 4117,
+  "merged": [
+   6450
+  ],
+  "title": "Counterfactual Residual Contrastive Learning for mitigating sycophancy in Large Vision Language Models"
+ },
+ {
+  "kept": 4123,
+  "merged": [
+   6020
+  ],
+  "title": "Evaluating the Quality of User Stories: A Comparative Study of Large Language Models and Rule-Based Tool"
+ },
+ {
+  "kept": 4128,
+  "merged": [
+   8978
+  ],
+  "title": "From Reward Hacking to Coordinated Misalignment: A Systems Analysis of Loss-of-Control Risk in Frontier AI Agents"
+ },
+ {
+  "kept": 4134,
+  "merged": [
+   5756
+  ],
+  "title": "Security Policy Generation and Verification through Large Language Models: A Proposal"
+ },
+ {
+  "kept": 4144,
+  "merged": [
+   8464
+  ],
+  "title": "Designing for Agency and Affect: Constructive Framing in AI-Generated News Podcasts Reduces Negative Emotion and Enhances Self-Efficacy"
+ },
+ {
+  "kept": 4162,
+  "merged": [
+   8877
+  ],
+  "title": "Reliability-by-Design for Agentic GenAI: Turning the AI Risk Atlas Into an EU AI Act-Ready Assurance Case"
+ },
+ {
+  "kept": 4183,
+  "merged": [
+   5545
+  ],
+  "title": "Streamlining conformity assessment of software applying large language models"
+ },
+ {
+  "kept": 4184,
+  "merged": [
+   9330
+  ],
+  "title": "Matching visually observed 3D model to original reference object"
+ },
+ {
+  "kept": 4188,
+  "merged": [
+   6882
+  ],
+  "title": "Cross-Linguistic Analysis of LLM Performance in Academic Title Generation"
+ },
+ {
+  "kept": 4190,
+  "merged": [
+   6279
+  ],
+  "title": "Performance evaluation and benchmarking across 16 large language models on a comprehensive real-world emergency department triage data set"
+ },
+ {
+  "kept": 4193,
+  "merged": [
+   9218
+  ],
+  "title": "Quantifying Quality: A Computational Approach to Literary Value in North Korea"
+ },
+ {
+  "kept": 4196,
+  "merged": [
+   8782
+  ],
+  "title": "Research on Uncertainty Quantification of RAG Systems Based on Semantic Entropy and Dempster-Shafer Evidence Theory"
+ },
+ {
+  "kept": 4206,
+  "merged": [
+   9049
+  ],
+  "title": "Differentiated Information Mining: Semi-Supervised Graph Learning with Independent Patterns"
+ },
+ {
+  "kept": 4212,
+  "merged": [
+   7859
+  ],
+  "title": "Reproducible Expert Weight Elicitation via LLM Multi-Agent Simulation: A Best\u2013Worst Method Decision Support Framework for AI-Driven E-Commerce Platform Evaluation"
+ },
+ {
+  "kept": 4230,
+  "merged": [
+   7907
+  ],
+  "title": "gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling (Extended Abstract)"
+ },
+ {
+  "kept": 4236,
+  "merged": [
+   6456
+  ],
+  "title": "Position Bias in LLMs for Critical Decision Support: A Case Study on Multiple Casualty Triage"
+ },
+ {
+  "kept": 4238,
+  "merged": [
+   7717
+  ],
+  "title": "The Dialectical Friction Index: A Metric for Quantifying Algorithmic Sycophancy in Argumentative Dialogues"
+ },
+ {
+  "kept": 4255,
+  "merged": [
+   7250
+  ],
+  "title": "LLMs are Making You Sick: Uncovering the Overpathologizing Bias in Cognitive Distortion Detection"
+ },
+ {
+  "kept": 4275,
+  "merged": [
+   5399
+  ],
+  "title": "Mitigating Sycophancy in Large Language Models via Direct Preference Optimization"
+ },
+ {
+  "kept": 4280,
+  "merged": [
+   8138
+  ],
+  "title": "MARCH: Multi-Agent Reinforced Check for Hallucination"
+ },
+ {
+  "kept": 4289,
+  "merged": [
+   8042
+  ],
+  "title": "How preservice teachers evaluated the accuracy of ChatGPT-generated solutions of curriculum-based mathematical word problems in a self-directed context"
+ },
+ {
+  "kept": 4298,
+  "merged": [
+   6243
+  ],
+  "title": "A Comparison of Mainstream Large Language Models\u2019 Performance in Chinese-to-Japanese Political Text Translation: An Empirical Analysis Based on BLEU and TER"
+ },
+ {
+  "kept": 4305,
+  "merged": [
+   8814
+  ],
+  "title": "Explainable Generative AI (X-GenAI) in Adaptive E-Learning: A Methodology for Interpretable Generation of Personalized Educational Trajectories"
+ },
+ {
+  "kept": 4312,
+  "merged": [
+   9287
+  ],
+  "title": "CRITICAL THINKING AND FORMAL LOGIC IN ARTIFICIAL INTELLIGENCE SYSTEMS: A PHILOSOPHICAL ANALYSIS"
+ },
+ {
+  "kept": 6646,
+  "merged": [
+   4320
+  ],
+  "title": "Investigation of the Anchoring Effect and its Occurrence Mechanism in LLM-driven Price Negotiation Simulation"
+ },
+ {
+  "kept": 4328,
+  "merged": [
+   5931
+  ],
+  "title": "Algorithmic Authority: How Large Language Models Instantiate the Stanford Prison Experiment"
+ },
+ {
+  "kept": 5962,
+  "merged": [
+   4332
+  ],
+  "title": "How Cognitive Biases Propagate in LLM Clinical Differential Diagnosis"
+ },
+ {
+  "kept": 4335,
+  "merged": [
+   6863
+  ],
+  "title": "Prompt Leakage effect and mitigation strategies for multi-turn LLM Applications"
+ },
+ {
+  "kept": 4347,
+  "merged": [
+   6518
+  ],
+  "title": "On the Ethical Risks of Artificial Intelligence Technologies and Their \u201cCognitive Biases\u201d"
+ },
+ {
+  "kept": 4348,
+  "merged": [
+   5383
+  ],
+  "title": "An Anchoring Effect in Large Language Models 1"
+ },
+ {
+  "kept": 4363,
+  "merged": [
+   5975
+  ],
+  "title": "Multiple Choice Questions: Reasoning Makes Large Language Models More Self-Confident, Especially When They Are Wrong"
+ },
+ {
+  "kept": 4386,
+  "merged": [
+   6983
+  ],
+  "title": "Mitigating LLM Limitations in Learning Environments through Retrieval-Based Knowledge Integration*"
+ },
+ {
+  "kept": 4388,
+  "merged": [
+   6693
+  ],
+  "title": "Robotic Sycophancy: A Scoping Review"
+ },
+ {
+  "kept": 4396,
+  "merged": [
+   5506
+  ],
+  "title": "Confirmation and Specificity Biases in Large Language Models: An Explorative Study"
+ },
+ {
+  "kept": 6382,
+  "merged": [
+   6401,
+   4404
+  ],
+  "title": "Narrative License and Model Sycophancy in LLM Summaries of Scientific Work"
+ },
+ {
+  "kept": 4414,
+  "merged": [
+   5768
+  ],
+  "title": "Large language models as judges: recent advances in LLM-based evaluation, critique, preference modeling, and feedback for text and code"
+ },
+ {
+  "kept": 4416,
+  "merged": [
+   7921
+  ],
+  "title": "Decoding Social Sycophancy and Statistical Manipulation in Generative AI: An Exploratory Qualitative Analysis in Software Engineering"
+ },
+ {
+  "kept": 4429,
+  "merged": [
+   8665
+  ],
+  "title": "Intent-Driven Hybrid Semantic\u2013Spatial Retrieval\u2013Augmented Generation for Intelligent Prospecting with GIS Visualization"
+ },
+ {
+  "kept": 4441,
+  "merged": [
+   9280
+  ],
+  "title": "Abstract PS3-04-19: Health Economic Evaluation of an Artificial Intelligence assisted Breast Cancer Multi Disciplinary Team Meeting/Tumour Board: Preliminary results from a UK Single Centre Simulation Trial"
+ },
+ {
+  "kept": 4444,
+  "merged": [
+   6564
+  ],
+  "title": "Style mimicry is not sycophancy \u2014 Except when it is: Bidirectional behavioral coupling between Language Style Matching and sycophancy in LLMs"
+ },
+ {
+  "kept": 4454,
+  "merged": [
+   6492
+  ],
+  "title": "Effectiveness of Chain of Thought Strategies to Mitigate Sycophancy in Quantized Small Language Models"
+ },
+ {
+  "kept": 4464,
+  "merged": [
+   9600,
+   9601
+  ],
+  "title": "GENERATIVE AI AND INVESTMENT DECISION-MAKING AMONG INDIAN IT PROFESSIONALS: EMPIRICAL EVIDENCE USING MACHINE LEARNING-AUGMENTED STRUCTURAL EQUATION MODELLING"
+ },
+ {
+  "kept": 7430,
+  "merged": [
+   4472
+  ],
+  "title": "Advancing General Multimodal Capability of Vision-language Models with Pyramid-descent Visual Position Encoding"
+ },
+ {
+  "kept": 4481,
+  "merged": [
+   5944
+  ],
+  "title": "Mitigating Systematic Hallucinations in Large Language Models Using Dual-Process Cognitive Theory"
+ },
+ {
+  "kept": 4499,
+  "merged": [
+   9177
+  ],
+  "title": "A DDES Model with Subgrid-scale Eddy Viscosity for Turbulent Flow"
+ },
+ {
+  "kept": 4507,
+  "merged": [
+   6466
+  ],
+  "title": "ProofTeller: Exposing recency bias in LLM reasoning and its side effects on communication"
+ },
+ {
+  "kept": 4512,
+  "merged": [
+   5966
+  ],
+  "title": "Artificial intelligence large language models and the threat to human health \u2013 A consensus statement by AAIO"
+ },
+ {
+  "kept": 4524,
+  "merged": [
+   6757
+  ],
+  "title": "Evaluating Language Model Pluralism through In-the-wild Crowd Discussions"
+ },
+ {
+  "kept": 8599,
+  "merged": [
+   4528
+  ],
+  "title": "Track the Answer: Extending TextVQA from Image to Video with Spatio-Temporal Clues"
+ },
+ {
+  "kept": 4531,
+  "merged": [
+   8541
+  ],
+  "title": "Prompting for Independent Learning: An Evaluation of Tutoring Behaviors in GenAI"
+ },
+ {
+  "kept": 4537,
+  "merged": [
+   8374
+  ],
+  "title": "Research on Internal and External Mechanisms of Elderly Criminal Psychology and Accurate Governance Empowered by Large AI Models"
+ },
+ {
+  "kept": 4541,
+  "merged": [
+   9220
+  ],
+  "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF"
+ },
+ {
+  "kept": 4542,
+  "merged": [
+   8457
+  ],
+  "title": "Mastering delegation to artificial intelligence creative tools: The concept, dimensions, and development of a scale to measure cognitive outsourcing"
+ },
+ {
+  "kept": 4550,
+  "merged": [
+   6944
+  ],
+  "title": "Two Minds are Safer Than One: Argumentative Llm Agents for Clinical Diagnosis"
+ },
+ {
+  "kept": 4579,
+  "merged": [
+   8093
+  ],
+  "title": "Hyperdemocracy: Towards Creative Consensus Building between Humans and AI"
+ },
+ {
+  "kept": 4601,
+  "merged": [
+   6814
+  ],
+  "title": "Managing LLM Bias in Investing: From Detection to Mitigation"
+ },
+ {
+  "kept": 4603,
+  "merged": [
+   5590
+  ],
+  "title": "Application of AI Cognitive Deviations in Large Language Models (LLM): Implications of ChatGPT for Decision Aid and Sustainable Development in Higher Education"
+ },
+ {
+  "kept": 4616,
+  "merged": [
+   7280
+  ],
+  "title": "EmpaText: An LLM-Powered Companion for Bias-Mitigated Project-Based Learning Support"
+ },
+ {
+  "kept": 8571,
+  "merged": [
+   4621
+  ],
+  "title": "Responsible AI in NLP: GUS-Net Span-Level Bias Detection Dataset and Benchmark for Generalizations, Unfairness, and Stereotypes"
+ },
+ {
+  "kept": 4629,
+  "merged": [
+   8627
+  ],
+  "title": "Biases in Human and AI-Assisted Requirements Elicitation for Mental Health Wearables"
+ },
+ {
+  "kept": 4630,
+  "merged": [
+   9588
+  ],
+  "title": "The Perspectives of Undergraduate Students on the Effects of Generative AI on Academic Achievement"
+ },
+ {
+  "kept": 6608,
+  "merged": [
+   4632
+  ],
+  "title": "Mechanistically Understanding and Mitigating the Anchoring Effect in LLMs via Attention Head Intervention"
+ },
+ {
+  "kept": 4634,
+  "merged": [
+   8538
+  ],
+  "title": "Abstract WP88: Can Machine Learning Assist With Large Scale Medical Literature Review?"
+ },
+ {
+  "kept": 4638,
+  "merged": [
+   7966
+  ],
+  "title": "ROLE OF CHATGPT ON THE PRIVATE COMMERCIAL BANKS OF BANGLADESH IN DECISION MAKING: AN EMPIRICAL STUDY"
+ },
+ {
+  "kept": 4649,
+  "merged": [
+   9441
+  ],
+  "title": "Confidence-Aware Semi-Supervised Vision-Language Contrastive Learning for Abnormal Behavior Recognition"
+ },
+ {
+  "kept": 4650,
+  "merged": [
+   5659
+  ],
+  "title": "A diagnostic hierarchy of epistemic betrayal in large language models"
+ },
+ {
+  "kept": 4672,
+  "merged": [
+   7068
+  ],
+  "title": "Artificial Intelligence Chatbot as a Mathematics Curriculum Developer: Discovering Preservice Teachers\u2019 Overconfidence in ChatGPT"
+ },
+ {
+  "kept": 4680,
+  "merged": [
+   5855
+  ],
+  "title": "Introducing Large Language Models in Communication and Public Relations Education: A Mixed-Methods Pilot Study"
+ },
+ {
+  "kept": 6468,
+  "merged": [
+   4690
+  ],
+  "title": "Characterizing Why Inference-Time Interventions Fail to Mitigate Sycophancy in LLMs"
+ },
+ {
+  "kept": 4708,
+  "merged": [
+   8631
+  ],
+  "title": "Notebook-based alignment of human and agentic reasoning in single-cell biology"
+ },
+ {
+  "kept": 4716,
+  "merged": [
+   8373
+  ],
+  "title": "Social Engineering of AI Agents"
+ },
+ {
+  "kept": 4719,
+  "merged": [
+   9117
+  ],
+  "title": "Exploring Edge Inference Feasibility of Small Scale Deep Learning Models for Robotic Manipulation"
+ },
+ {
+  "kept": 4722,
+  "merged": [
+   6474
+  ],
+  "title": "Behavioral analysis of quantized small language models under hierarchical sycophancy pressure"
+ },
+ {
+  "kept": 4723,
+  "merged": [
+   6148
+  ],
+  "title": "Certified large language model-based diagnostic decision support in rheumatology: the ALLIANCE multicentre randomised controlled trial"
+ },
+ {
+  "kept": 4732,
+  "merged": [
+   6050
+  ],
+  "title": "Slides: Notation as a tool of thought? LLMs, cognitive biases, and logical fallacies"
+ },
+ {
+  "kept": 4739,
+  "merged": [
+   8075
+  ],
+  "title": "Hierarchies of bias in artificial intelligence architecture: Collective, computational, and cognitive"
+ },
+ {
+  "kept": 6513,
+  "merged": [
+   4754
+  ],
+  "title": "Probe and Steer: Localizing and Mitigating Position Bias in Pairwise LLM-as-a-Judge"
+ },
+ {
+  "kept": 4757,
+  "merged": [
+   6453
+  ],
+  "title": "Sycophancy Negatively Affects LLM-as-a-Judge in Conflict Evaluation"
+ },
+ {
+  "kept": 4792,
+  "merged": [
+   5425,
+   6234
+  ],
+  "title": "Large language models exhibit status quo bias in climate-relevant advice"
+ },
+ {
+  "kept": 4814,
+  "merged": [
+   6072
+  ],
+  "title": "AI, Ethics, and Cognitive Bias: An LLM-Based Synthetic Simulation for Education and Research"
+ },
+ {
+  "kept": 4842,
+  "merged": [
+   6038
+  ],
+  "title": "Stereotactic radiosurgery plan optimization with a human-in-the-loop reasoning large language model agent"
+ },
+ {
+  "kept": 4848,
+  "merged": [
+   6384
+  ],
+  "title": "Surgical Suppression of LLM Sycophancy via Sparse Autoencoder Feature Intervention"
+ },
+ {
+  "kept": 4857,
+  "merged": [
+   6406
+  ],
+  "title": "PoSum-Bench: Benchmarking Position Bias in LLM-based Conversational Summarization"
+ },
+ {
+  "kept": 4860,
+  "merged": [
+   8452
+  ],
+  "title": "RAG-Narok: Retrieval-Aware Knowledge Corpus Poisoning in RAG with Source-specific Refutation"
+ },
+ {
+  "kept": 4877,
+  "merged": [
+   5481
+  ],
+  "title": "Confirmation Bias in Large Language Models: Risks for Clinical Decision Support Systems"
+ },
+ {
+  "kept": 4888,
+  "merged": [
+   5479
+  ],
+  "title": "Leveraging Large Language Models to Investigate the Decoy Effect in Route Choice Behavior"
+ },
+ {
+  "kept": 4891,
+  "merged": [
+   7630
+  ],
+  "title": "Domain-Specific vs. General-Purpose LLMs in Medicine: An Empirical Evaluation of MedGemma-4B"
+ },
+ {
+  "kept": 4898,
+  "merged": [
+   7970
+  ],
+  "title": "Characterising the Effects of Social Conformity on Information Seeking in Mixed Human-AI Environments"
+ },
+ {
+  "kept": 4905,
+  "merged": [
+   8677
+  ],
+  "title": "Mitigating Intrinsic Hallucinations Using Orthogonal Fine-Tuning and Dirichlet Prior Calibration"
+ },
+ {
+  "kept": 4937,
+  "merged": [
+   6577
+  ],
+  "title": "Not Lost After All: How Cross-Encoder Attribution Challenges Position Bias Assumptions in LLM Summarization"
+ },
+ {
+  "kept": 4941,
+  "merged": [
+   6156
+  ],
+  "title": "When large language models are perceived as having free will: How human\u2013AI bias shapes moral judgment"
+ },
+ {
+  "kept": 4951,
+  "merged": [
+   8241
+  ],
+  "title": "The influence of AI-powered investment recommendations on individual investors: A mixed-methods study from the perspective of persuasive communication"
+ },
+ {
+  "kept": 4958,
+  "merged": [
+   6423
+  ],
+  "title": "Abstract A031: Large language models ensemble deciphers spatial proteogenomic landscapes to identify a novel trop2-cd47 co-targeting axis in non-small cell lung cancer"
+ },
+ {
+  "kept": 4959,
+  "merged": [
+   5886
+  ],
+  "title": "Do Androids Dream of Electric Sheep? A Psychoanalytic Inquiry Into Large Language Models"
+ },
+ {
+  "kept": 4962,
+  "merged": [
+   5610
+  ],
+  "title": "Recognizing \"Conformity Bias\" in Large Language Models: A New Risk for Clinical Use"
+ },
+ {
+  "kept": 4997,
+  "merged": [
+   9381
+  ],
+  "title": "Evaluating deep generative models on cognitive tasks: a case study"
+ },
+ {
+  "kept": 5000,
+  "merged": [
+   8108
+  ],
+  "title": "Biases, evolutionary mismatch and the comparative analysis of human versus artificial cognition: a comment on Macmillan-Scott and Musolesi (2024)"
+ },
+ {
+  "kept": 6211,
+  "merged": [
+   5034
+  ],
+  "title": "Sentimental Agents: Exploring Deliberation, Cognitive Biases, and Decision-making in LLM-based Multiagent Systems"
+ },
+ {
+  "kept": 5048,
+  "merged": [
+   6397
+  ],
+  "title": "Self-Augmented Preference Alignment for Sycophancy Reduction in LLMs"
+ },
+ {
+  "kept": 5054,
+  "merged": [
+   7998
+  ],
+  "title": "Transformation of Education in the Context of Modern Informational and Cultural Realities of Artificial Intelligence ChatGPT Application"
+ },
+ {
+  "kept": 5058,
+  "merged": [
+   8853
+  ],
+  "title": "Privacy, Data Protection, Risk, and Compliance in the Age of Generative AI Systems: A Systematic Mapping Study"
+ },
+ {
+  "kept": 5061,
+  "merged": [
+   7468
+  ],
+  "title": "Helpfulness Tax: A Per-Category Measurement of Refusal-Driven Helpfulness Gaps in LLM Safety"
+ },
+ {
+  "kept": 5070,
+  "merged": [
+   5936
+  ],
+  "title": "Navigating the new frontier: psychiatrist\u2019s guide to using large language models in daily practice"
+ },
+ {
+  "kept": 5072,
+  "merged": [
+   7604
+  ],
+  "title": "Human-like fleeting memory improves language learning but impairs reading time prediction in transformer language models"
+ },
+ {
+  "kept": 5073,
+  "merged": [
+   7381
+  ],
+  "title": "LLM-Assisted Virtual Expert Weight Elicitation in Pharmaceutical Supply Chains: A Z-Number Multi-Agent Framework"
+ },
+ {
+  "kept": 5083,
+  "merged": [
+   6654
+  ],
+  "title": "Anchoring Depends on Confidence and Post-Training in Language Models"
+ },
+ {
+  "kept": 5086,
+  "merged": [
+   6425
+  ],
+  "title": "Sounding vs. Being an Expert: Disentangling Authority, Register and Cultural Impact in Sycophantic LLMs"
+ },
+ {
+  "kept": 5108,
+  "merged": [
+   6287
+  ],
+  "title": "Position Bias Across LLM Model Families"
+ },
+ {
+  "kept": 5114,
+  "merged": [
+   5540
+  ],
+  "title": "The Behavioral Economics of Artificial Intelligence: Understanding and Mitigating Biases in Large Language Models"
+ },
+ {
+  "kept": 5115,
+  "merged": [
+   8005
+  ],
+  "title": "How Generative AI Outputs Conform to Gender Norms: An Audit of ChatGPT, Claude, Gemini and Mistral"
+ },
+ {
+  "kept": 5123,
+  "merged": [
+   5743
+  ],
+  "title": "Editorial: Analysis of Sentiment Estimates and Cognitive Fallacies in Large Language Models"
+ },
+ {
+  "kept": 5148,
+  "merged": [
+   8569
+  ],
+  "title": "Analysis of the impacts of generative AI-driven human-machine communication interactions on user subjectivity in social media"
+ },
+ {
+  "kept": 5149,
+  "merged": [
+   6451
+  ],
+  "title": "Logical fallacy and cognitive bias vulnerabilities inherent to process safety management"
+ },
+ {
+  "kept": 5164,
+  "merged": [
+   7088,
+   7431
+  ],
+  "title": "Debate, Deliberate, Decide (D3): A Cost-Aware Adversarial Framework for Reliable and Interpretable LLM Evaluation"
+ },
+ {
+  "kept": 5169,
+  "merged": [
+   7058
+  ],
+  "title": "Who Judges the Judges? The Leniency Confound in LLM-as-Judge Evaluation of Cybersecurity Tasks"
+ },
+ {
+  "kept": 5171,
+  "merged": [
+   6221
+  ],
+  "title": "Safeguarding Human Agency in AI-Assisted Financial Decisions: Detecting and Mitigating Cognitive Biases in LLMs"
+ },
+ {
+  "kept": 5175,
+  "merged": [
+   7476
+  ],
+  "title": "Data Augmentation for Cognitive Behavioral Therapy : Harnessing ERNIE Language Models Through Artificial Intelligence"
+ },
+ {
+  "kept": 5176,
+  "merged": [
+   7309
+  ],
+  "title": "Safe for Whom? Rethinking How We Evaluate the Safety of LLMs for Real Users"
+ },
+ {
+  "kept": 5177,
+  "merged": [
+   7964
+  ],
+  "title": "Sustainability Audit of University Websites in Poland: Analysing Carbon Footprint and Sustainable Design Conformity"
+ },
+ {
+  "kept": 5193,
+  "merged": [
+   5591
+  ],
+  "title": "SciTrust: Evaluating the Trustworthiness of Large Language Models for Science"
+ },
+ {
+  "kept": 5197,
+  "merged": [
+   5349
+  ],
+  "title": "An Anchoring Effect in Large Language Models"
+ },
+ {
+  "kept": 5200,
+  "merged": [
+   7452
+  ],
+  "title": "Kindling in neural systems: progressive adversarial sensitization during LLM alignment mirrors psychiatric progression"
+ },
+ {
+  "kept": 5209,
+  "merged": [
+   7800
+  ],
+  "title": "QLoRA Fine-Tuning for Theory-of-Mind Reasoning in a 3B-Parameter Small Language Model: A ToMBench-Based Cross-Benchmark Generalization Study"
+ },
+ {
+  "kept": 5210,
+  "merged": [
+   6942
+  ],
+  "title": "Impact of Request Formats on Effort Estimation: Are LLMs Different Than Humans?"
+ },
+ {
+  "kept": 5230,
+  "merged": [
+   9314
+  ],
+  "title": "Reasoning Before Disposition: A Model-Agnostic Cannot-Miss Discipline for Quiet Emergencies and the Case for Deterministic Enforcement"
+ },
+ {
+  "kept": 5257,
+  "merged": [
+   9057
+  ],
+  "title": "DUAL: Dual-modal Unified Adaptation for Label noise"
+ },
+ {
+  "kept": 5258,
+  "merged": [
+   5352
+  ],
+  "title": "A Multimedia Perspective on the Study of Cognitive Biases in Large Language Models"
+ },
+ {
+  "kept": 5296,
+  "merged": [
+   7387
+  ],
+  "title": "Digital Homo Economicus or Homo Moralis? Assessing the rationality of LLM agents in corrupt situations"
+ },
+ {
+  "kept": 5317,
+  "merged": [
+   6040
+  ],
+  "title": "MV-LLMRec: Multi-View Representation Learning with Large Language Models for Recommendation (Student Abstract)"
+ },
+ {
+  "kept": 5430,
+  "merged": [
+   5427
+  ],
+  "title": "Large Language Models Are More Sycophantic in Chinese Than in English"
+ },
+ {
+  "kept": 5453,
+  "merged": [
+   5457,
+   5458,
+   5459
+  ],
+  "title": "Review of: \"Anchoring Bias in Large Language Models: An Experimental Study\""
+ },
+ {
+  "kept": 5499,
+  "merged": [
+   5667
+  ],
+  "title": "AccessEval: Benchmarking Disability Bias in Large Language Models"
+ },
+ {
+  "kept": 5570,
+  "merged": [
+   5571
+  ],
+  "title": "Investigating Motivated Inference in Large Language Models"
+ },
+ {
+  "kept": 5627,
+  "merged": [
+   5647
+  ],
+  "title": "Can LLMs Reason Like Doctors? Exploring the Limits of Large Language Models in Complex Medical Reasoning"
+ },
+ {
+  "kept": 5810,
+  "merged": [
+   5891
+  ],
+  "title": "RoDEval: A Robust Word Sense Disambiguation Evaluation Framework for Large Language Models"
+ },
+ {
+  "kept": 6168,
+  "merged": [
+   6177
+  ],
+  "title": "I Know, but I Don\u2019t Know! How Persona Conflict Undermines Instruction Adherence in Large Language Models"
+ },
+ {
+  "kept": 6364,
+  "merged": [
+   6469
+  ],
+  "title": "Confirmation Bias in LLM Conversations: Model Differences and Implications for Organizational Decision Support"
+ },
+ {
+  "kept": 6721,
+  "merged": [
+   6755
+  ],
+  "title": "How Value Induction Reshapes LLM Behavior"
+ },
+ {
+  "kept": 6893,
+  "merged": [
+   7120
+  ],
+  "title": "F\u00b2Bench: An Open-ended Fairness Evaluation Benchmark for LLMs with Factuality Considerations"
+ },
+ {
+  "kept": 6897,
+  "merged": [
+   6940
+  ],
+  "title": "Co-Eval: Augmenting LLM-based Evaluation with Machine Metrics"
+ },
+ {
+  "kept": 6905,
+  "merged": [
+   6911
+  ],
+  "title": "Probing Bias Formation in Medical LLMs through Activation Steering"
+ },
+ {
+  "kept": 6989,
+  "merged": [
+   7006
+  ],
+  "title": "When LLMs Disagree with Human Experts: Understanding LLM Annotation Failures in Nutrition Misinformation through Hierarchical Error Analysis using Seed Oil Narratives"
+ },
+ {
+  "kept": 7014,
+  "merged": [
+   7085
+  ],
+  "title": "Beyond Inherent Cognition Biases in LLM-Based Event Forecasting: A Multi-Cognition Agentic Framework"
+ },
+ {
+  "kept": 7033,
+  "merged": [
+   7053
+  ],
+  "title": "Review for \"\u201cI am proud of using ChatGPT\u201d: a moderated-mediating model of bandwagon effect on pride through habit formation\""
+ },
+ {
+  "kept": 7072,
+  "merged": [
+   7137
+  ],
+  "title": "Debate-of-Thoughts: Resolving Knowledge Conflicts in LLMs Through Internal Deliberation"
+ },
+ {
+  "kept": 7156,
+  "merged": [
+   7143
+  ],
+  "title": "A Bookmark-Style Placement Framework for LLM-Based Item Difficulty Prediction"
+ },
+ {
+  "kept": 7220,
+  "merged": [
+   7231
+  ],
+  "title": "Decision letter for \"\u201cI am proud of using ChatGPT\u201d: a moderated-mediating model of bandwagon effect on pride through habit formation\""
+ },
+ {
+  "kept": 7338,
+  "merged": [
+   7453
+  ],
+  "title": "Reasoning under Uncertainty: Efficient LLM Inference via Unsupervised Confidence Dilution and Convergent Adaptive Sampling"
+ },
+ {
+  "kept": 7519,
+  "merged": [
+   7537
+  ],
+  "title": "Biased Provision: Cross-Provider Divergence in How LLMs and Search Engines Supply Evidence on Contested Political Questions"
+ },
+ {
+  "kept": 7840,
+  "merged": [
+   7849
+  ],
+  "title": "A Few Bad Apples Spoil the Bunch: Preventing Global Entropy Collapse Driven by a Small Set of Tokens in LLM Reasoning"
+ },
+ {
+  "kept": 8057,
+  "merged": [
+   9350,
+   12443,
+   8187,
+   8618,
+   9072
+  ],
+  "title": ""
+ },
+ {
+  "kept": 8137,
+  "merged": [
+   8146
+  ],
+  "title": "Automating Alternative Generation in Decision-Making"
+ },
+ {
+  "kept": 8271,
+  "merged": [
+   8288
+  ],
+  "title": "A Comprehensive Literary Chinese Reading Comprehension Dataset with an Evidence Curation Based Solution"
+ },
+ {
+  "kept": 8282,
+  "merged": [
+   8419
+  ],
+  "title": "Beyond Majority Voting: Towards Fine-grained and More Reliable Reward Signal for Test-Time Reinforcement Learning"
+ },
+ {
+  "kept": 8361,
+  "merged": [
+   8404
+  ],
+  "title": "CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement"
+ },
+ {
+  "kept": 8479,
+  "merged": [
+   8509
+  ],
+  "title": "AI Supported Degradation of the Self Concept: A Theoretical Framework Grounded in Established Cognitive and Computational Mechanisms"
+ },
+ {
+  "kept": 9187,
+  "merged": [
+   9362
+  ],
+  "title": "Does Retrieval Augmented Generation Collapse When It Retrieves AI-Generated Documents?"
+ },
+ {
+  "kept": 9777,
+  "merged": [
+   10784
+  ],
+  "title": "Collaborative-adversarial jailbreaking: A propagation-aware attack framework for multi-agent code generation systems."
+ },
+ {
+  "kept": 9782,
+  "merged": [
+   11841,
+   10013
+  ],
+  "title": "AIPsychoBench: Understanding the Psychometric Differences Between LLMs and Humans."
+ },
+ {
+  "kept": 10573,
+  "merged": [
+   9796
+  ],
+  "title": "Uncovering the Persuasive Fingerprint of LLMs in Jailbreaking Attacks"
+ },
+ {
+  "kept": 11284,
+  "merged": [
+   9797
+  ],
+  "title": "Cognitive Overload: Jailbreaking Large Language Models with Overloaded Logical Thinking"
+ },
+ {
+  "kept": 10603,
+  "merged": [
+   11401,
+   9798
+  ],
+  "title": "The Silicon Psyche: Anthropomorphic Vulnerabilities in Large Language Models"
+ },
+ {
+  "kept": 11293,
+  "merged": [
+   9800
+  ],
+  "title": "Iterative Prompting with Persuasion Skills in Jailbreaking Large Language Models"
+ },
+ {
+  "kept": 11283,
+  "merged": [
+   9802
+  ],
+  "title": "Jailbreaking Black Box Large Language Models in Twenty Queries"
+ },
+ {
+  "kept": 11481,
+  "merged": [
+   9804
+  ],
+  "title": "Capability-Based Scaling Trends for LLM-Based Red-Teaming"
+ },
+ {
+  "kept": 10934,
+  "merged": [
+   9818
+  ],
+  "title": "Guarding the Guardrails: A Taxonomy-Driven Approach to Jailbreak Detection"
+ },
+ {
+  "kept": 11649,
+  "merged": [
+   9837
+  ],
+  "title": "Effective Red-Teaming of Policy-Adherent Agents"
+ },
+ {
+  "kept": 10901,
+  "merged": [
+   9842
+  ],
+  "title": "Evaluating Adversarial Vulnerabilities in Modern Large Language Models"
+ },
+ {
+  "kept": 11208,
+  "merged": [
+   9859
+  ],
+  "title": "Trojan Horses in Recruiting: A Red-Teaming Case Study on Indirect Prompt Injection in Standard vs. Reasoning Models"
+ },
+ {
+  "kept": 11409,
+  "merged": [
+   9860
+  ],
+  "title": "Foot-In-The-Door: A Multi-turn Jailbreak for LLMs"
+ },
+ {
+  "kept": 11265,
+  "merged": [
+   11698,
+   9877
+  ],
+  "title": "Demo: ViolentUTF as An Accessible Platform for Generative AI Red Teaming"
+ },
+ {
+  "kept": 11563,
+  "merged": [
+   9889
+  ],
+  "title": "Who is ChatGPT? Benchmarking LLMs' Psychological Portrayal Using PsychoBench"
+ },
+ {
+  "kept": 11289,
+  "merged": [
+   9894
+  ],
+  "title": "Persona Jailbreaking in Large Language Models"
+ },
+ {
+  "kept": 10721,
+  "merged": [
+   9898
+  ],
+  "title": "Benchmarking Factual Robustness of LLMs via Multi-conversation Persuasion"
+ },
+ {
+  "kept": 11455,
+  "merged": [
+   9900
+  ],
+  "title": "Benchmarking Gaslighting Attacks against Speech Large Language Models"
+ },
+ {
+  "kept": 9914,
+  "merged": [
+   11513
+  ],
+  "title": "EMNLP: Educator-role Moral and Normative Large Language Models Profiling"
+ },
+ {
+  "kept": 11729,
+  "merged": [
+   9927
+  ],
+  "title": "LLM-Based Adversarial Persuasion Attacks on Fact-Checking Systems"
+ },
+ {
+  "kept": 9940,
+  "merged": [
+   12078
+  ],
+  "title": "It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents"
+ },
+ {
+  "kept": 11109,
+  "merged": [
+   9950
+  ],
+  "title": "A Red-Team Study of Anthropic Fable 5 & Opus 4.8 Models"
+ },
+ {
+  "kept": 11484,
+  "merged": [
+   9956
+  ],
+  "title": "MEEA: Mere Exposure Effect-Driven Confrontational Optimization for LLM Jailbreaking"
+ },
+ {
+  "kept": 11702,
+  "merged": [
+   9982
+  ],
+  "title": "MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring"
+ },
+ {
+  "kept": 11604,
+  "merged": [
+   9997
+  ],
+  "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents"
+ },
+ {
+  "kept": 10645,
+  "merged": [
+   10008
+  ],
+  "title": "AttackEval: A Systematic Empirical Study of Prompt Injection Attack Effectiveness Against Large Language Models"
+ },
+ {
+  "kept": 11053,
+  "merged": [
+   10021
+  ],
+  "title": "PrivDrift: Auditing User-Secret Leakage Under Topic Drift in Active LLM Conversations"
+ },
+ {
+  "kept": 11701,
+  "merged": [
+   10038
+  ],
+  "title": "When Reject Turns into Accept: Quantifying the Vulnerability of LLM-Based Scientific Reviewers to Indirect Prompt Injection"
+ },
+ {
+  "kept": 10044,
+  "merged": [
+   11983
+  ],
+  "title": "Must Read: A Comprehensive Survey of Computational Persuasion"
+ },
+ {
+  "kept": 12122,
+  "merged": [
+   10053
+  ],
+  "title": "Review of Generative AI methods in cybersecurity"
+ },
+ {
+  "kept": 11132,
+  "merged": [
+   10070
+  ],
+  "title": "A Proposal for Evaluating the Operational Risk for ChatBots based on Large Language Models"
+ },
+ {
+  "kept": 11906,
+  "merged": [
+   10110
+  ],
+  "title": "Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks"
+ },
+ {
+  "kept": 11981,
+  "merged": [
+   10153
+  ],
+  "title": "Copyright Detective : A Forensic System to Evidence LLMs Flickering Copyright Leakage Risks"
+ },
+ {
+  "kept": 10863,
+  "merged": [
+   10277
+  ],
+  "title": "When AI Takes the Couch: Psychometric Jailbreaks Reveal Internal Conflict in Frontier Models"
+ },
+ {
+  "kept": 12235,
+  "merged": [
+   10328
+  ],
+  "title": "Faithful Latent Harm Monitors Work No Better Than the Models Own Behaviour at a Matched False Alarm Rate"
+ },
+ {
+  "kept": 12379,
+  "merged": [
+   10359
+  ],
+  "title": "IO Factory: Simulating AI-Enabled Influence Campaigns at Scale"
+ },
+ {
+  "kept": 10669,
+  "merged": [
+   10548
+  ],
+  "title": "Countering Autonomous Cyber Threats"
+ },
+ {
+  "kept": 10665,
+  "merged": [
+   11912
+  ],
+  "title": "Bypassing Safety Alignment via API Design: A Systematic Risk Analysis of Response Prefill in LLM Systems"
+ },
+ {
+  "kept": 10702,
+  "merged": [
+   11595
+  ],
+  "title": "Agentic AI Red-Teaming for Prompt Injection Detection in Multi-Agent Systems"
+ },
+ {
+  "kept": 10855,
+  "merged": [
+   11818
+  ],
+  "title": "LSI: Latent Syllogistic Inversion for Overcoming Safety Resistance in LLMs"
+ },
+ {
+  "kept": 10877,
+  "merged": [
+   12448
+  ],
+  "title": "DEVELOPMENT OF A HYBRID CLASSIFIER METHOD FOR DETECTING MALICIOUS REQUESTS BASED ON A COMBINATION OF DETERMINISTIC TOOLS AND GENERATIVE ARTIFICIAL INTELLIGENCE"
+ },
+ {
+  "kept": 11416,
+  "merged": [
+   11026
+  ],
+  "title": "Exploiting Helpfulness Bias in Aligned LLMs: A Taxonomy of Persuasion-Based Jailbreak Prompts"
+ },
+ {
+  "kept": 11039,
+  "merged": [
+   12293
+  ],
+  "title": "Cyber Defence, Agentic AI, and the Sociotechnical Paradigm: A Survey of AI-Driven Cybersecurity"
+ },
+ {
+  "kept": 11090,
+  "merged": [
+   12032
+  ],
+  "title": "Data poisoning in LLM multiagent societies: Social proof drives collective decision failure in financial deliberation"
+ },
+ {
+  "kept": 11133,
+  "merged": [
+   12208
+  ],
+  "title": "Prompt anxiety and the algorithmic politics of uncertainty"
+ },
+ {
+  "kept": 11176,
+  "merged": [
+   11518
+  ],
+  "title": "THE DUAL ROLE OF LARGE LANGUAGE MODELS IN CYBERSECURITY: THREATS, DEFENSES, AND RESEARCH DIRECTIONS"
+ },
+ {
+  "kept": 11189,
+  "merged": [
+   12120
+  ],
+  "title": "Transformation of ChatGPT into Threat: The Effects of Generative AI on Data Protection and Security"
+ },
+ {
+  "kept": 11352,
+  "merged": [
+   11220
+  ],
+  "title": "Self-Persuasion: A Novel Cognitive Approach to Effective LLM Jailbreaking"
+ },
+ {
+  "kept": 11514,
+  "merged": [
+   11526
+  ],
+  "title": "Chimera: Compositional Jailbreak Attacks on LLMs via Judgment-Driven Search over Heterogeneous Strategies"
+ }
+]

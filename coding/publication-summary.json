@@ -1,0 +1,26 @@
+{
+ "resolved_on": "2026-12-10",
+ "records": 4585,
+ "published": 1985,
+ "preprint_only": 2368,
+ "unresolved": 232,
+ "published_by_basis": {
+  "openalex": 1499,
+  "venue-name": 140,
+  "semantic": 346
+ },
+ "published_by_venue_type": {
+  "journal": 934,
+  "conference": 984,
+  "workshop": 67
+ },
+ "published_by_branch": {
+  "named": 1459,
+  "generic": 326,
+  "generic+named": 96,
+  "attack": 92,
+  "attack+generic": 6,
+  "attack+named": 4,
+  "attack+generic+named": 2
+ }
+}

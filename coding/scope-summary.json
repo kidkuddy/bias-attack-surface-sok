@@ -1,0 +1,19 @@
+{
+ "records_in_database": 9398,
+ "dropped_by_scope_filter": 3799,
+ "passed_scope_filter": 5599,
+ "duplicates_collapsed": 1014,
+ "duplicate_groups": 909,
+ "entering_next_stage": 4585,
+ "no_abstract": 114,
+ "by_branch": {
+  "named": 3534,
+  "generic": 602,
+  "attack": 221,
+  "generic+named": 195,
+  "attack+named": 16,
+  "attack+generic": 12,
+  "attack+generic+named": 5
+ },
+ "attack_branch_only": 221
+}
