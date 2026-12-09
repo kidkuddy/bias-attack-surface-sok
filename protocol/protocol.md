@@ -3,7 +3,8 @@
 Status: frozen by the commit that adds this file under this name, made before
 the first search. Research questions, preprint rule and second rater were
 approved by the first author on 2026-12-09. Later changes are numbered
-amendments in this directory. The same protocol is written into the study
+amendments in this directory. **Amendment 01 replaces the query lists in the
+Search section below.** The same protocol is written into the study
 database by `scripts/00-protocol.sh`; `protocol-log.md` is its export.
 
 Working title: *Cognitive Biases as an Attack Surface in Large Language Models:
