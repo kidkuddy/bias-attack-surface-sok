@@ -1,0 +1,8 @@
+# Manuscript sources and PDFs are outputs and stay out of the package until
+# submission; publishers' full texts are never redistributed.
+paper/
+data/pdfs/
+data/text/
+__pycache__/
+*.pyc
+.DS_Store
