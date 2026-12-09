@@ -117,7 +117,7 @@ details{margin-top:16px}summary{cursor:pointer;color:var(--acc);font-size:14px}
 addEventListener("error",e=>{document.body.insertAdjacentHTML("afterbegin",
  '<pre style="background:#b3341f;color:#fff;padding:14px;margin:0;white-space:pre-wrap">'+
  'Script error: '+(e.message||e)+'</pre>')});
-const RECORDS=__RECORDS__, CRITERIA=__CRITERIA__, KEYNAME="cogbias-blind-v1";
+const RECORDS=__RECORDS__, CRITERIA=__CRITERIA__, KEYNAME="bias-attack-surface-screen-v1";
 let answers=JSON.parse(localStorage.getItem(KEYNAME)||"{}");
 let i=RECORDS.findIndex(r=>!(r.id in answers)); if(i<0)i=RECORDS.length;
 const $=id=>document.getElementById(id);
