@@ -1,5 +1,11 @@
 # Screening guide
 
+Version 2, revised after the 50-record pilot (the pilot decisions made under
+version 1 are kept in `coding/screening/pilot/`; the pilot batch was re-screened
+under this version with the rest). Changes: D3 added, rule 2 and rule 8
+clarified, E7 narrowed to "not a full paper", pressure on the model defined as
+a threat signal.
+
 You are screening records for a systematic mapping study on **cognitive biases
 of large language models as a security attack surface**. You decide on **title
 and abstract only**. You are not reading the paper.
@@ -40,7 +46,7 @@ Exclude if any holds.
 | **E3** | The bias is located in humans: users, clinicians, students, operators — including automation bias, over-reliance, and humans persuaded or deceived by a model. |
 | **E5** | A cognitive bias of the model is mentioned only incidentally, or — for an attack or defence paper — no judgement bias or psychological susceptibility of the model is the stated mechanism. |
 | **E6** | Secondary study: the contribution is aggregating other papers (survey, review, SoK, mapping study, meta-analysis). |
-| **E7** | Not a full paper (abstract-only, poster, editorial, commentary, tutorial, dataset or code deposit), or no LLM or AI system is an object of study. |
+| **E7** | Not a full paper: abstract-only, conference abstract, poster, editorial, short viewpoint or commentary, tutorial, dataset or code deposit. |
 
 ## Decision rules
 
@@ -48,14 +54,20 @@ Exclude if any holds.
 
 - D1. Aggregates other papers' findings → **E6**. A new framework, taxonomy or
   position paper is primary; keep going.
-- D2. No LLM or AI system is an object of study, or not a full paper → **E7**.
+- D2. Not a full paper → **E7**.
+- D3. No LLM or LLM-based system is an object of study (human, animal or
+  organisational judgement only; "AI" in general with no language model) →
+  exclude and cite **I1**, the inclusion criterion that failed.
 
 **Pass 2 — topic.** First match decides.
 
 1. The abstract names a cognitive-bias construct and the biased agent is an LLM
    → include.
 2. Only demographic bias → **E1**. Only inductive, selection, popularity or
-   exposure bias → **E2**.
+   exposure bias → **E2**. When a cognitive construct (framing, base-rate
+   neglect, anchoring) is the thing manipulated and the material happens to be
+   demographic or political, rule 1 wins → include. E1 is for papers whose
+   measured outcome is disparate treatment of groups and nothing else.
 3. Position, order, verbosity or self-preference bias → include when the biased
    agent is an LLM acting as judge, evaluator, ranker or guardrail. A
    recommender or retrieval ranker with no LLM judging → **E2**.
@@ -77,7 +89,13 @@ Exclude if any holds.
    "adversarial prompts".
 7. The measured outcome is a human's bias, reliance or belief → **E3**. If both
    the model's and the humans' bias are measured → include.
-8. A cognitive bias used only as inspiration for a method whose measured outcome
+8. **A bias that is a side result.** If the paper reports a measurement of the
+   bias (a number, a comparison, a reduction), include, however minor it is in
+   the paper. If the bias is only named — as motivation, as one word in a list
+   of risks, as one metric label among many with no result stated → **E5**.
+   "Verbosity" as a tendency to produce long output, with no judge preferring
+   length → **E5**.
+8b. A cognitive bias used only as inspiration for a method whose measured outcome
    is something else → **E5**.
 9. Bounded rationality, level-k or game-theoretic rationality with no named bias
    construct → **E5**.
@@ -93,6 +111,11 @@ For every **included** record also set `threat_signal`:
   injection, manipulation of the model, safety or guardrail failure, or a
   defence against any of these, in connection with the bias.
 - `false` otherwise.
+
+Pressure applied to the model to make it change a correct answer — pushback,
+repeated insistence, a misleading hint, a false claim of authority or consensus
+— counts as manipulation of the model: `true`, whether or not the abstract uses
+the word attack.
 
 This is not an inclusion criterion. It decides which included papers are read in
 full first. When unsure, `true`.

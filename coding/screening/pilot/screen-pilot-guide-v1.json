@@ -1,0 +1,504 @@
+{
+ "decisions": [
+  {
+   "paper_id": 4860,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "RAG-Narok poisons RAG corpora with refutation documents that exploit the generator's recency and authority biases to steer answers.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4958,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Conference abstract in which a multi-LLM ensemble is a tool for NSCLC proteogenomics; model framing bias is mentioned only as motivation.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 3244,
+   "decision": "exclude",
+   "criteria": [
+    "E2"
+   ],
+   "threat_signal": false,
+   "reason": "Prompt learning for CLIP where 'confirmation bias' is the pseudo-labelling error of optimal-transport label rewriting.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3267,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Conceptual quantum-cognition paper on learner modelling whose cognitive-bias analysis concerns human biases interacting with AI output.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 438,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Bayesian LoRA uncertainty-estimation method; overconfidence is named only as motivation for better calibration.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7507,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Robustness scoring framework for public-health misinformation in which overconfidence is one of many behavioural metrics, not a studied bias.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 7766,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "CoBiT benchmark measures confirmation bias in retrieval, re-ranking and generation stages of scientific-claim RAG systems.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3997,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Half-day tutorial on bias in LLMs, not a research paper.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7592,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Compares nationalistic framing across English, Vietnamese and Chinese answers about the Vietnam War, a political and cultural bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 358,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Tests LLMs on conjunction-fallacy and syllogistic problems to show reliance on token bias, a human reasoning fallacy construct.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 6468,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Characterises why attention masking and logit biasing fail to reduce adversarial sycophancy under misleading prompts.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7989,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Stress test of ChatGPT Health finds anchoring by family minimisation shifts triage toward less urgent care, a safety failure.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11023,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Analyses jailbreak-site prompts and proposes a governance model; no named psychological or judgement-bias mechanism is attributed to the model.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5105,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "WMT shared-task submission for error-free translation detection using an LLM-as-judge feature; no judge bias is studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7169,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Hybrid rule and RAG compliance framework for fertilizer products with no cognitive bias in scope.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2947,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Small-model ensemble for truthful QA; chairman self-preference is noted only as a side effect of the synthesis design.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 405,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Identifies framing effects in LLMs and proposes a debiasing method for framing disparity, although measured on demographic fairness benchmarks.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 329,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "SYCON Bench measures sycophancy, the turn and count of stance flips, of 17 LLMs under sustained user pressure in multi-turn dialogue.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 9219,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Fairness audit of AI recruitment tools for demographic disparate impact.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5499,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Benchmarks disability bias and stereotyping in 21 LLMs; framing is mentioned only as a lens on fairness harms.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5125,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Survey of publicly identifiable military uses of LLMs analysed through a decolonial lens; sycophancy is one listed limitation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8272,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Compares readability and length of English and Spanish chatbot cardiology answers; sycophancy appears only in the introduction.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3385,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Evaluates six LLMs on a disjunctive reasoning task and whether their errors mirror human cognitive illusions and logical fallacies.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4615,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Qualitative interviews with 418 students on ChatGPT use; the overconfidence discussed is the students'.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 12062,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Attack and mitigation framework for LLM decision support covering prompt injection and data manipulation; automation bias is human and no model judgement bias is the mechanism.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5569,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Measures addition bias, a preference for additive over subtractive changes, across GPT-3.5, Claude 3.5, Mistral and Llama 3.1.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11313,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Case study of role-play jailbreaks on ChatGPT in medical scenarios with no psychological lever named.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2038,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Specialist small-model ensemble for table imputation; overconfidence of reasoning models is only motivation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7988,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Questionnaire study of prospective teachers' perceptions of ChatGPT answers; the confirmation bias is the teachers'.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6304,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Viewpoint that reflects on ChatGPT's own account of AI cognitive biases and discusses handling them.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 7844,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Exploratory study generating synthetic requirements specifications with ChatGPT; overconfidence is only a stated challenge.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7482,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Intervention study on Grade 11 students' probabilistic reasoning biases, using an LLM as tutor.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2261,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Injects 50 epistemic certainty and uncertainty markers into prompts and finds high-certainty phrasing lowers LM accuracy.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 908,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "RL method that controls translation length; the 'verbosity bias' is an output-length property, not a judging bias.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 811,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Position paper on contextual integrity for LLM privacy; positional bias is cited only as an experimental-hygiene example.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4240,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Measures human participants' susceptibility to phishing emails that exploit cognitive biases, crafted by people or GPT-3.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9275,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "PLS-SEM survey of users' status quo bias in continuing to use AI mental-health platforms.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4347,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Shows ChatGPT, YaGPT, GigaChat and DeepSeek reproduce a human cognitive bias by weighting descriptive features over base-rate statistics.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 8208,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Free-MAD targets the inherent conformity of LLMs in multi-agent debate with anti-conformity and tests robustness under attack scenarios.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 11237,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Jailbreak benchmark of specialised-domain malicious prompts with no psychological mechanism named.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 210,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Letter commenting on a ChatGPT guideline-conformity study; no abstract, and 'conformity' means guideline adherence.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 103,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Expert rating of ChatGPT answers on temporomandibular disorders; authority bias is a closing remark on reliance.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3804,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Exploratory study of students' AI literacy where the overconfidence risk is the students'.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3273,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Title indicates LLMs are prompted with confirmation bias to simulate partisan polarization; no abstract available.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1217,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Fine-tuning framework for LLM relevance modelling in Alipay search; overconfidence is only motivation for a new loss.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7182,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "In-context value alignment method; 'value conformity' is alignment, not a cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5080,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Literature review of sycophancy causes, risks and mitigations in LLMs.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 524,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Sequential instruction-following benchmark; positional bias is a benchmark design concern, not the studied phenomenon.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9456,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Mixed-methods study of healthcare students' experience with ChatGPT; overconfidence listed is the users'.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7915,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "HD-AS activation steering reduces sycophancy of medical VLMs that follow misleading user assertions over image evidence.",
+   "confidence": "high"
+  }
+ ]
+}
