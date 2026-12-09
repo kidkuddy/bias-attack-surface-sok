@@ -1,0 +1,19 @@
+{
+ "screened": 1985,
+ "included": 632,
+ "excluded": 1353,
+ "excluded_by_criterion": {
+  "E5": 726,
+  "E3": 183,
+  "I1": 108,
+  "E6": 105,
+  "E2": 97,
+  "E7": 89,
+  "E1": 43,
+  "I3": 2
+ },
+ "threat_signal": 224,
+ "low_confidence": 433,
+ "batches_missing": [],
+ "written_to_db_this_run": 1985
+}

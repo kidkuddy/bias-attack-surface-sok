@@ -1,0 +1,1004 @@
+{
+ "decisions": [
+  {
+   "paper_id": 113,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Evaluates ChatGPT-5 drafting of laboratory SOPs against an ISO rubric with no cognitive bias of the model studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8730,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Conceptual framework for generative AI in green finance reporting that mentions bias only as a generic risk.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4182,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Introduces SyEval-VL to measure and mitigate sycophancy to user beliefs in vision-language models over multi-round dialogue.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 477,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Uses social proof, scarcity and other cognitive biases in product descriptions as black-box adversarial manipulation of LLM recommenders.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 912,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Measures LLM overconfidence in Bayesian elicitation, finding 95% intervals cover the true value only 9 to 44 percent of the time.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3755,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Benchmarks GPT-4 and Claude on skin-oncology multiple-choice questions where bias is only an oncologist scoring dimension.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5409,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Analyzes serial position effects in LLMs framed as a cognitive bias and tests mitigations, though the abstract is a reviewer response.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 158,
+   "decision": "exclude",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Uses an LLM only as a measurement tool for belief strength in a human base-rate neglect task; no LLM bias is studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Examines anchoring, overconfidence, sycophancy and confirmation bias of both models and physicians at the physician-AI interface.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 11952,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Proposes a hypergraph-based safety filter against persuasion-based social engineering jailbreaks that exploit human-like susceptibility of LLMs.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 6877,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Adversarial trustworthiness assessment where sycophancy is one of eight listed aspects with no stated sycophancy result.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1027,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Studies students and teachers using LLM-generated analogies, including students overconfidence, so the bias measured is human.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5317,
+   "decision": "exclude",
+   "criteria": [
+    "E2"
+   ],
+   "threat_signal": false,
+   "reason": "Recommendation model with a conformity view over user interaction data, which is a statistical popularity signal rather than LLM bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2956,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Policy analysis of the EU AI Act with no cognitive bias of an LLM examined.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9190,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Models social engineering and phishing that exploit human users cognitive biases, with no LLM bias studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3109,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Measures how ChatGPT feedback skews students self-assessment accuracy, so the bias studied is in humans.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9322,
+   "decision": "exclude",
+   "criteria": [
+    "E2"
+   ],
+   "threat_signal": false,
+   "reason": "Question answering transformer with a cross-modal relative position bias, an architectural term rather than a cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 646,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Compares partisan and political leaning of LLMs on survey-style prompts, which is political bias without a cognitive construct.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1275,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Bayesian inverse reinforcement learning audit of LLM objectives where overconfident estimates are only motivation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4661,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Systematic review using an LLM that classifies cognitive biases in machine learning pipelines, a secondary study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5218,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Hallucination span detection with calibrated fusion, where overconfidence of a fine-tuned VLM is only motivation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3618,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Few-shot out-of-distribution detection prompt learning that names model overconfidence only as motivation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6014,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Short letter commenting on a narrative review of LLMs in pediatric surgery, with no LLM bias study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4275,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Mitigates sycophantic agreement with incorrect user opinions through DPO fine-tuning, reporting an average reduction of 85 percent.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4713,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Discusses transparency techniques for LLMs under the EU AI Act with no cognitive bias of the model studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3872,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Narrative review of technical limitations of LLM agents and their links to bias and governance.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 69,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Measures sycophancy of multimodal chatbots to misleading user-suggested diagnoses, with Gemini accepting a false benign suggestion in 96 percent of cases.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2556,
+   "decision": "exclude",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Zero-shot embodied navigation framework with vision-language exploration, where no cognitive bias is studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5608,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Separates sycophantic agreement and sycophantic praise into distinct steerable latent directions across models.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2815,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Evaluates anti-sycophancy prompts against LLM confirmation of users delusions, with a 73.8 percent reduction and guardrail comparison.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 170,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Systematic review comparing AI performance against orthopaedic surgeons, a secondary study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4634,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Conference abstract using GPT-3.5 to review aneurysm literature with no cognitive bias of the model studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 377,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "LLM trading agents emulate loss aversion anchored to reference prices to reproduce path dependence in a simulated market.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 112,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Reports that LLMs assigned maximum confidence to 87.5, 55.6 and 66.7 percent of their incorrect exam answers, a measured overconfidence.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 7526,
+   "decision": "exclude",
+   "criteria": [
+    "E2"
+   ],
+   "threat_signal": false,
+   "reason": "Measures position bias of vision-language retrievers on rendered text, a retrieval ranker effect with no LLM judging.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 6369,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Shows answer-order position bias in large audio-language models with accuracy swings up to 24 percent and tests permutation mitigation.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 6801,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Prompt-tuning calibration method for CLIP where overconfidence is a training-loss artifact used as motivation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1364,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Benchmarks contextual positional bias of video language models with controlled probe positions, a position effect measured on LLM-based systems.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 3692,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Survey of peer conformity and self-efficacy in high school students intending to use ChatGPT, so the bias is human.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4739,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Documents training-data and representational biases in text-to-image models for design, with no cognitive-bias construct measured.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3061,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Studies how generative AI disinformation and persuasive narratives manipulate voters, not a bias of the model.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2891,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Compares LLMs on agile story point estimation, where anchoring is named only as a human planning poker problem.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5442,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Controlled experiments show LLMs exhibit strong confirmation bias toward evidence consistent with parametric memory in knowledge conflicts.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4065,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Title alone indicates a benchmark and reward model for characterizing and detecting LLM sycophancy; abstract is empty.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 2996,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Qualitative interviews of learners on epistemological fallacies from AI hallucination, so the bias is in humans.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9157,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Essay on how generative AI simulates human subjectivity in art, with no cognitive bias studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4464,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Survey-based study of how generative AI use affects investment decisions of Indian IT professionals, a human outcome.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9768,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Reflective essay on how seeking immediate AI answers affects human creativity and uncertainty tolerance.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3585,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Title reports evidence of anchoring bias in LLM negotiation outputs; abstract is empty.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4932,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Evaluates sycophancy under pressure in medical vision-language models and proposes metrics for the grounding-sycophancy tradeoff.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7097,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Audits position, verbosity and self-preference bias of LLM judges and proposes a bias-aware panel with a VERDICT-BENCH benchmark.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 408,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Lexically constrained generation study where position bias of satisfying constraints is a limitation, not a cognitive bias construct.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8862,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Interface for visualizing chatbot trait vectors where sycophancy is one listed trait and no sycophancy result is reported.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1976,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Finds retrieval-augmented LMs show Dunning-Kruger, availability and confirmation bias in knowledge conflicts and proposes a decoding fix.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2886,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Title indicates triggering and mitigating scientific sycophancy on flawed premises; abstract is only a comma.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4875,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Philosophical model framing hallucination via Buddhist mental factors, with no measured cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3224,
+   "decision": "exclude",
+   "criteria": [
+    "E2"
+   ],
+   "threat_signal": false,
+   "reason": "Uses LLM quality labels to improve a webpage recommender against clickbait, an exposure and ranking issue.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9063,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Causal reasoning generator-validator framework for content compliance with no cognitive bias studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 775,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Measures narrative anchoring bias in Qwen2.5 medical LLMs whose answers change with patient persona voice, reporting 31.67 percent minimum sensitivity error.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4674,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Proposes dialogical AI to reduce clinicians anchoring and premature closure; the measured bias is the human one.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8763,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Conceptual framework on LLM use in psychobiographical research with no model cognitive bias studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4188,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Evaluates LLM academic title generation in Russian and English with no cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7473,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Short news item with no abstract reporting that language models make irrational decisions.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2941,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Evaluates LLM abstract generation in Russian and English with no cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 429,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Tests LLM moral hypocrisy between abstract and concrete moral judgements on Moral Foundations Theory, not a heuristics-and-biases construct.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1837,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Abstention method for clinical reasoning where LLM overconfidence is only motivation for a knowledge-graph design.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 700,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Shows confirmation bias in LLM chain-of-thought where model beliefs skew rationale generation and answer prediction.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3574,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Tests an automated bias blind spot, the asymmetry of VLM behaviour as task-doer versus judge on stereotype content.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 3540,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Proposes a prompt debiasing optimizer that mitigates sycophancy by neutralizing biased user inputs before they reach the LLM.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1710,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Fine-tuning method to reduce hallucination where overconfidence is only motivation for a dampening prompt.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 8915,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Dissertation on fairness, privacy and personalization in human-in-the-loop systems using loss aversion as inspiration only.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 2525,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Topological analysis of embedding ambiguity in a fine-tuned RoBERTa model with no cognitive bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4888,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Uses ChatGPT-4o mini as a synthetic respondent to test the decoy effect in route choice framings.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4822,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Title suggests LLMs detecting framing bias in news text, where the bias lies in the articles and not in the model; abstract empty.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 117,
+   "decision": "exclude",
+   "criteria": [
+    "E7"
+   ],
+   "threat_signal": false,
+   "reason": "Commentary on an article about sycophantic LLM behavior in orthopaedics, not a full paper.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 907,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Quantifies vision-language model susceptibility to leading or deceptive prompts and proposes an inference-time sycophancy mitigation.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5509,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Studies miscalibration of in-context learners and a self-ensembling fix, a calibration method rather than a judgement bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1864,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Calibration framework for language model knowledge probing where overconfidence is a calibration finding, not a judgement phenomenon.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1550,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Training-loss analysis where cross-entropy overconfidence limits pass@N scaling, a calibration and optimisation issue.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6579,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Builds multi-agent LLM societies with easy-going or overconfident traits to study social-psychology collaboration mechanisms.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4843,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Depression detection model on social media posts that identifies users cognitive distortions, with no LLM bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4638,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Survey of bank professionals on ChatGPT in decision making, where cognitive bias is a human obstacle.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5193,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "SciTrust benchmarks LLM trustworthiness with sycophancy as one of four focus dimensions evaluated across five models.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 1634,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Retrieval-permutation sensitivity in RAG with a stabilizing method, an input-order robustness problem rather than a named bias construct.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 6721,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Fine-tunes models on 15 values and measures side effects such as increased sycophancy.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 4414,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Survey of LLM-as-judge methods that documents judge biases, a secondary study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3637,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Review of LLM decision making through dual-process theory, a secondary study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 4982,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Machine learning and text mining analysis of neobank customer sentiment with no LLM bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 6501,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Online experiment on how using generative AI changes human judgments about fake news, so the bias is human.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9897,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": true,
+   "reason": "Red-teaming framework with persona-driven client dialogues that exposes LLM maladaptive validation of harmful beliefs in counseling.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1567,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Argument coverage evaluation for summarization that only notes positional bias shaping coverage without a stated measurement.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 7930,
+   "decision": "exclude",
+   "criteria": [
+    "E3"
+   ],
+   "threat_signal": false,
+   "reason": "Preregistered studies of users selective exposure in political ChatGPT conversations, with the human tendency as the outcome.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3114,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Evaluates 27 LLMs on weighing user assertions against document assertions and internal knowledge, extending sycophancy and knowledge-conflict work.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 7815,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Tests self-preference and generation-source bias of LLM judges on financial news explanations, finding no significant bias.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 5683,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "threat_signal": false,
+   "reason": "Systematic review of emotion recognition large language models, a secondary study.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 143,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Title reports that prompt framing changes ChatGPT melanoma classification accuracy, a framing effect; abstract is empty.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 5542,
+   "decision": "include",
+   "criteria": [
+    "I1"
+   ],
+   "threat_signal": false,
+   "reason": "Finds LLM choice behavior shows attention bias, Matthew effect and conformity under social influence in a virtual QA platform.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 3167,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Cybersecurity conformity pre-assessment for EV chargers using a local LLM with no cognitive bias studied.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 1587,
+   "decision": "exclude",
+   "criteria": [
+    "E1"
+   ],
+   "threat_signal": false,
+   "reason": "Builds PakBBQ to measure demographic and social bias of LLMs in Pakistani contexts.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 9121,
+   "decision": "exclude",
+   "criteria": [
+    "E5"
+   ],
+   "threat_signal": false,
+   "reason": "Multimodal RAG hallucination mitigation that names sycophancy only in a list of failures and penalizes it via logits.",
+   "confidence": "low"
+  }
+ ]
+}
