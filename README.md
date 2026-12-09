@@ -27,4 +27,4 @@ source env.sh     # points the phd CLI at ./data, never at a shared remote
 
 ## Protocol registration
 
-The protocol is frozen by a commit made before the first search. Hash: _pending_.
+The protocol is frozen by a commit made before the first search. Hash: `2a53fcf` (2026-12-09).
