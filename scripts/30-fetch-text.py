@@ -80,6 +80,33 @@ def arxiv_pdf_for(title):
     return None
 
 
+def openalex_pdf_for(doi):
+    """An open-access PDF location for a DOI, from OpenAlex.
+
+    Records kept under their publisher DOI often carry no pdf_url, and the
+    publisher page is a paywall or a landing page; OpenAlex lists the
+    open-access copies (repository, author manuscript) for the same work."""
+    if not doi:
+        return []
+    args = ["curl", "-sS", "-L", "--max-time", "45", "-G",
+            "https://api.openalex.org/works/https://doi.org/" + doi, "--data-urlencode", "select=best_oa_location,locations"]
+    key = os.environ.get("OPENALEX_API_KEY") or subprocess.run(
+        ["security", "find-generic-password", "-s", "openalex", "-a", "api-key", "-w"], capture_output=True, text=True).stdout.strip()
+    if key:
+        args += ["--data-urlencode", "api_key=" + key]
+    r = subprocess.run(args, capture_output=True, text=True)
+    try:
+        d = json.loads(r.stdout)
+    except Exception:
+        return []
+    urls = []
+    for l in [d.get("best_oa_location") or {}] + (d.get("locations") or []):
+        u = l.get("pdf_url")
+        if u and u not in urls:
+            urls.append(u)
+    return urls[:3]
+
+
 def download(pid, url=None):
     cmd = ["phd", "paper", "download", "-id", str(pid)]
     if url:
@@ -116,6 +143,14 @@ def main():
                 time.sleep(2.0)
                 r = download(pid, alt)
                 via = "arxiv-title"
+
+        if r.returncode != 0 or not has_pages(pid):
+            for alt in openalex_pdf_for(meta.get(pid, {}).get("doi") or ""):
+                time.sleep(1.0)
+                r = download(pid, alt)
+                via = "openalex-oa"
+                if r.returncode == 0 and has_pages(pid):
+                    break
 
         if r.returncode == 0 and has_pages(pid):
             ok.append(pid)
