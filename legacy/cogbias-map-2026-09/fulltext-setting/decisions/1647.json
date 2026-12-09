@@ -1,0 +1,8 @@
+{
+  "paper_id": 1647,
+  "value": "single_model",
+  "page": 4,
+  "quote": "We utilized chain-of-thought (CoT) for all experiment prompts in LLM evaluation.",
+  "justification": "The mARC-QA benchmark evaluates each model on multiple-choice questions with a single CoT prompt per item (repeated 15 times only to estimate sample-consistency uncertainty, not as a multi-turn or tool loop); no tool use, other agents, candidate scoring, or human-in-the-loop elicitation appears in the setup, and the five human physicians took the test separately for a performance comparison, not as interaction partners with the models.",
+  "confidence": "clear"
+}

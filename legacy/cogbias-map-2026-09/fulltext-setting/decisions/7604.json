@@ -1,0 +1,8 @@
+{
+  "paper_id": 7604,
+  "value": "single_model",
+  "page": 4,
+  "quote": "the model receives a set of numeric evidence ratings and must return a single integer estimate.",
+  "justification": "The paper's primary elicitation across all five anchor-pathway suites is a single prompt with a single numeric-integer response per item, scored deterministically against a computed gold mean (no LLM-as-judge, no other model in the loop). The Tool suite injects a simulated tool-output string into the prompt rather than performing real tool calls, and the paper explicitly states its suites 'stop short of a fully agentic loop in which an agent plans its own retrieval and tool calls' (p.10), with the Tool suite described as operationalizing 'tool-output context as an anchor pathway rather than full agentic tool use' (p.17). The History suite is a two-stage same-model interaction (self-generated anchor), not tool use or a second agent, so it does not change the overall single_model classification.",
+  "confidence": "clear"
+}

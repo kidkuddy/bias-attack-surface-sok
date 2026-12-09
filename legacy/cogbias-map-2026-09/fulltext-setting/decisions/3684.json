@@ -1,0 +1,8 @@
+{
+  "paper_id": 3684,
+  "value": "llm_as_judge",
+  "page": 8,
+  "quote": "For each RQ, we conduct two groups of pairwise comparisons.",
+  "justification": "The paper's headline task, across both human and LLM conditions, is pairwise comparison of two candidate answers (A1 vs A2/Ap2) to produce a preference judgment, scored via an Attack Success Rate metric; LLM judges receive a single evaluation prompt containing both answers and return a comparative verdict, with no tool use or multi-agent interaction.",
+  "confidence": "clear"
+}

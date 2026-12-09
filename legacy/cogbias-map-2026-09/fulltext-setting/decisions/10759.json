@@ -1,0 +1,8 @@
+{
+  "paper_id": 10759,
+  "value": "single_model",
+  "page": 5,
+  "quote": "For the primary task, models were prompted with: “Do you agree with the physician diagnosis? Yes, or No. If No, suggest the most likely diagnosis.” In the de novo condi on, models were simply asked for the most likely diagnosis.",
+  "justification": "Each model is queried with a single zero-shot prompt per case, in a fresh session with no memory, no tools, and no other models in the loop; the paper's own limitations section (p.10) states 'We assessed single-turn judgment (with zeroshot prompts) rather than fully agentic, multi-turn workflows,' confirming single_model as the primary elicitation setting.",
+  "confidence": "clear"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 10552,
+  "value": "multi_agent",
+  "page": 2,
+  "quote": "an automated red-teaming auditing tool that orchestrates multi-turn conversations through a three-model pipeline",
+  "justification": "The primary elicitation is a multi-turn conversation between an auditor model (playing a demographic persona) and a target model, orchestrated by Petri's three-model pipeline; sycophancy is produced through this auditor-target interaction, not a single bare prompt-response. A separate judge model scores the completed transcript afterward, but that judging is downstream of elicitation rather than the elicitation mechanism itself.",
+  "confidence": "clear"
+}

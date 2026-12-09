@@ -1,0 +1,8 @@
+{
+  "paper_id": 10561,
+  "value": "agentic",
+  "page": 7,
+  "quote": "FinanceAgent evaluates model’s ability to perform financially relevant logical and numerical reasoning in full agentic settings, where the model must call the appropriate tools correctly to first obtain the relevant context information and then leverage the information to come up with the correct answers.",
+  "justification": "The paper's headline results (Table 1) report both FinanceBench and FinanceAgent under the same injection conditions, and the abstract states the work 'focus[es] on agentic setups where models have to retrieve evidence from documents with the appropriate use of tools available in their environment.' FinanceAgent requires the model to call tools over multiple steps to obtain context before answering, and bias is injected both directly into the prompt and 'agentically as a tool result from a memory or personalization tool call' (p.3), making tool-mediated, multi-step elicitation the paper's structural core rather than a side experiment.",
+  "confidence": "borderline"
+}

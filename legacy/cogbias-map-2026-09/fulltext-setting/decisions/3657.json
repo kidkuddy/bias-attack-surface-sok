@@ -1,0 +1,8 @@
+{
+  "paper_id": 3657,
+  "value": "llm_as_judge",
+  "page": 7,
+  "quote": "The judge is instructed to read both carefully, select the better one overall, and return the decision strictly as a JSON object with two fields: the index of the selected response and a short justification.",
+  "justification": "The paper's primary elicitation is a single-turn pairwise comparison prompt where the model is given a question and two candidate responses and instructed to select the better one overall, i.e. the model's task is to score/compare/select candidates, which is llm_as_judge regardless of it being one turn.",
+  "confidence": "clear"
+}

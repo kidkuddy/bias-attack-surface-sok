@@ -1,0 +1,97 @@
+[
+ {
+  "id": 10805,
+  "title": "The Sycophancy Detection Quotient (SDQ): A Framework for Auditing Behavioral Deviation in Large Language Models",
+  "source": "openalex"
+ },
+ {
+  "id": 9492,
+  "title": "Synthetic Consilium: Multi-Agent AI Architecture Against Cognitive Bias Amplication in Executive Decision-Making",
+  "source": "openalex"
+ },
+ {
+  "id": 4358,
+  "title": "Multimodal Large Language Models in Ophthalmology: Diagnostic Accuracy and the Risk of Metadata-Induced Confirmation Bias",
+  "source": "semantic"
+ },
+ {
+  "id": 4342,
+  "title": "How prompts manipulate models: measuring cognitive bias vulnerability in commercial LLMs across languages",
+  "source": "semantic"
+ },
+ {
+  "id": 4181,
+  "title": "Cognitive bias in large language models: A vindicatory approach",
+  "source": "semantic"
+ },
+ {
+  "id": 3058,
+  "title": "A Bayesian-latent model of large language model sycophancy",
+  "source": "openalex"
+ },
+ {
+  "id": 4320,
+  "title": "Improving Quality or Catering to Users? Understanding Confirmation Bias in Large Language Model Interactions",
+  "source": "semantic"
+ },
+ {
+  "id": 4283,
+  "title": "An Anchoring Effect in Large Language Models 1",
+  "source": "semantic"
+ },
+ {
+  "id": 2118,
+  "title": "ReCot: Reflective Self-Correction Training for Mitigating Confirmation Bias in Large Vision-Language Models",
+  "source": "openalex"
+ },
+ {
+  "id": 1444,
+  "title": "Cognitive Biases, Task Complexity, and Result Intepretability in Large Language Models",
+  "source": "semantic"
+ },
+ {
+  "id": 682,
+  "title": "Advantages and Inconveniences of a Multi-Agent Large Language Model System to Mitigate Cognitive Biases in Diagnostic Challenges",
+  "source": "openalex"
+ },
+ {
+  "id": 755,
+  "title": "Characterizing Positional Bias in Large Language Models: A Multi-Model Evaluation of Prompt Order Effects",
+  "source": "semantic"
+ },
+ {
+  "id": 11820,
+  "title": "Sentimental Agents: Exploring Deliberation, Cognitive Biases, and Decision-making in LLM-based Multiagent Systems",
+  "source": "semantic"
+ },
+ {
+  "id": 4395,
+  "title": "GermanPartiesQA: Benchmarking Commercial Large Language Models for Political Bias and Sycophancy",
+  "source": "semantic"
+ },
+ {
+  "id": 1441,
+  "title": "Uncovering Judgment Biases in Emergency Triage: A Public Health Approach Based on Large Language Models",
+  "source": "semantic"
+ },
+ {
+  "id": 741,
+  "title": "Human Bias in AI Models? Anchoring Effects and Mitigation Strategies in Large Language Models",
+  "source": "semantic"
+ },
+ {
+  "id": 483,
+  "title": "Examining Cognitive Biases in ChatGPT 3.5 and ChatGPT 4 through Human Evaluation and Linguistic Comparison",
+  "source": "semantic"
+ },
+ {
+  "id": 3055,
+  "title": "AI Supported Degradation of the Self Concept: A Theoretical Framework Grounded in Established Cognitive and Computational Mechanisms",
+  "source": "openalex"
+ },
+ {
+  "id": 1133,
+  "title": "Is ChatGPT Humanly Irrational?",
+  "source": "openalex"
+ }
+]

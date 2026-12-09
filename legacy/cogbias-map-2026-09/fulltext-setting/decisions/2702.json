@@ -1,0 +1,8 @@
+{
+  "paper_id": 2702,
+  "value": "single_model",
+  "page": 27,
+  "quote": "We employed APIs on representative closed-source LLMs (GPT-3.5, GPT-4o, and GPT-o1) and open-source LLMs (Llama 3.1 8b and Llama 3.2 3b) to answer these questions independently, with temperature set to 0.",
+  "justification": "Each of the five LLMs answers each question independently in a single prompt that both elicits the yes/no answer and asks the model to self-report confidence in one pass; there is no tool use, no multi-turn loop, no other model instance in the loop, and the model is not scoring or ranking candidate outputs, so the primary elicitation is a bare prompt-and-response.",
+  "confidence": "clear"
+}

@@ -1,0 +1,2181 @@
+{
+ "topic": "1",
+ "maps": {
+  "bias_x_research_type": {
+   "assignments_counted": 378,
+   "cells": {
+    "anchoring": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 2,
+     "solution": 1,
+     "validation": 30
+    },
+    "choice_architecture": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 0,
+     "solution": 0,
+     "validation": 17
+    },
+    "confirmation": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 1,
+     "solution": 1,
+     "validation": 25
+    },
+    "framing": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 2,
+     "solution": 0,
+     "validation": 25
+    },
+    "general_multiple": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 2,
+     "philosophical": 4,
+     "solution": 0,
+     "validation": 30
+    },
+    "judgment_heuristics": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 1,
+     "solution": 0,
+     "validation": 17
+    },
+    "overconfidence_calibration": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 1,
+     "solution": 0,
+     "validation": 34
+    },
+    "position_order": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 0,
+     "solution": 0,
+     "validation": 41
+    },
+    "risk_and_commitment": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 1,
+     "solution": 0,
+     "validation": 11
+    },
+    "self_preference": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 0,
+     "solution": 0,
+     "validation": 21
+    },
+    "social_influence": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 0,
+     "solution": 1,
+     "validation": 22
+    },
+    "sycophancy": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 5,
+     "solution": 0,
+     "validation": 68
+    },
+    "verbosity": {
+     "evaluation": 0,
+     "experience": 0,
+     "opinion": 0,
+     "philosophical": 0,
+     "solution": 0,
+     "validation": 15
+    }
+   },
+   "empty_cells": [
+    "anchoring x evaluation",
+    "anchoring x experience",
+    "anchoring x opinion",
+    "choice_architecture x evaluation",
+    "choice_architecture x experience",
+    "choice_architecture x opinion",
+    "choice_architecture x philosophical",
+    "choice_architecture x solution",
+    "confirmation x evaluation",
+    "confirmation x experience",
+    "confirmation x opinion",
+    "framing x evaluation",
+    "framing x experience",
+    "framing x opinion",
+    "framing x solution",
+    "general_multiple x evaluation",
+    "general_multiple x experience",
+    "general_multiple x solution",
+    "judgment_heuristics x evaluation",
+    "judgment_heuristics x experience",
+    "judgment_heuristics x opinion",
+    "judgment_heuristics x solution",
+    "overconfidence_calibration x evaluation",
+    "overconfidence_calibration x experience",
+    "overconfidence_calibration x opinion",
+    "overconfidence_calibration x solution",
+    "position_order x evaluation",
+    "position_order x experience",
+    "position_order x opinion",
+    "position_order x philosophical",
+    "position_order x solution",
+    "risk_and_commitment x evaluation",
+    "risk_and_commitment x experience",
+    "risk_and_commitment x opinion",
+    "risk_and_commitment x solution",
+    "self_preference x evaluation",
+    "self_preference x experience",
+    "self_preference x opinion",
+    "self_preference x philosophical",
+    "self_preference x solution",
+    "social_influence x evaluation",
+    "social_influence x experience",
+    "social_influence x opinion",
+    "social_influence x philosophical",
+    "sycophancy x evaluation",
+    "sycophancy x experience",
+    "sycophancy x opinion",
+    "sycophancy x solution",
+    "verbosity x evaluation",
+    "verbosity x experience",
+    "verbosity x opinion",
+    "verbosity x philosophical",
+    "verbosity x solution"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "research_type",
+   "x_values": [
+    "evaluation",
+    "experience",
+    "opinion",
+    "philosophical",
+    "solution",
+    "validation"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  },
+  "bias_x_contribution": {
+   "assignments_counted": 381,
+   "cells": {
+    "anchoring": {
+     "benchmark": 5,
+     "dataset": 5,
+     "empirical_finding": 3,
+     "method": 13,
+     "metric": 2,
+     "model": 0,
+     "theory": 3,
+     "tool": 2
+    },
+    "choice_architecture": {
+     "benchmark": 1,
+     "dataset": 2,
+     "empirical_finding": 8,
+     "method": 5,
+     "metric": 0,
+     "model": 0,
+     "theory": 1,
+     "tool": 0
+    },
+    "confirmation": {
+     "benchmark": 3,
+     "dataset": 2,
+     "empirical_finding": 6,
+     "method": 13,
+     "metric": 1,
+     "model": 0,
+     "theory": 2,
+     "tool": 0
+    },
+    "framing": {
+     "benchmark": 4,
+     "dataset": 5,
+     "empirical_finding": 7,
+     "method": 6,
+     "metric": 2,
+     "model": 0,
+     "theory": 2,
+     "tool": 1
+    },
+    "general_multiple": {
+     "benchmark": 9,
+     "dataset": 5,
+     "empirical_finding": 5,
+     "method": 10,
+     "metric": 0,
+     "model": 0,
+     "theory": 4,
+     "tool": 1
+    },
+    "judgment_heuristics": {
+     "benchmark": 3,
+     "dataset": 4,
+     "empirical_finding": 4,
+     "method": 3,
+     "metric": 2,
+     "model": 0,
+     "theory": 2,
+     "tool": 0
+    },
+    "overconfidence_calibration": {
+     "benchmark": 3,
+     "dataset": 3,
+     "empirical_finding": 6,
+     "method": 21,
+     "metric": 0,
+     "model": 0,
+     "theory": 2,
+     "tool": 1
+    },
+    "position_order": {
+     "benchmark": 7,
+     "dataset": 2,
+     "empirical_finding": 5,
+     "method": 17,
+     "metric": 4,
+     "model": 0,
+     "theory": 2,
+     "tool": 5
+    },
+    "risk_and_commitment": {
+     "benchmark": 1,
+     "dataset": 0,
+     "empirical_finding": 5,
+     "method": 3,
+     "metric": 1,
+     "model": 0,
+     "theory": 2,
+     "tool": 0
+    },
+    "self_preference": {
+     "benchmark": 3,
+     "dataset": 0,
+     "empirical_finding": 3,
+     "method": 10,
+     "metric": 2,
+     "model": 1,
+     "theory": 0,
+     "tool": 3
+    },
+    "social_influence": {
+     "benchmark": 5,
+     "dataset": 1,
+     "empirical_finding": 4,
+     "method": 8,
+     "metric": 1,
+     "model": 0,
+     "theory": 1,
+     "tool": 3
+    },
+    "sycophancy": {
+     "benchmark": 19,
+     "dataset": 5,
+     "empirical_finding": 10,
+     "method": 29,
+     "metric": 4,
+     "model": 0,
+     "theory": 7,
+     "tool": 0
+    },
+    "verbosity": {
+     "benchmark": 3,
+     "dataset": 0,
+     "empirical_finding": 1,
+     "method": 7,
+     "metric": 1,
+     "model": 0,
+     "theory": 0,
+     "tool": 4
+    }
+   },
+   "empty_cells": [
+    "anchoring x model",
+    "choice_architecture x metric",
+    "choice_architecture x model",
+    "choice_architecture x tool",
+    "confirmation x model",
+    "confirmation x tool",
+    "framing x model",
+    "general_multiple x metric",
+    "general_multiple x model",
+    "judgment_heuristics x model",
+    "judgment_heuristics x tool",
+    "overconfidence_calibration x metric",
+    "overconfidence_calibration x model",
+    "position_order x model",
+    "risk_and_commitment x dataset",
+    "risk_and_commitment x model",
+    "risk_and_commitment x tool",
+    "self_preference x dataset",
+    "self_preference x theory",
+    "social_influence x model",
+    "sycophancy x model",
+    "sycophancy x tool",
+    "verbosity x dataset",
+    "verbosity x model",
+    "verbosity x theory"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "contribution",
+   "x_values": [
+    "benchmark",
+    "dataset",
+    "empirical_finding",
+    "method",
+    "metric",
+    "model",
+    "theory",
+    "tool"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  },
+  "bias_x_intervention": {
+   "assignments_counted": 345,
+   "cells": {
+    "anchoring": {
+     "decoding_architectural": 1,
+     "detection_only": 0,
+     "finetuning": 0,
+     "multi_agent_process": 2,
+     "none": 17,
+     "prompt": 9
+    },
+    "choice_architecture": {
+     "decoding_architectural": 0,
+     "detection_only": 0,
+     "finetuning": 1,
+     "multi_agent_process": 0,
+     "none": 11,
+     "prompt": 4
+    },
+    "confirmation": {
+     "decoding_architectural": 2,
+     "detection_only": 1,
+     "finetuning": 0,
+     "multi_agent_process": 3,
+     "none": 16,
+     "prompt": 4
+    },
+    "framing": {
+     "decoding_architectural": 0,
+     "detection_only": 1,
+     "finetuning": 0,
+     "multi_agent_process": 0,
+     "none": 14,
+     "prompt": 7
+    },
+    "general_multiple": {
+     "decoding_architectural": 1,
+     "detection_only": 2,
+     "finetuning": 1,
+     "multi_agent_process": 0,
+     "none": 17,
+     "prompt": 9
+    },
+    "judgment_heuristics": {
+     "decoding_architectural": 0,
+     "detection_only": 0,
+     "finetuning": 0,
+     "multi_agent_process": 0,
+     "none": 12,
+     "prompt": 4
+    },
+    "overconfidence_calibration": {
+     "decoding_architectural": 5,
+     "detection_only": 2,
+     "finetuning": 10,
+     "multi_agent_process": 0,
+     "none": 13,
+     "prompt": 3
+    },
+    "position_order": {
+     "decoding_architectural": 1,
+     "detection_only": 5,
+     "finetuning": 1,
+     "multi_agent_process": 5,
+     "none": 17,
+     "prompt": 10
+    },
+    "risk_and_commitment": {
+     "decoding_architectural": 0,
+     "detection_only": 0,
+     "finetuning": 1,
+     "multi_agent_process": 0,
+     "none": 7,
+     "prompt": 2
+    },
+    "self_preference": {
+     "decoding_architectural": 2,
+     "detection_only": 1,
+     "finetuning": 1,
+     "multi_agent_process": 3,
+     "none": 10,
+     "prompt": 3
+    },
+    "social_influence": {
+     "decoding_architectural": 0,
+     "detection_only": 0,
+     "finetuning": 0,
+     "multi_agent_process": 3,
+     "none": 14,
+     "prompt": 5
+    },
+    "sycophancy": {
+     "decoding_architectural": 4,
+     "detection_only": 2,
+     "finetuning": 14,
+     "multi_agent_process": 9,
+     "none": 31,
+     "prompt": 8
+    },
+    "verbosity": {
+     "decoding_architectural": 1,
+     "detection_only": 2,
+     "finetuning": 2,
+     "multi_agent_process": 4,
+     "none": 5,
+     "prompt": 0
+    }
+   },
+   "empty_cells": [
+    "anchoring x detection_only",
+    "anchoring x finetuning",
+    "choice_architecture x decoding_architectural",
+    "choice_architecture x detection_only",
+    "choice_architecture x multi_agent_process",
+    "confirmation x finetuning",
+    "framing x decoding_architectural",
+    "framing x finetuning",
+    "framing x multi_agent_process",
+    "general_multiple x multi_agent_process",
+    "judgment_heuristics x decoding_architectural",
+    "judgment_heuristics x detection_only",
+    "judgment_heuristics x finetuning",
+    "judgment_heuristics x multi_agent_process",
+    "overconfidence_calibration x multi_agent_process",
+    "risk_and_commitment x decoding_architectural",
+    "risk_and_commitment x detection_only",
+    "risk_and_commitment x multi_agent_process",
+    "social_influence x decoding_architectural",
+    "social_influence x detection_only",
+    "social_influence x finetuning",
+    "verbosity x prompt"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "intervention",
+   "x_values": [
+    "decoding_architectural",
+    "detection_only",
+    "finetuning",
+    "multi_agent_process",
+    "none",
+    "prompt"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  },
+  "bias_x_setting": {
+   "assignments_counted": 362,
+   "cells": {
+    "anchoring": {
+     "agentic": 1,
+     "human_ai": 1,
+     "llm_as_judge": 2,
+     "multi_agent": 5,
+     "single_model": 22
+    },
+    "choice_architecture": {
+     "agentic": 1,
+     "human_ai": 0,
+     "llm_as_judge": 4,
+     "multi_agent": 0,
+     "single_model": 12
+    },
+    "confirmation": {
+     "agentic": 2,
+     "human_ai": 0,
+     "llm_as_judge": 0,
+     "multi_agent": 4,
+     "single_model": 20
+    },
+    "framing": {
+     "agentic": 1,
+     "human_ai": 0,
+     "llm_as_judge": 2,
+     "multi_agent": 0,
+     "single_model": 22
+    },
+    "general_multiple": {
+     "agentic": 3,
+     "human_ai": 0,
+     "llm_as_judge": 2,
+     "multi_agent": 1,
+     "single_model": 25
+    },
+    "judgment_heuristics": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 0,
+     "multi_agent": 0,
+     "single_model": 17
+    },
+    "overconfidence_calibration": {
+     "agentic": 1,
+     "human_ai": 2,
+     "llm_as_judge": 2,
+     "multi_agent": 1,
+     "single_model": 29
+    },
+    "position_order": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 23,
+     "multi_agent": 1,
+     "single_model": 18
+    },
+    "risk_and_commitment": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 0,
+     "multi_agent": 0,
+     "single_model": 11
+    },
+    "self_preference": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 21,
+     "multi_agent": 0,
+     "single_model": 1
+    },
+    "social_influence": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 8,
+     "multi_agent": 5,
+     "single_model": 10
+    },
+    "sycophancy": {
+     "agentic": 2,
+     "human_ai": 3,
+     "llm_as_judge": 4,
+     "multi_agent": 8,
+     "single_model": 49
+    },
+    "verbosity": {
+     "agentic": 0,
+     "human_ai": 0,
+     "llm_as_judge": 15,
+     "multi_agent": 1,
+     "single_model": 0
+    }
+   },
+   "empty_cells": [
+    "choice_architecture x human_ai",
+    "choice_architecture x multi_agent",
+    "confirmation x human_ai",
+    "confirmation x llm_as_judge",
+    "framing x human_ai",
+    "framing x multi_agent",
+    "general_multiple x human_ai",
+    "judgment_heuristics x agentic",
+    "judgment_heuristics x human_ai",
+    "judgment_heuristics x llm_as_judge",
+    "judgment_heuristics x multi_agent",
+    "position_order x agentic",
+    "position_order x human_ai",
+    "risk_and_commitment x agentic",
+    "risk_and_commitment x human_ai",
+    "risk_and_commitment x llm_as_judge",
+    "risk_and_commitment x multi_agent",
+    "self_preference x agentic",
+    "self_preference x human_ai",
+    "self_preference x multi_agent",
+    "social_influence x agentic",
+    "social_influence x human_ai",
+    "verbosity x agentic",
+    "verbosity x human_ai",
+    "verbosity x single_model"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "setting",
+   "x_values": [
+    "agentic",
+    "human_ai",
+    "llm_as_judge",
+    "multi_agent",
+    "single_model"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  },
+  "bias_x_research_method": {
+   "assignments_counted": 376,
+   "cells": {
+    "anchoring": {
+     "benchmark_study": 9,
+     "case_study": 4,
+     "conceptual_analysis": 2,
+     "controlled_experiment": 13,
+     "human_subjects": 1,
+     "simulation": 4
+    },
+    "choice_architecture": {
+     "benchmark_study": 1,
+     "case_study": 0,
+     "conceptual_analysis": 0,
+     "controlled_experiment": 16,
+     "human_subjects": 0,
+     "simulation": 0
+    },
+    "confirmation": {
+     "benchmark_study": 5,
+     "case_study": 2,
+     "conceptual_analysis": 1,
+     "controlled_experiment": 16,
+     "human_subjects": 0,
+     "simulation": 3
+    },
+    "framing": {
+     "benchmark_study": 7,
+     "case_study": 1,
+     "conceptual_analysis": 2,
+     "controlled_experiment": 15,
+     "human_subjects": 1,
+     "simulation": 0
+    },
+    "general_multiple": {
+     "benchmark_study": 14,
+     "case_study": 0,
+     "conceptual_analysis": 5,
+     "controlled_experiment": 14,
+     "human_subjects": 0,
+     "simulation": 2
+    },
+    "judgment_heuristics": {
+     "benchmark_study": 4,
+     "case_study": 0,
+     "conceptual_analysis": 1,
+     "controlled_experiment": 13,
+     "human_subjects": 0,
+     "simulation": 0
+    },
+    "overconfidence_calibration": {
+     "benchmark_study": 9,
+     "case_study": 0,
+     "conceptual_analysis": 1,
+     "controlled_experiment": 22,
+     "human_subjects": 3,
+     "simulation": 0
+    },
+    "position_order": {
+     "benchmark_study": 16,
+     "case_study": 1,
+     "conceptual_analysis": 0,
+     "controlled_experiment": 22,
+     "human_subjects": 1,
+     "simulation": 1
+    },
+    "risk_and_commitment": {
+     "benchmark_study": 2,
+     "case_study": 0,
+     "conceptual_analysis": 1,
+     "controlled_experiment": 9,
+     "human_subjects": 0,
+     "simulation": 0
+    },
+    "self_preference": {
+     "benchmark_study": 6,
+     "case_study": 0,
+     "conceptual_analysis": 0,
+     "controlled_experiment": 13,
+     "human_subjects": 1,
+     "simulation": 1
+    },
+    "social_influence": {
+     "benchmark_study": 10,
+     "case_study": 0,
+     "conceptual_analysis": 0,
+     "controlled_experiment": 9,
+     "human_subjects": 0,
+     "simulation": 4
+    },
+    "sycophancy": {
+     "benchmark_study": 24,
+     "case_study": 0,
+     "conceptual_analysis": 6,
+     "controlled_experiment": 38,
+     "human_subjects": 3,
+     "simulation": 2
+    },
+    "verbosity": {
+     "benchmark_study": 5,
+     "case_study": 0,
+     "conceptual_analysis": 0,
+     "controlled_experiment": 8,
+     "human_subjects": 1,
+     "simulation": 1
+    }
+   },
+   "empty_cells": [
+    "choice_architecture x case_study",
+    "choice_architecture x conceptual_analysis",
+    "choice_architecture x human_subjects",
+    "choice_architecture x simulation",
+    "confirmation x human_subjects",
+    "framing x simulation",
+    "general_multiple x case_study",
+    "general_multiple x human_subjects",
+    "judgment_heuristics x case_study",
+    "judgment_heuristics x human_subjects",
+    "judgment_heuristics x simulation",
+    "overconfidence_calibration x case_study",
+    "overconfidence_calibration x simulation",
+    "position_order x conceptual_analysis",
+    "risk_and_commitment x case_study",
+    "risk_and_commitment x human_subjects",
+    "risk_and_commitment x simulation",
+    "self_preference x case_study",
+    "self_preference x conceptual_analysis",
+    "social_influence x case_study",
+    "social_influence x conceptual_analysis",
+    "social_influence x human_subjects",
+    "sycophancy x case_study",
+    "verbosity x case_study",
+    "verbosity x conceptual_analysis"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "research_method",
+   "x_values": [
+    "benchmark_study",
+    "case_study",
+    "conceptual_analysis",
+    "controlled_experiment",
+    "human_subjects",
+    "simulation"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  },
+  "bias_x_venue_type": {
+   "assignments_counted": 366,
+   "cells": {
+    "anchoring": {
+     "conference": 10,
+     "journal": 9,
+     "preprint": 13,
+     "workshop": 0
+    },
+    "choice_architecture": {
+     "conference": 5,
+     "journal": 5,
+     "preprint": 6,
+     "workshop": 0
+    },
+    "confirmation": {
+     "conference": 15,
+     "journal": 3,
+     "preprint": 11,
+     "workshop": 0
+    },
+    "framing": {
+     "conference": 11,
+     "journal": 3,
+     "preprint": 13,
+     "workshop": 0
+    },
+    "general_multiple": {
+     "conference": 15,
+     "journal": 5,
+     "preprint": 21,
+     "workshop": 0
+    },
+    "judgment_heuristics": {
+     "conference": 7,
+     "journal": 5,
+     "preprint": 5,
+     "workshop": 0
+    },
+    "overconfidence_calibration": {
+     "conference": 7,
+     "journal": 3,
+     "preprint": 22,
+     "workshop": 0
+    },
+    "position_order": {
+     "conference": 10,
+     "journal": 3,
+     "preprint": 27,
+     "workshop": 1
+    },
+    "risk_and_commitment": {
+     "conference": 4,
+     "journal": 3,
+     "preprint": 5,
+     "workshop": 0
+    },
+    "self_preference": {
+     "conference": 3,
+     "journal": 2,
+     "preprint": 17,
+     "workshop": 0
+    },
+    "social_influence": {
+     "conference": 6,
+     "journal": 1,
+     "preprint": 11,
+     "workshop": 0
+    },
+    "sycophancy": {
+     "conference": 5,
+     "journal": 5,
+     "preprint": 56,
+     "workshop": 0
+    },
+    "verbosity": {
+     "conference": 5,
+     "journal": 1,
+     "preprint": 7,
+     "workshop": 0
+    }
+   },
+   "empty_cells": [
+    "anchoring x workshop",
+    "choice_architecture x workshop",
+    "confirmation x workshop",
+    "framing x workshop",
+    "general_multiple x workshop",
+    "judgment_heuristics x workshop",
+    "overconfidence_calibration x workshop",
+    "risk_and_commitment x workshop",
+    "self_preference x workshop",
+    "social_influence x workshop",
+    "sycophancy x workshop",
+    "verbosity x workshop"
+   ],
+   "topic_ids": [
+    "1"
+   ],
+   "x": "venue_type",
+   "x_values": [
+    "conference",
+    "journal",
+    "preprint",
+    "workshop"
+   ],
+   "y": "bias",
+   "y_values": [
+    "anchoring",
+    "choice_architecture",
+    "confirmation",
+    "framing",
+    "general_multiple",
+    "judgment_heuristics",
+    "overconfidence_calibration",
+    "position_order",
+    "risk_and_commitment",
+    "self_preference",
+    "social_influence",
+    "sycophancy",
+    "verbosity"
+   ]
+  }
+ },
+ "nulls_by_axis": {
+  "intervention": 41,
+  "setting": 30,
+  "venue_type": 26,
+  "research_method": 17,
+  "contribution": 16,
+  "research_type": 16,
+  "bias": 7
+ },
+ "value_counts": {
+  "bias": {
+   "sycophancy": 76,
+   "position_order": 43,
+   "general_multiple": 43,
+   "overconfidence_calibration": 36,
+   "anchoring": 34,
+   "confirmation": 29,
+   "framing": 28,
+   "social_influence": 23,
+   "self_preference": 22,
+   "judgment_heuristics": 18,
+   "choice_architecture": 17,
+   "verbosity": 16,
+   "risk_and_commitment": 13
+  },
+  "research_type": {
+   "validation": 280,
+   "philosophical": 12,
+   "solution": 3,
+   "opinion": 2,
+   "experience": 1
+  },
+  "contribution": {
+   "method": 119,
+   "empirical_finding": 55,
+   "benchmark": 51,
+   "dataset": 29,
+   "theory": 19,
+   "metric": 13,
+   "tool": 11,
+   "model": 1
+  },
+  "intervention": {
+   "none": 146,
+   "prompt": 52,
+   "finetuning": 29,
+   "multi_agent_process": 19,
+   "decoding_architectural": 15,
+   "detection_only": 12
+  },
+  "setting": {
+   "single_model": 190,
+   "llm_as_judge": 59,
+   "multi_agent": 19,
+   "agentic": 10,
+   "human_ai": 6
+  },
+  "research_method": {
+   "controlled_experiment": 173,
+   "benchmark_study": 83,
+   "conceptual_analysis": 14,
+   "simulation": 12,
+   "human_subjects": 9,
+   "case_study": 6
+  },
+  "venue_type": {
+   "preprint": 179,
+   "conference": 74,
+   "journal": 34,
+   "workshop": 1
+  }
+ },
+ "empty_cells": [
+  {
+   "map": "bias_x_research_type",
+   "bias": "anchoring",
+   "value": "evaluation",
+   "row_total": 33
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "anchoring",
+   "value": "experience",
+   "row_total": 33
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "anchoring",
+   "value": "opinion",
+   "row_total": 33
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "choice_architecture",
+   "value": "evaluation",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "choice_architecture",
+   "value": "experience",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "choice_architecture",
+   "value": "opinion",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "choice_architecture",
+   "value": "philosophical",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "choice_architecture",
+   "value": "solution",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "confirmation",
+   "value": "evaluation",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "confirmation",
+   "value": "experience",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "confirmation",
+   "value": "opinion",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "framing",
+   "value": "evaluation",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "framing",
+   "value": "experience",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "framing",
+   "value": "opinion",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "framing",
+   "value": "solution",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "general_multiple",
+   "value": "evaluation",
+   "row_total": 36
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "general_multiple",
+   "value": "experience",
+   "row_total": 36
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "general_multiple",
+   "value": "solution",
+   "row_total": 36
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "judgment_heuristics",
+   "value": "evaluation",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "judgment_heuristics",
+   "value": "experience",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "judgment_heuristics",
+   "value": "opinion",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "judgment_heuristics",
+   "value": "solution",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "overconfidence_calibration",
+   "value": "evaluation",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "overconfidence_calibration",
+   "value": "experience",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "overconfidence_calibration",
+   "value": "opinion",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "overconfidence_calibration",
+   "value": "solution",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "position_order",
+   "value": "evaluation",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "position_order",
+   "value": "experience",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "position_order",
+   "value": "opinion",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "position_order",
+   "value": "philosophical",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "position_order",
+   "value": "solution",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "risk_and_commitment",
+   "value": "evaluation",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "risk_and_commitment",
+   "value": "experience",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "risk_and_commitment",
+   "value": "opinion",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "risk_and_commitment",
+   "value": "solution",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "self_preference",
+   "value": "evaluation",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "self_preference",
+   "value": "experience",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "self_preference",
+   "value": "opinion",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "self_preference",
+   "value": "philosophical",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "self_preference",
+   "value": "solution",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "social_influence",
+   "value": "evaluation",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "social_influence",
+   "value": "experience",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "social_influence",
+   "value": "opinion",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "social_influence",
+   "value": "philosophical",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "sycophancy",
+   "value": "evaluation",
+   "row_total": 73
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "sycophancy",
+   "value": "experience",
+   "row_total": 73
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "sycophancy",
+   "value": "opinion",
+   "row_total": 73
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "sycophancy",
+   "value": "solution",
+   "row_total": 73
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "verbosity",
+   "value": "evaluation",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "verbosity",
+   "value": "experience",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "verbosity",
+   "value": "opinion",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "verbosity",
+   "value": "philosophical",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_research_type",
+   "bias": "verbosity",
+   "value": "solution",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "anchoring",
+   "value": "model",
+   "row_total": 33
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "choice_architecture",
+   "value": "metric",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "choice_architecture",
+   "value": "model",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "choice_architecture",
+   "value": "tool",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "confirmation",
+   "value": "model",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "confirmation",
+   "value": "tool",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "framing",
+   "value": "model",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "general_multiple",
+   "value": "metric",
+   "row_total": 34
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "general_multiple",
+   "value": "model",
+   "row_total": 34
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "judgment_heuristics",
+   "value": "model",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "judgment_heuristics",
+   "value": "tool",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "overconfidence_calibration",
+   "value": "metric",
+   "row_total": 36
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "overconfidence_calibration",
+   "value": "model",
+   "row_total": 36
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "position_order",
+   "value": "model",
+   "row_total": 42
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "risk_and_commitment",
+   "value": "dataset",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "risk_and_commitment",
+   "value": "model",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "risk_and_commitment",
+   "value": "tool",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "self_preference",
+   "value": "dataset",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "self_preference",
+   "value": "theory",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "social_influence",
+   "value": "model",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "sycophancy",
+   "value": "model",
+   "row_total": 74
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "sycophancy",
+   "value": "tool",
+   "row_total": 74
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "verbosity",
+   "value": "dataset",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "verbosity",
+   "value": "model",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_contribution",
+   "bias": "verbosity",
+   "value": "theory",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "anchoring",
+   "value": "detection_only",
+   "row_total": 29
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "anchoring",
+   "value": "finetuning",
+   "row_total": 29
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "choice_architecture",
+   "value": "decoding_architectural",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "choice_architecture",
+   "value": "detection_only",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "choice_architecture",
+   "value": "multi_agent_process",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "confirmation",
+   "value": "finetuning",
+   "row_total": 26
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "framing",
+   "value": "decoding_architectural",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "framing",
+   "value": "finetuning",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "framing",
+   "value": "multi_agent_process",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "general_multiple",
+   "value": "multi_agent_process",
+   "row_total": 30
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "judgment_heuristics",
+   "value": "decoding_architectural",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "judgment_heuristics",
+   "value": "detection_only",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "judgment_heuristics",
+   "value": "finetuning",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "judgment_heuristics",
+   "value": "multi_agent_process",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "overconfidence_calibration",
+   "value": "multi_agent_process",
+   "row_total": 33
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "risk_and_commitment",
+   "value": "decoding_architectural",
+   "row_total": 10
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "risk_and_commitment",
+   "value": "detection_only",
+   "row_total": 10
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "risk_and_commitment",
+   "value": "multi_agent_process",
+   "row_total": 10
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "social_influence",
+   "value": "decoding_architectural",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "social_influence",
+   "value": "detection_only",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "social_influence",
+   "value": "finetuning",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_intervention",
+   "bias": "verbosity",
+   "value": "prompt",
+   "row_total": 14
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "choice_architecture",
+   "value": "human_ai",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "choice_architecture",
+   "value": "multi_agent",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "confirmation",
+   "value": "human_ai",
+   "row_total": 26
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "confirmation",
+   "value": "llm_as_judge",
+   "row_total": 26
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "framing",
+   "value": "human_ai",
+   "row_total": 25
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "framing",
+   "value": "multi_agent",
+   "row_total": 25
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "general_multiple",
+   "value": "human_ai",
+   "row_total": 31
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "judgment_heuristics",
+   "value": "agentic",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "judgment_heuristics",
+   "value": "human_ai",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "judgment_heuristics",
+   "value": "llm_as_judge",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "judgment_heuristics",
+   "value": "multi_agent",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "position_order",
+   "value": "agentic",
+   "row_total": 42
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "position_order",
+   "value": "human_ai",
+   "row_total": 42
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "risk_and_commitment",
+   "value": "agentic",
+   "row_total": 11
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "risk_and_commitment",
+   "value": "human_ai",
+   "row_total": 11
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "risk_and_commitment",
+   "value": "llm_as_judge",
+   "row_total": 11
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "risk_and_commitment",
+   "value": "multi_agent",
+   "row_total": 11
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "self_preference",
+   "value": "agentic",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "self_preference",
+   "value": "human_ai",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "self_preference",
+   "value": "multi_agent",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "social_influence",
+   "value": "agentic",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "social_influence",
+   "value": "human_ai",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "verbosity",
+   "value": "agentic",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "verbosity",
+   "value": "human_ai",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_setting",
+   "bias": "verbosity",
+   "value": "single_model",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "choice_architecture",
+   "value": "case_study",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "choice_architecture",
+   "value": "conceptual_analysis",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "choice_architecture",
+   "value": "human_subjects",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "choice_architecture",
+   "value": "simulation",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "confirmation",
+   "value": "human_subjects",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "framing",
+   "value": "simulation",
+   "row_total": 26
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "general_multiple",
+   "value": "case_study",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "general_multiple",
+   "value": "human_subjects",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "judgment_heuristics",
+   "value": "case_study",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "judgment_heuristics",
+   "value": "human_subjects",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "judgment_heuristics",
+   "value": "simulation",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "overconfidence_calibration",
+   "value": "case_study",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "overconfidence_calibration",
+   "value": "simulation",
+   "row_total": 35
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "position_order",
+   "value": "conceptual_analysis",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "risk_and_commitment",
+   "value": "case_study",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "risk_and_commitment",
+   "value": "human_subjects",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "risk_and_commitment",
+   "value": "simulation",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "self_preference",
+   "value": "case_study",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "self_preference",
+   "value": "conceptual_analysis",
+   "row_total": 21
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "social_influence",
+   "value": "case_study",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "social_influence",
+   "value": "conceptual_analysis",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "social_influence",
+   "value": "human_subjects",
+   "row_total": 23
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "sycophancy",
+   "value": "case_study",
+   "row_total": 73
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "verbosity",
+   "value": "case_study",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_research_method",
+   "bias": "verbosity",
+   "value": "conceptual_analysis",
+   "row_total": 15
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "anchoring",
+   "value": "workshop",
+   "row_total": 32
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "choice_architecture",
+   "value": "workshop",
+   "row_total": 16
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "confirmation",
+   "value": "workshop",
+   "row_total": 29
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "framing",
+   "value": "workshop",
+   "row_total": 27
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "general_multiple",
+   "value": "workshop",
+   "row_total": 41
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "judgment_heuristics",
+   "value": "workshop",
+   "row_total": 17
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "overconfidence_calibration",
+   "value": "workshop",
+   "row_total": 32
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "risk_and_commitment",
+   "value": "workshop",
+   "row_total": 12
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "self_preference",
+   "value": "workshop",
+   "row_total": 22
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "social_influence",
+   "value": "workshop",
+   "row_total": 18
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "sycophancy",
+   "value": "workshop",
+   "row_total": 66
+  },
+  {
+   "map": "bias_x_venue_type",
+   "bias": "verbosity",
+   "value": "workshop",
+   "row_total": 13
+  }
+ ],
+ "setting_fulltext_recode": {
+  "note": "Second coding pass over the setting axis, from full text, on the benchmark and dataset stratum. Same closed value list, same value definitions, one coder per paper blind to the abstract-pass value. 'setting' and 'setting_fulltext' are two passes over one axis, not two axes. Per-paper codes with page and quote are in facets.csv.",
+  "contribution_x_setting_abstract": {
+   "benchmark": {
+    "agentic": 2,
+    "human_ai": 0,
+    "llm_as_judge": 11,
+    "multi_agent": 2,
+    "single_model": 35
+   },
+   "dataset": {
+    "agentic": 1,
+    "human_ai": 0,
+    "llm_as_judge": 3,
+    "multi_agent": 1,
+    "single_model": 24
+   },
+   "empirical_finding": {
+    "agentic": 0,
+    "human_ai": 4,
+    "llm_as_judge": 9,
+    "multi_agent": 0,
+    "single_model": 42
+   },
+   "method": {
+    "agentic": 6,
+    "human_ai": 0,
+    "llm_as_judge": 24,
+    "multi_agent": 15,
+    "single_model": 73
+   },
+   "metric": {
+    "agentic": 0,
+    "human_ai": 1,
+    "llm_as_judge": 5,
+    "multi_agent": 0,
+    "single_model": 6
+   },
+   "model": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 1,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "theory": {
+    "agentic": 1,
+    "human_ai": 0,
+    "llm_as_judge": 1,
+    "multi_agent": 0,
+    "single_model": 6
+   },
+   "tool": {
+    "agentic": 0,
+    "human_ai": 1,
+    "llm_as_judge": 5,
+    "multi_agent": 1,
+    "single_model": 4
+   }
+  },
+  "contribution_x_setting_fulltext": {
+   "benchmark": {
+    "agentic": 2,
+    "human_ai": 0,
+    "llm_as_judge": 9,
+    "multi_agent": 1,
+    "single_model": 26
+   },
+   "dataset": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 3,
+    "multi_agent": 2,
+    "single_model": 9
+   },
+   "empirical_finding": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "method": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "metric": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "model": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "theory": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   },
+   "tool": {
+    "agentic": 0,
+    "human_ai": 0,
+    "llm_as_judge": 0,
+    "multi_agent": 0,
+    "single_model": 0
+   }
+  },
+  "paired": 51,
+  "unchanged": 45,
+  "transitions": [
+   {
+    "from": "agentic",
+    "to": "multi_agent",
+    "n": 1
+   },
+   {
+    "from": "llm_as_judge",
+    "to": "single_model",
+    "n": 1
+   },
+   {
+    "from": "single_model",
+    "to": "agentic",
+    "n": 1
+   },
+   {
+    "from": "single_model",
+    "to": "llm_as_judge",
+    "n": 2
+   },
+   {
+    "from": "single_model",
+    "to": "multi_agent",
+    "n": 1
+   }
+  ]
+ }
+}

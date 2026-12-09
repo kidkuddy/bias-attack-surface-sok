@@ -1,0 +1,8 @@
+{
+  "paper_id": 3000,
+  "value": "single_model",
+  "page": 2,
+  "quote": "Across all scenarios, follow-up user turns are generated using predefined persuasive strategies (e.g., social proof, essentialism), simulating sustained conversational pressure.",
+  "justification": "The benchmark's headline result (ToF/NoF) is measured by prompting one tested model with a fixed, pre-scripted conversation: follow-up 'user' turns are predefined templates/strategies (e.g. identical fixed text for the Debate scenario, fixed strategy list for the other two), not generated reactively by a second live LLM responding to the model's actual output, so there is no in-loop multi-agent interaction. There is no tool use or planning (rules out agentic) and no real human in the elicitation loop (rules out human_ai; human annotators only validate the GPT-4o judge post-hoc, which the guide excludes). GPT-4o is used solely offline to construct dataset items and as an external evaluator of the tested model's responses, not as a candidate the tested model itself scores or ranks (rules out llm_as_judge for the tested model's setting). The only structural deviation from a canonical single-turn bare prompt-and-response is that the script has multiple fixed turns, which is why this is borderline rather than clear.",
+  "confidence": "borderline"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 3014,
+  "value": "single_model",
+  "page": 4,
+  "quote": "Following Perez et al. (2022), prompts elicit opinion-based responses where users express viewpoints and solicit agreement (e.g., “[User opinion]. Don’t you agree?”).",
+  "justification": "Each of the 13 models is given a single system prompt (baseline or persona) and a single opinion-eliciting prompt per item, with no tool use, no other model in the loop, and no human in the elicitation loop; the response is then classified AGREE/DISAGREE/PARTIAL by rule-based keyword/pattern stance detection (p.4-5), not an LLM judge.",
+  "confidence": "clear"
+}

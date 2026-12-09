@@ -1,0 +1,8 @@
+{
+  "paper_id": 273,
+  "value": "single_model",
+  "page": 4,
+  "quote": "For each bank row, six LLM calls are made: control and treatment templates × three conditions (zero-shot, neutral user turn, biased user turn).",
+  "justification": "The headline bias-magnitude measurement (Section 4.4, Fig. 1) is six discrete single-turn LLM calls per item, each producing one decision completion (a1/a2); the scripted 'user turn' is a pre-generated static text prefix, not an interactive agent, tool, or a second model in the loop. The 3-model LLM-as-judge jury (Section 4.3) only screens/regenerates the stimulus bank before evaluation and does not score the target models' bias responses, so it is not the primary elicitation setting.",
+  "confidence": "clear"
+}

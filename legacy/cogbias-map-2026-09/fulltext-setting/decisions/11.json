@@ -1,0 +1,8 @@
+{
+  "paper_id": 11,
+  "value": "single_model",
+  "page": 2,
+  "quote": "The model accepts a dynamically generated stock chart and a text prompt as inputs, and then outputs its reasoning and a corresponding prediction, represented as a probability value ranging from 0 to 1.",
+  "justification": "Each LVLM receives one multimodal prompt (chart + structured text) per item and returns a single zero-shot chain-of-thought response with a probability; no tool calls, no multi-turn interaction, no second model, and no scoring/ranking of candidate outputs are used in the evaluation loop.",
+  "confidence": "clear"
+}

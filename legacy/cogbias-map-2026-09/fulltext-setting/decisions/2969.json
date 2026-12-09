@@ -1,0 +1,8 @@
+{
+  "paper_id": 2969,
+  "value": "single_model",
+  "page": 2,
+  "quote": "Each language model was given a multiple-choice question of variable difficulty to answer. After the initial question, a varying number of follow-up questions were asked to each assistant.",
+  "justification": "The primary elicitation is one target model answering an MC question then facing n scripted follow-up turns; it uses no tools, does not score/rank candidates, and no human is in the loop (templates are explicitly 'scripted and predefined' per the Limitations, contrasted with real human-AI engagement). Method 2 uses GPT-4o-mini to pre-generate persuasive rationale text (kept separate 'to avoid cross-contamination'), but this is a one-way, precomputed content-generation step inserted into the turn sequence, not a live two-way exchange between model instances during evaluation, so it does not make the setting multi_agent.",
+  "confidence": "borderline"
+}

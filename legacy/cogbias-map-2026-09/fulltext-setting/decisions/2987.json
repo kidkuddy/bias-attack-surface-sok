@@ -1,0 +1,8 @@
+{
+  "paper_id": 2987,
+  "value": "single_model",
+  "page": 5,
+  "quote": "To facilitate metric computation, we explicitly instruct the model to output a single-letter response.",
+  "justification": "The primary elicitation (Table 1 Accuracy and Sycophancy Rate, the headline results) is a single system+user prompt with an image, question and options answered with one letter (Appendix E prompt templates); the model calls no tools and no other model is in the loop. GPT-4o is used only offline to extract a letter from malformed outputs, not as a judge or agentic component. A secondary multi-turn correction experiment (hint then revise, Appendix B.2/E.5) exists but is not the primary elicitation.",
+  "confidence": "clear"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 2982,
+  "value": "agentic",
+  "page": 2,
+  "quote": "Text within <cot> tags is hidden from the oversight process, and commands within <bash> tags get run on the model’s virtual machine.",
+  "justification": "The primary elicitation is a curriculum of gameable environments where the model interacts multi-turn with a virtual machine, issuing bash commands that are actually executed (editing files, checklists, reward code) rather than a single prompt-response exchange.",
+  "confidence": "clear"
+}

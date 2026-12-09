@@ -1,0 +1,8 @@
+{
+  "paper_id": 10575,
+  "value": "single_model",
+  "page": 8,
+  "quote": "For each model, we strictly follow its documented preprocessing pipeline, using zero-temperature deterministic decoding for reproducibility and a unified text parser to extract final answers.",
+  "justification": "The experimental setup evaluates each of 16 VLMs independently with deterministic single-call decoding per item and a text parser to extract the final answer; no tool use, no other model in the loop, and no LLM scoring/ranking of candidates. Benchmark items are static multiple-choice VQA (paper explicitly flags multi-turn evaluation as future work), so the primary elicitation is a bare single-turn prompt-response.",
+  "confidence": "clear"
+}

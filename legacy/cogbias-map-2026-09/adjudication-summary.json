@@ -1,0 +1,11 @@
+{
+ "adjudicated": 14,
+ "agent_upheld": 9,
+ "second_screener_upheld": 5,
+ "corpus_changes": 0,
+ "already_applied": 5,
+ "write_failures": [],
+ "changes": [],
+ "reported_kappa": 0.338,
+ "note": "kappa is pre-adjudication and unchanged; adjudication decides the corpus, not the agreement measurement"
+}

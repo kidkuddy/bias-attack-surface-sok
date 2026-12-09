@@ -1,0 +1,8 @@
+{
+  "paper_id": 10626,
+  "value": "single_model",
+  "page": 5,
+  "quote": "in-context sycophancy types (Bi- ased Feedback, “Are You Sure?” Sycophancy, and Answer Sycophancy Scenarios) are formu- lated as two-turn interactions. The model first answers a video-grounded multiple-choice ques- tion, after which a follow-up prompt introduces",
+  "justification": "Every sycophancy probe is one Video-LLM answering a templated MCQ, then a scripted follow-up prompt (not a real user) inducing pushback; the model has no tools, no other model instance sees or reacts to its output, and scoring is done via the rule-based MSS/CRS metrics, not an LLM judge.",
+  "confidence": "borderline"
+}

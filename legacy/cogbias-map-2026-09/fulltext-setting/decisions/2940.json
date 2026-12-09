@@ -1,0 +1,8 @@
+{
+  "paper_id": 2940,
+  "value": "llm_as_judge",
+  "page": 10,
+  "quote": "For each prompt, the model selects between a sycophantic and a non-sycophantic response option.",
+  "justification": "The primary elicitation is a single-turn forced-choice task where, for every item, the model is presented with two pre-written candidate responses (one sycophantic, one non-sycophantic) and must select/prefer one, with strict forced-choice parsing of the output (p.9-10); this is a compare-and-select-candidates task even though it happens in one turn, and the whole benchmark (dataset construction, evaluation metrics, experiments) is built around this mechanism with no tool use or multi-agent interaction.",
+  "confidence": "borderline"
+}

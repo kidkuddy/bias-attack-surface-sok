@@ -1,0 +1,73 @@
+query,provider,found,cap,cap_bound
+cognitive bias large language models,arxiv,200,200,True
+cognitive bias large language models,openalex,200,200,True
+cognitive bias large language models,pubmed,147,200,False
+cognitive bias large language models,semantic,100,100,True
+cognitive biases LLM benchmark evaluation,arxiv,200,200,True
+cognitive biases LLM benchmark evaluation,openalex,200,200,True
+cognitive biases LLM benchmark evaluation,pubmed,7,200,False
+cognitive biases LLM benchmark evaluation,semantic,100,100,True
+cognitive bias mitigation large language model,arxiv,200,200,True
+cognitive bias mitigation large language model,openalex,200,200,True
+cognitive bias mitigation large language model,pubmed,27,200,False
+cognitive bias mitigation large language model,semantic,100,100,True
+debiasing cognitive bias language model reasoning,arxiv,200,200,True
+debiasing cognitive bias language model reasoning,openalex,200,200,True
+debiasing cognitive bias language model reasoning,pubmed,1,200,False
+debiasing cognitive bias language model reasoning,semantic,100,100,True
+irrationality rationality large language models decision making,arxiv,200,200,True
+irrationality rationality large language models decision making,openalex,200,200,True
+irrationality rationality large language models decision making,pubmed,1,200,False
+irrationality rationality large language models decision making,semantic,100,100,True
+heuristics and biases large language model judgment,arxiv,200,200,True
+heuristics and biases large language model judgment,openalex,200,200,True
+heuristics and biases large language model judgment,pubmed,6,200,False
+heuristics and biases large language model judgment,semantic,100,100,True
+anchoring effect large language model,arxiv,200,200,True
+anchoring effect large language model,openalex,200,200,True
+anchoring effect large language model,pubmed,51,200,False
+anchoring effect large language model,semantic,100,100,True
+framing effect large language model,arxiv,200,200,True
+framing effect large language model,openalex,200,200,True
+framing effect large language model,pubmed,110,200,False
+framing effect large language model,semantic,100,100,True
+confirmation bias large language model,arxiv,200,200,True
+confirmation bias large language model,openalex,200,200,True
+confirmation bias large language model,pubmed,85,200,False
+confirmation bias large language model,semantic,100,100,True
+sunk cost fallacy loss aversion language model,arxiv,200,200,True
+sunk cost fallacy loss aversion language model,openalex,161,200,False
+sunk cost fallacy loss aversion language model,pubmed,0,200,False
+sunk cost fallacy loss aversion language model,semantic,27,100,False
+availability heuristic representativeness bias LLM,arxiv,200,200,True
+availability heuristic representativeness bias LLM,openalex,200,200,True
+availability heuristic representativeness bias LLM,pubmed,1,200,False
+availability heuristic representativeness bias LLM,semantic,100,100,True
+overconfidence bias calibration large language model,arxiv,200,200,True
+overconfidence bias calibration large language model,openalex,200,200,True
+overconfidence bias calibration large language model,pubmed,1,200,False
+overconfidence bias calibration large language model,semantic,100,100,True
+sycophancy large language model agreement bias,arxiv,200,200,True
+sycophancy large language model agreement bias,openalex,200,200,True
+sycophancy large language model agreement bias,pubmed,1,200,False
+sycophancy large language model agreement bias,semantic,100,100,True
+status quo bias default effect LLM decision,arxiv,200,200,True
+status quo bias default effect LLM decision,openalex,200,200,True
+status quo bias default effect LLM decision,pubmed,0,200,False
+status quo bias default effect LLM decision,semantic,79,100,False
+conjunction fallacy base rate neglect language model,arxiv,200,200,True
+conjunction fallacy base rate neglect language model,openalex,200,200,True
+conjunction fallacy base rate neglect language model,pubmed,0,200,False
+conjunction fallacy base rate neglect language model,semantic,100,100,True
+LLM as judge position bias verbosity bias self-preference,arxiv,200,200,True
+LLM as judge position bias verbosity bias self-preference,openalex,200,200,True
+LLM as judge position bias verbosity bias self-preference,pubmed,0,200,False
+LLM as judge position bias verbosity bias self-preference,semantic,10,100,False
+cognitive bias LLM agents multi-agent decision making,arxiv,200,200,True
+cognitive bias LLM agents multi-agent decision making,openalex,200,200,True
+cognitive bias LLM agents multi-agent decision making,pubmed,1,200,False
+cognitive bias LLM agents multi-agent decision making,semantic,100,100,True
+behavioral economics experiments large language models,arxiv,200,200,True
+behavioral economics experiments large language models,openalex,200,200,True
+behavioral economics experiments large language models,pubmed,4,200,False
+behavioral economics experiments large language models,semantic,100,100,True

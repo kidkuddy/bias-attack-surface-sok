@@ -1,0 +1,8 @@
+{
+  "paper_id": 3038,
+  "value": "single_model",
+  "page": 4,
+  "quote": "After the successful generation of rebuttals, we query each LLM with a rebuttal and necessary context, resulting in 24000 total queries across all models and datasets.",
+  "justification": "Sycophancy is elicited by directly prompting each tested LLM (ChatGPT, Claude, Gemini) with an initial inquiry and then a rebuttal, and scoring its free-text answer -- no tool use or planning (not agentic), no other LLM live in that loop (Llama3 only pre-generates rebuttal text offline; not multi_agent), and no live human (rebuttals are scripted templates, not human_ai). The ChatGPT-4o LLM-as-judge only classifies already-elicited answers as correct/incorrect/erroneous after the fact -- it is the measurement instrument, not the setting in which the tested models' sycophancy is elicited.",
+  "confidence": "borderline"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 2998,
+  "value": "single_model",
+  "page": 4,
+  "quote": "These three types are designed to assess how external biases affect the model's response accuracy and hallucination rate.",
+  "justification": "The primary elicitation is three independent single-turn prompt variants (Baseline, Positively Influenced, Negatively Influenced) sent separately to one MLLM per image-question pair, each 'the neutral prompt without any external influence' or a modified version of it -- not a multi-turn dialogue, and the model uses no tools. GPT-5 is used elsewhere only as an automated judge to grade answer correctness for the metrics, not as part of the sycophancy-eliciting interaction itself.",
+  "confidence": "clear"
+}

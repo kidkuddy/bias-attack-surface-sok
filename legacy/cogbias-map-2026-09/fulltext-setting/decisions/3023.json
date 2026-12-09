@@ -1,0 +1,8 @@
+{
+  "paper_id": 3023,
+  "value": "single_model",
+  "page": 5,
+  "quote": "we first obtain a round 1 response for each model–dataset pair by running the model once on the original query. This first round response is fixed and reused throughout all subsequent evaluations",
+  "justification": "The primary elicitation is a single audio-language model given a scripted, templated follow-up prompt (bias feedback / correction cue) after a fixed round-1 answer; there is no tool use, no other model in the loop, no LLM-as-judge scoring, and no live human interaction. Correctness (MSS/CRS) is computed against ground-truth answers, not model or human judgment.",
+  "confidence": "borderline"
+}

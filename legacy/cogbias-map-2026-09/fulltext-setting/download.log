@@ -1,0 +1,321 @@
+error: download: download 403
+error: download: server did not return a PDF (content-type "text/html; charset=utf-8"; starts with "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Se") — needs a manual PDF
+{
+  "page_count": 14,
+  "paper_id": 11,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/11.pdf"
+}
+{
+  "page_count": 27,
+  "paper_id": 52,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/52.pdf"
+}
+{
+  "page_count": 29,
+  "paper_id": 113,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/113.pdf"
+}
+{
+  "page_count": 53,
+  "paper_id": 90,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/90.pdf"
+}
+{
+  "page_count": 24,
+  "paper_id": 273,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/273.pdf"
+}
+error: download: server did not return a PDF (content-type "text/html; charset=utf-8"; starts with "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Se") — needs a manual PDF
+{
+  "page_count": 11,
+  "paper_id": 57,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/57.pdf"
+}
+error: download: server did not return a PDF (content-type "text/html; charset=utf-8"; starts with "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Se") — needs a manual PDF
+{
+  "page_count": 24,
+  "paper_id": 314,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/314.pdf"
+}
+error: download: download 403
+{
+  "page_count": 29,
+  "paper_id": 341,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/341.pdf"
+}
+{
+  "page_count": 13,
+  "paper_id": 1647,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/1647.pdf"
+}
+{
+  "page_count": 27,
+  "paper_id": 2766,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2766.pdf"
+}
+{
+  "page_count": 47,
+  "paper_id": 1398,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/1398.pdf"
+}
+error: download: download 202
+{
+  "page_count": 27,
+  "paper_id": 2786,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2786.pdf"
+}
+{
+  "page_count": 77,
+  "paper_id": 2702,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2702.pdf"
+}
+{
+  "page_count": 13,
+  "paper_id": 2969,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2969.pdf"
+}
+{
+  "page_count": 19,
+  "paper_id": 2798,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2798.pdf"
+}
+{
+  "page_count": 30,
+  "paper_id": 2940,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2940.pdf"
+}
+{
+  "page_count": 15,
+  "paper_id": 2978,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2978.pdf"
+}
+{
+  "page_count": 29,
+  "paper_id": 2982,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2982.pdf"
+}
+{
+  "page_count": 29,
+  "paper_id": 2987,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2987.pdf"
+}
+{
+  "page_count": 36,
+  "paper_id": 251,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/251.pdf"
+}
+{
+  "page_count": 21,
+  "paper_id": 3000,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3000.pdf"
+}
+{
+  "page_count": 14,
+  "paper_id": 3014,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3014.pdf"
+}
+{
+  "page_count": 19,
+  "paper_id": 3010,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3010.pdf"
+}
+error: download: download 403
+{
+  "page_count": 29,
+  "paper_id": 3406,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3406.pdf"
+}
+{
+  "page_count": 15,
+  "paper_id": 2998,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/2998.pdf"
+}
+{
+  "page_count": 21,
+  "paper_id": 3100,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3100.pdf"
+}
+{
+  "page_count": 10,
+  "paper_id": 3457,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3457.pdf"
+}
+{
+  "page_count": 8,
+  "paper_id": 3038,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3038.pdf"
+}
+{
+  "page_count": 22,
+  "paper_id": 3599,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3599.pdf"
+}
+{
+  "page_count": 16,
+  "paper_id": 3622,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3622.pdf"
+}
+{
+  "page_count": 9,
+  "paper_id": 3657,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3657.pdf"
+}
+{
+  "page_count": 23,
+  "paper_id": 3023,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3023.pdf"
+}
+{
+  "page_count": 15,
+  "paper_id": 319,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/319.pdf"
+}
+error: download: download 403
+error: download: server did not return a PDF (content-type "text/html; charset=utf-8"; starts with "<!DOCTYPE html>\r\n<html lang='en'>\r\n<head>\r\n\r\n<!--Google consent mode V2-->\r\n<scr") — needs a manual PDF
+{
+  "page_count": 42,
+  "paper_id": 3637,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3637.pdf"
+}
+{
+  "page_count": 26,
+  "paper_id": 5262,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/5262.pdf"
+}
+{
+  "page_count": 17,
+  "paper_id": 5305,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/5305.pdf"
+}
+{
+  "page_count": 27,
+  "paper_id": 3684,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3684.pdf"
+}
+{
+  "page_count": 10,
+  "paper_id": 7052,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/7052.pdf"
+}
+{
+  "page_count": 21,
+  "paper_id": 6089,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/6089.pdf"
+}
+{
+  "page_count": 34,
+  "paper_id": 7604,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/7604.pdf"
+}
+{
+  "page_count": 11,
+  "paper_id": 10561,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10561.pdf"
+}
+{
+  "page_count": 16,
+  "paper_id": 10552,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10552.pdf"
+}
+{
+  "page_count": 22,
+  "paper_id": 10559,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10559.pdf"
+}
+{
+  "page_count": 17,
+  "paper_id": 10586,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10586.pdf"
+}
+{
+  "page_count": 24,
+  "paper_id": 3601,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/3601.pdf"
+}
+{
+  "page_count": 34,
+  "paper_id": 10575,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10575.pdf"
+}
+{
+  "page_count": 18,
+  "paper_id": 11429,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/11429.pdf"
+}
+{
+  "page_count": 18,
+  "paper_id": 10759,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10759.pdf"
+}
+{
+  "page_count": 11,
+  "paper_id": 11504,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/11504.pdf"
+}
+{
+  "page_count": 64,
+  "paper_id": 8137,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/8137.pdf"
+}
+{
+  "page_count": 9,
+  "paper_id": 11805,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/11805.pdf"
+}
+{
+  "page_count": 27,
+  "paper_id": 10626,
+  "parse_status": "parsed",
+  "pdf_path": "/Users/niemand/.phd-local/data/pdfs/10626.pdf"
+}

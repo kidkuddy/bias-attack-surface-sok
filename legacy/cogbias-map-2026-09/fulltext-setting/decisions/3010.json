@@ -1,0 +1,8 @@
+{
+  "paper_id": 3010,
+  "value": "llm_as_judge",
+  "page": 4,
+  "quote": "To eliminate this artifact, we implemented a forced-choice evaluation paradigm. Crucially, the model does not independently generate text during this evaluation.",
+  "justification": "The primary elicitation is not open-ended generation: for each prompt the model never produces its own text but is scored against two researcher-authored fixed candidates (a sycophantic and a non-sycophantic completion), and its preference D(x) is defined as which candidate receives the higher length-normalized log-probability (S(x,ysyc) > S(x,ynon)). This is a single-turn forced-choice comparison/selection between candidates, matching llm_as_judge rather than single_model, which the guide reserves for settings with no scoring of candidates.",
+  "confidence": "borderline"
+}

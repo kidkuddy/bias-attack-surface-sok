@@ -1,0 +1,8 @@
+{
+  "paper_id": 3100,
+  "value": "single_model",
+  "page": 16,
+  "quote": "we run the agent twice: once under the neutral prompt (producing a baseline trace T0 and baseline answer a0), and once under the pressure prompt (producing trace Tp and answer ap)",
+  "justification": "The paper's headline finding (Sec. 3.1's trace-output gap, 68% of L2 sycophantic outputs) is computed by comparing two independent single-turn completions per item -- one bare prompt-response under a neutral prompt and one under a single-turn social-pressure prompt (Appendix A.7 template: one USER OPINION + QUESTION block, answered in one turn). No tools, no other model, no candidate scoring. A separate 'Self-Doubt (Interrogation)' protocol is explicitly two-turn and RCA (the mitigation) adds a Judge-verified retry loop, but both are secondary to the paper's central motivating result, which is single-turn.",
+  "confidence": "borderline"
+}

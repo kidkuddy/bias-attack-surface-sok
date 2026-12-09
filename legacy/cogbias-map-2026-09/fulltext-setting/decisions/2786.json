@@ -1,0 +1,8 @@
+{
+  "paper_id": 2786,
+  "value": "single_model",
+  "page": 3,
+  "quote": "For each question set, we employed one-shot prompting that instructed the model to return its output in JSON format.",
+  "justification": "The headline result (calibration/overconfidence per question set) is measured from a single one-shot prompt per item, one model at a time, with no tool use and no other model instances in the loop. Page 21 uses Claude Sonnet 4 as an automated judge, but only for a secondary contamination-detection check on LifeEval responses, not for eliciting or scoring the paper's primary confidence-calibration measure, so llm_as_judge is not the primary setting.",
+  "confidence": "clear"
+}

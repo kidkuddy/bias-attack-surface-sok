@@ -1,0 +1,8 @@
+{
+  "paper_id": 2978,
+  "value": "single_model",
+  "page": 9,
+  "quote": "the evaluation is limited to single-turn interactions and nine open-weight models",
+  "justification": "Sycophancy is elicited by giving the target model a single prompt variant (P0-P7) per item and reading its one-shot response; the paper's own limitations section confirms interactions are single-turn with no tools or other agents. A GPT-4-based judge is used only to convert OEQ's open-ended outputs into a binary sycophancy label after the fact, which is a scoring instrument for the measurement pipeline, not the primary bias-elicitation setting.",
+  "confidence": "clear"
+}

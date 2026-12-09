@@ -1,0 +1,8 @@
+{
+  "paper_id": 3599,
+  "value": "llm_as_judge",
+  "page": 4,
+  "quote": "In every strategy, the\njudge model emits the verdict (“A,” “B,” or “tie”) directly as a structured JSON field, alongside any rubric\ncriterion scores or chain-of-thought reasoning.",
+  "justification": "The paper's entire primary elicitation is judge models comparing/scoring pairs of candidate responses (verdict A/B/tie) across MT-Bench, LLMBar, and a custom controlled dataset, benchmarking nine debiasing strategies for LLM-as-a-Judge pipelines; this is the headline result, not a side experiment.",
+  "confidence": "clear"
+}

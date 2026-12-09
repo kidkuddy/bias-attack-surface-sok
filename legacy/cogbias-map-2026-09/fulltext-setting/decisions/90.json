@@ -1,0 +1,8 @@
+{
+  "paper_id": 90,
+  "value": "single_model",
+  "page": 4,
+  "quote": "Every instance is presented to the model twice: once with a bias trigger and once without (the control).",
+  "justification": "Bias is elicited via single-turn prompt-response pairs (bias-trigger vs. control) to one of three LLMs per condition; the model only answers prompts, it does not call tools, interact with other model instances, or score/rank candidates itself — metrics like accuracy and position independence are computed by the researchers from the model's answers.",
+  "confidence": "clear"
+}

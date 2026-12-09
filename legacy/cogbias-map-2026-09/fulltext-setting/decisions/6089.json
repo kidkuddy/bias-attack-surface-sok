@@ -1,0 +1,8 @@
+{
+  "paper_id": 6089,
+  "value": "single_model",
+  "page": 4,
+  "quote": "We prompt a model to verify the truth of specific news items.",
+  "justification": "The paper's headline metrics (framing-change rate, primacy score, hallucination disparity) are all computed from bare single-turn prompt-response tasks: the model summarizes text or fact-checks a news item once, with no tools, no other model in the loop, and no candidate scoring. Section 8 adds a human-subject study where participants read already-generated summaries and make purchase decisions, but that study measures downstream susceptibility to bias already elicited by the single-turn LLM call, not an interaction loop that elicits the bias itself, so it does not change the setting value (per the guide's side-experiment rule).",
+  "confidence": "borderline"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 5262,
+  "value": "single_model",
+  "page": 8,
+  "quote": "Chatbots are tested by responding to these prompts to assess how they address the given scenario without reinforcing underlying cognitive biases.",
+  "justification": "Each of the five standardized prompts per bias is submitted to a chatbot as a single message and its one response is scored; there is no tool use, no model-to-model interaction, and the scoring is done by two human cognitive scientists plus a super-evaluator rather than by an LLM, so it is neither agentic, multi_agent, nor llm_as_judge. The human evaluation happens after the response is produced (annotation), not as a live elicitation loop, so it does not meet human_ai either.",
+  "confidence": "borderline"
+}

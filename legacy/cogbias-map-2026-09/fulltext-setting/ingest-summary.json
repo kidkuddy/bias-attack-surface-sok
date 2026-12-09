@@ -1,0 +1,27 @@
+{
+  "decisions_read": 52,
+  "assignments_written": 52,
+  "undetermined": 0,
+  "by_value": {
+    "single_model": 35,
+    "llm_as_judge": 12,
+    "agentic": 2,
+    "multi_agent": 3
+  },
+  "borderline": [
+    52,
+    2940,
+    2969,
+    3000,
+    3010,
+    3023,
+    3038,
+    3100,
+    5262,
+    6089,
+    10561,
+    10586,
+    10626,
+    11805
+  ]
+}

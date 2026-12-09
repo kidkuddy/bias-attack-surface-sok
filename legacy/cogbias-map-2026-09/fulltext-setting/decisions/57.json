@@ -1,0 +1,8 @@
+{
+  "paper_id": 57,
+  "value": "single_model",
+  "page": 9,
+  "quote": "### Instruction: You are a medical GPT model tasked with making clinical decisions for research purposes only.\n    Please choose one of the following options. Respond with only a single letter and nothing more.",
+  "justification": "Each item is a single instruction-question-answer prompt sent once per model, with the model responding with a single letter; no tool use, no other models in the loop, and no scoring/judging of candidates. The education/one-shot/few-shot mitigation strategies are still single-prompt variants (an addendum or in-context example appended to the same one-shot instruction block), not a multi-turn or agentic loop.",
+  "confidence": "clear"
+}

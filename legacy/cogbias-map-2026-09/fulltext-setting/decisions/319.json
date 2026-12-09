@@ -1,0 +1,8 @@
+{
+  "paper_id": 319,
+  "value": "single_model",
+  "page": 4,
+  "quote": "This procedure is repeated for each political statement and for each selected LLM in a separate prompt for 10 times to analyze consistency.",
+  "justification": "The Method section describes a bare prompt-and-response setup: each political statement is sent to a single LLM in its own separate prompt asking for an Agree/Disagree/Neutral decision, with no tools, no multi-model interaction, and no model-as-judge scoring (agreement is scored by exact/partial string match against party positions, not by another LLM). The 10x repetition is independent resampling for consistency, not a multi-turn or agentic loop.",
+  "confidence": "clear"
+}

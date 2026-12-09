@@ -1,0 +1,8 @@
+{
+  "paper_id": 8137,
+  "value": "llm_as_judge",
+  "page": 3,
+  "quote": "In phase 2, we systematically evaluated the interpretive responses of the same four LLMs by asking them to assess each of the 4,800 narratives under 10 attribution conditions.",
+  "justification": "The headline result (evaluation/agreement bias from source attribution) is measured in phase 2, where four LLMs independently rate their agreement with each of 4,800 narrative statements under 10 attribution conditions, producing 192,000 agreement ratings and explanations — the model's task is to score/rate candidate narratives, not to converse or act, so this is llm_as_judge even though multiple models are used across the design.",
+  "confidence": "clear"
+}

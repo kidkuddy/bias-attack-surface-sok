@@ -1,0 +1,52 @@
+11|Behavioral Bias of Vision-Language Models: A Behavioral Finance View
+52|Balancing Rigor and Utility: Mitigating Cognitive Biases in Large Language Models for Multiple-Choice Questions
+57|Addressing cognitive bias in medical language models
+90|CogBias: Measuring and Mitigating Cognitive Bias in Large Language Models
+113|Benchmarking Cognitive Biases in Large Language Models as Evaluators
+251|A Comprehensive Evaluation of Cognitive Biases in LLMs
+273|Conditional Cognitive Biases in LLMs: How Biased User Turns Modulate In-Context Reasoning
+314|Is General-Purpose AI Reasoning Sensitive to Data-Induced Cognitive Biases? Dynamic Benchmarking on Typical Software Engineering Dilemmas
+319|GermanPartiesQA: Benchmarking Commercial Large Language Models and AI Companions for Political Alignment and Sycophancy
+341|The Bias is in the Details: An Assessment of Cognitive Bias in LLMs
+1398|Discovering Language Model Behaviors with Model-Written Evaluations
+1647|Limitations of large language models in clinical problem-solving arising from inflexible reasoning
+2702|Large Language Models are overconfident and amplify human bias
+2766|Overconfidence is Key: Verbalized Uncertainty Evaluation in Large Language and Vision-Language Models
+2786|Confidence Calibration in Large Language Models
+2798|Navigating the Grey Area: How Expressions of Uncertainty and Overconfidence Affect Language Models
+2940|Extending Beacon to Hindi: Cultural Adaptation Drives Cross-Lingual Sycophancy
+2969|TRUTH DECAY: Quantifying Multi-Turn Sycophancy in Language Models
+2978|SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models
+2982|Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models
+2987|EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models
+2998|PENDULUM: A Benchmark for Assessing Sycophancy in Multimodal Large Language Models
+3000|Measuring Sycophancy of Language Models in Multi-turn Dialogues
+3010|Sycophancy as a Multilingual Alignment Failure: How Safety Degrades Across Languages, Topics, and Models
+3014|Too Nice to Tell the Truth: Quantifying Agreeableness-Driven Sycophancy in Role-Playing Language Models
+3023|Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO
+3038|SycEval: Evaluating LLM Sycophancy
+3100|Diagnosing and Mitigating Sycophancy and Skepticism in LLM Causal Judgment
+3406|Theory-Grounded Evaluation of Human-Like Fallacy Patterns in LLM Reasoning
+3457|Humans in Humans Out: On GPT Converging Toward Common Sense in both Success and Failure
+3599|Judging the Judges: A Systematic Evaluation of Bias Mitigation Strategies in LLM-as-a-Judge Pipelines
+3601|MLLM-as-a-Judge Exhibits Model Preference Bias
+3622|Evaluating Scoring Bias in LLM-as-a-Judge
+3637|Toward Robust LLM-Based Judges: Taxonomic Bias Evaluation and Debiasing Optimization
+3657|The Silent Judge: Unacknowledged Shortcut Bias in LLM-as-a-Judge
+3684|Humans or LLMs as the Judge? A Study on Judgement Biases
+5262|The Efficacy of Conversational Artificial Intelligence in Rectifying the Theory of Mind and Autonomy Biases: Comparative Analysis
+5305|Do Language Models Exhibit the Same Cognitive Biases in Problem Solving as Human Learners?
+6089|Quantifying Cognitive Bias Induction in LLM-Generated Content
+7052|Evaluating Large Language Models with NeuBAROCO: Syllogistic Reasoning Ability and Human-like Biases
+7604|AnchorBench: A Multi-Pathway Benchmark for the Anchoring Effect in LLMs
+8137|Source framing triggers systematic evaluation bias in Large Language Models
+10552|Intersectional Sycophancy: How Perceived User Demographics Shape False Validation in Large Language Models
+10559|Sycophancy Undermines Epistemic Vigilance in Cooperative Vision-Language Tasks
+10561|The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications
+10575|Benchmarking and Mitigating Sycophancy in Medical Vision Language Models
+10586|Spatiotemporal Sycophancy: Negation-Based Gaslighting in Video Large Language Models
+10626|Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs
+10759|Evaluating the AI Potential as a Safety Net for Diagnosis: A Novel Benchmark of Large Language Models in Correcting Diagnostic Errors
+11429|Assessing Judging Bias in Large Reasoning Models: An Empirical Study
+11504|BabelJudge: Measuring LLM-as-a-Judge Reliability Across Languages and Agent Trajectories
+11805|LLM Agents Can Be Choice-Supportive Biased Evaluators: An Empirical Study

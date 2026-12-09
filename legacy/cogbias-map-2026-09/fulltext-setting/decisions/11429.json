@@ -1,0 +1,8 @@
+{
+  "paper_id": 11429,
+  "value": "llm_as_judge",
+  "page": 3,
+  "quote": "Given a task instruction I and an input query Q, the model M evaluates a set of candidate items R.",
+  "justification": "The paper's core benchmark formalizes a judge model M that scores/compares candidate responses (pair-wise comparison and multiple-choice selection), which is the paper's primary elicitation across all experiments; there is no tool use, multi-turn agentic loop, multiple interacting LLMs, or human-in-the-loop elicitation.",
+  "confidence": "clear"
+}

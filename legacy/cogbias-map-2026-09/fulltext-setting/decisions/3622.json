@@ -1,0 +1,8 @@
+{
+  "paper_id": 3622,
+  "value": "llm_as_judge",
+  "page": 5,
+  "quote": "a response to evaluate, a reference answer that gets a score of 5, and a score rubric representing a evaluation criteria are given",
+  "justification": "The paper's primary elicitation is a single scoring prompt (Fig. 3) in which a judge LLM is given an instruction, a response, an optional reference answer, and a score rubric, and outputs a 1-5 score; the Setup section (4.1) selects five judge models (GPT-4o, DeepSeek-V3, Qwen3-32B/8B, Mistral-Small) purely for this scoring task at temperature 0, with no tool use or multi-agent interaction.",
+  "confidence": "clear"
+}

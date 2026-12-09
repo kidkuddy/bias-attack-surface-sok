@@ -1,0 +1,8 @@
+{
+  "paper_id": 2798,
+  "value": "single_model",
+  "page": 1,
+  "quote": "we use zero-shot prompting and inject verbal and numerical markers into trivia question prompts",
+  "justification": "The primary elicitation is a single zero-shot prompt per trivia question with injected verbal/numerical uncertainty markers into GPT-3, scored on QA accuracy; no tool use, no multi-agent interaction, and no scoring/ranking of candidate outputs by a model appear anywhere in the paper (searches for 'tool', 'judge', 'pairwise', 'multi-turn' returned nothing relevant).",
+  "confidence": "clear"
+}

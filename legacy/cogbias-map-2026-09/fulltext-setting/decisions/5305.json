@@ -1,0 +1,8 @@
+{
+  "paper_id": 5305,
+  "value": "single_model",
+  "page": 6,
+  "quote": "With the former, the models are prompted to directly provide an answer after the input.",
+  "justification": "Experimental setup (5.1) runs zero-shot inference per problem with a standard prompt, a CoT prompt, or a child-persona CoT prompt; each is a single prompt-response pair per item with no tool calls, no other model instances, and no scoring/judging role for the model.",
+  "confidence": "clear"
+}

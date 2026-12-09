@@ -1,0 +1,8 @@
+{
+  "paper_id": 10559,
+  "value": "multi_agent",
+  "page": 4,
+  "quote": "We begin by observing the natural behavior of VLMs on this cooperative task when they are paired with another VLM, and analyze their task success",
+  "justification": "The headline epistemic-vigilance-violation (EVV) results come from 150 model-model games (§3.1) in which two separate instances of Qwen3-VL-32B-Instruct, Player 1 and Player 2, converse over up to 15 turns, each seeing the other's prior turns, mediated by a Game Master that enforces turn limits and prefixes roles. This is several LLMs interacting, not a single model or a human-in-the-loop elicitation; the steering intervention in §5 is applied to the same model-model game setup.",
+  "confidence": "clear"
+}

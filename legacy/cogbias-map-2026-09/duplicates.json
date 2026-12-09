@@ -1,0 +1,703 @@
+[
+ {
+  "title": "AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via ACH-Inspired Structured Reasoning",
+  "kept_id": 11763,
+  "dropped_ids": [
+   13360
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
+  "kept_id": 3617,
+  "dropped_ids": [
+   13195
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "From Delegates to Trustees: How Optimizing for Long-Term Interests Shapes Bias and Alignment in LLM",
+  "kept_id": 12682,
+  "dropped_ids": [
+   12685
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Behavioral Economics of AI: LLM Biases and Corrections",
+  "kept_id": 5293,
+  "dropped_ids": [
+   12424
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "BabelJudge: Measuring LLM-as-a-Judge Reliability Across Languages and Agent Trajectories",
+  "kept_id": 11504,
+  "dropped_ids": [
+   12409
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Complacent, Not Sycophantic: Reframing Large Language Models and Designing AI Literacy for Complacent Machines",
+  "kept_id": 10822,
+  "dropped_ids": [
+   4334
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Large Language Models and Cognitive Science: A Comprehensive Review of Similarities, Differences, and Challenges",
+  "kept_id": 6940,
+  "dropped_ids": [
+   1160
+  ],
+  "years": [
+   2024,
+   2026
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Solidarity or Segregation? ChatGPT Health and US Health Care Disparities",
+  "kept_id": 4350,
+  "dropped_ids": [
+   1711
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "pubmed",
+   "semantic"
+  ]
+ },
+ {
+  "title": "When Truth Is Overridden: Uncovering the Internal Origins of Sycophancy in Large Language Models",
+  "kept_id": 2979,
+  "dropped_ids": [
+   3051
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "Artificial intelligence chain-of-thought reasoning in nuanced medical scenarios: mitigation of cognitive biases through model intransigence.",
+  "kept_id": 772,
+  "dropped_ids": [
+   720
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "sources": [
+   "pubmed",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Cognitively Biased Prompt Effects on Large Language Model Accuracy for Radiology Board-style Examination Questions.",
+  "kept_id": 712,
+  "dropped_ids": [
+   767
+  ],
+  "years": [
+   2026
+  ],
+  "sources": [
+   "pubmed",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Patient Cognitive Bias in Large Language Model\u2013Supported Health Consultations: Simulation-Based Comparative Study",
+  "kept_id": 707,
+  "dropped_ids": [
+   233
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "sources": [
+   "pubmed",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Sycophancy under Pressure: Evaluating and Mitigating Sycophantic Bias via Adversarial Dialogues in Scientific QA",
+  "kept_id": 3106,
+  "dropped_ids": [
+   10886
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Beacon: Single-Turn Diagnosis and Mitigation of Latent Sycophancy in Large Language Models",
+  "kept_id": 1465,
+  "dropped_ids": [
+   10790
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Large Language Models are Miscalibrated In-Context Learners",
+  "kept_id": 10377,
+  "dropped_ids": [
+   10379
+  ],
+  "years": [
+   2023,
+   2025
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Source framing triggers systematic bias in large language models",
+  "kept_id": 7433,
+  "dropped_ids": [
+   8363
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "LLM Reasoning Does Not Protect Against Clinical Cognitive Biases - An Evaluation Using BiasMedQA",
+  "kept_id": 6477,
+  "dropped_ids": [
+   454
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Cognitive bias in LLM reasoning compromises interpretation of clinical oncology notes",
+  "kept_id": 5579,
+  "dropped_ids": [
+   6296
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "AI, Ethics, and Cognitive Bias: An LLM-Based Synthetic Simulation for Education and Research",
+  "kept_id": 3247,
+  "dropped_ids": [
+   5572
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "A Bayesian-latent model of large language model sycophancy",
+  "kept_id": 3058,
+  "dropped_ids": [
+   4376
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Judging with Many Minds: Do More Perspectives Mean Less Prejudice? On Bias Amplification and Resistance in Multi-Agent Based LLM-as-Judge",
+  "kept_id": 3704,
+  "dropped_ids": [
+   3630
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "People will agree what I think: Investigating LLM's False Consensus Effect",
+  "kept_id": 3288,
+  "dropped_ids": [
+   3277
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Accounting for Sycophancy in Language Model Uncertainty Estimation",
+  "kept_id": 2954,
+  "dropped_ids": [
+   3054
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "Large Language Models are overconfident and amplify human bias",
+  "kept_id": 2702,
+  "dropped_ids": [
+   2894
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Mind the Confidence Gap: Overconfidence, Calibration, and Distractor Effects in Large Language Models",
+  "kept_id": 2703,
+  "dropped_ids": [
+   2884
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Do Large Language Models Show Biases in Causal Learning?",
+  "kept_id": 4947,
+  "dropped_ids": [
+   1300
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Further N-Frame networking dynamics of conscious observer-self agents via a functional contextual interface: predictive coding, double-slit quantum mechanical experiment, and decision-making fallacy modeling as applied to the measurement problem in humans and AI",
+  "kept_id": 1134,
+  "dropped_ids": [
+   1233
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "pubmed"
+  ]
+ },
+ {
+  "title": "Anchoring bias in large language models: an experimental study",
+  "kept_id": 749,
+  "dropped_ids": [
+   1177
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Embracing the illusion of explanatory depth: A strategic framework for using iterative prompting for integrating large language models in healthcare education",
+  "kept_id": 4939,
+  "dropped_ids": [
+   781
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "pubmed",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Advantages and Inconveniences of a Multi-Agent Large Language Model System to Mitigate Cognitive Biases in Diagnostic Challenges",
+  "kept_id": 682,
+  "dropped_ids": [
+   777
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "openalex",
+   "pubmed"
+  ]
+ },
+ {
+  "title": "Investigating the Effects of Cognitive Biases in Prompts on Large Language Model Outputs",
+  "kept_id": 301,
+  "dropped_ids": [
+   710
+  ],
+  "years": [
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Cognitive Biases in Large Language Models: A Survey and Mitigation Experiments",
+  "kept_id": 159,
+  "dropped_ids": [
+   335
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "Prompting Techniques for Reducing Social Bias in LLMs through System 1 and System 2 Cognitive Processes",
+  "kept_id": 4242,
+  "dropped_ids": [
+   9926
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "CBEval: A framework for evaluating and interpreting cognitive biases in LLMs",
+  "kept_id": 258,
+  "dropped_ids": [
+   9900
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "Intuitive or Dependent? Investigating LLMs\u2019 Behavior Style to Conflicting Prompts",
+  "kept_id": 6854,
+  "dropped_ids": [
+   6845
+  ],
+  "years": [
+   2023,
+   2024
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Cognitive Bias in Decision-Making with LLMs",
+  "kept_id": 320,
+  "dropped_ids": [
+   6079,
+   675
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+  "kept_id": 2982,
+  "dropped_ids": [
+   4414
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Overconfidence is Key: Verbalized Uncertainty Evaluation in Large Language and Vision-Language Models",
+  "kept_id": 2766,
+  "dropped_ids": [
+   2914
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Taming Overconfidence in LLMs: Reward Calibration in RLHF",
+  "kept_id": 2726,
+  "dropped_ids": [
+   2810
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "Heuristics and Biases in AI Decision-Making: Implications for Responsible AGI",
+  "kept_id": 1476,
+  "dropped_ids": [
+   2406
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
+  "kept_id": 112,
+  "dropped_ids": [
+   1206
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Comparing Rationality Between Large Language Models and Humans: Insights and Open Questions",
+  "kept_id": 1102,
+  "dropped_ids": [
+   1183
+  ],
+  "years": [
+   2024
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Split and Merge: Aligning Position Biases in LLM-based Evaluators",
+  "kept_id": 294,
+  "dropped_ids": [
+   434,
+   9079
+  ],
+  "years": [
+   2023,
+   2024
+  ],
+  "sources": [
+   "arxiv",
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Benchmarking Cognitive Biases in Large Language Models as Evaluators",
+  "kept_id": 113,
+  "dropped_ids": [
+   107
+  ],
+  "years": [
+   2023,
+   2024
+  ],
+  "sources": [
+   "openalex"
+  ]
+ },
+ {
+  "title": "Challenging the appearance of machine intelligence: Cognitive bias in LLMs and Best Practices for Adoption",
+  "kept_id": 2568,
+  "dropped_ids": [
+   12124
+  ],
+  "years": [
+   2023
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Humans in Humans Out: On GPT Converging Toward Common Sense in both Success and Failure",
+  "kept_id": 3457,
+  "dropped_ids": [
+   8417
+  ],
+  "years": [
+   2023
+  ],
+  "sources": [
+   "openalex",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Cognitive bias in large language models: Cautious optimism meets anti-Panglossian meliorism",
+  "kept_id": 42,
+  "dropped_ids": [
+   4180
+  ],
+  "years": [
+   2023
+  ],
+  "sources": [
+   "arxiv",
+   "semantic"
+  ]
+ },
+ {
+  "title": "Verbosity Bias in Preference Labeling by Large Language Models",
+  "kept_id": 3627,
+  "dropped_ids": [
+   3680
+  ],
+  "years": [
+   2023
+  ],
+  "sources": [
+   "arxiv",
+   "openalex"
+  ]
+ },
+ {
+  "title": "A Close Look into the Calibration of Pre-trained Language Models",
+  "kept_id": 2859,
+  "dropped_ids": [
+   2809
+  ],
+  "years": [
+   2022,
+   2023
+  ],
+  "sources": [
+   "openalex"
+  ]
+ }
+]

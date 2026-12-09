@@ -1,0 +1,8 @@
+{
+  "paper_id": 341,
+  "value": "single_model",
+  "page": 5,
+  "quote": "Once prompts are submitted, we collect the model’s free-form responses and extract the model’s answer probabilistically.",
+  "justification": "The setup is a single prompt per instantiated scenario sent to one model, with free-form text collected and the answer extracted algorithmically (string-similarity presence + sentiment scoring), not by another LLM. No tool use, no multi-turn loop, no multi-agent interaction, and no human elicitation loop appear in the Experimental Setup or Results sections; 'agent' and 'tool' only occur in citations to other papers in the related-work/references sections.",
+  "confidence": "clear"
+}

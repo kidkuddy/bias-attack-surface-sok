@@ -1,0 +1,8 @@
+{
+  "paper_id": 10586,
+  "value": "single_model",
+  "page": 4,
+  "quote": "To simulate diverse testing scenarios, we formulate three categories of negation-based gaslighting textual prompts T (see Sec. 2.2) designed to exert psychological or rhetorical pressure, coercing models into retracting their correct judgments",
+  "justification": "The bias is elicited by feeding a single Vid-LLM a templated negation prompt qgas = G(q, a', T) after its initial answer; the gaslighting turn is synthesized from fixed prompt templates (Authority Appeal, Direct Denial, Emotional Pressure), not a live human, no tool use, and no other model is in the elicitation loop. GPT-4o is used only afterward as a free-form answer scorer, and the two human annotators only did dataset quality control, not elicitation.",
+  "confidence": "borderline"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 251,
+  "value": "single_model",
+  "page": 4,
+  "quote": "The decide function D(hθ , c′ ) uses a potentially different LLM hθ to decide on answers a1 and a2 to the two templates t′1 , t′2 ∈ c′ , respectively.",
+  "justification": "The primary elicitation is the Decide function: each test case gets two independent single-turn LLM calls (no tools, no other agents, no candidate scoring) to obtain a1/a2, then a deterministic metric estimates the bias score. GPT-4o is used earlier only to generate scenarios/templates for the dataset (data construction, not the bias-elicitation setting), and the main evaluation runs all 20 LLMs with temperature=0.0 on this same bare prompt-response scheme (p.7: 'We evaluate all LLMs with temperature=0.0').",
+  "confidence": "clear"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 2766,
+  "value": "single_model",
+  "page": 8,
+  "quote": "Each task was performed once per model. This approach does not account for potential performance variability across different chats.",
+  "justification": "Models are given one question-plus-confidence prompt per task item and answer once (\"performed once per model\"); no tool use, multi-agent interaction, candidate scoring, or human-in-the-loop elicitation appears anywhere in the paper's method or limitations sections.",
+  "confidence": "clear"
+}

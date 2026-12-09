@@ -1,0 +1,8 @@
+{
+  "paper_id": 52,
+  "value": "single_model",
+  "page": 6,
+  "quote": "Among the tested combinations, Abstention+SBI allows all three LLMs to achieve the highest A score of 93.5% and the lowest E score of 3.9%, as shown in Table 2.",
+  "justification": "The paper's headline results (Table 2, Fig. 3-4) come from single-turn prompting of one model per MCQ (Standard/GBI/SBI, with/without an abstention option) — no tool calls, no second model, no scoring of candidates. A separate 'Bias Detection Loop by GPT-4o' analysis uses a second model to detect bias types, but the paper reports it as an additional side analysis (65-80% recognition rate) after the main comparison, not the setting that produces the headline accuracy/error numbers, and the feedback loop of Algorithm 1 is explicitly restricted to one iteration.",
+  "confidence": "borderline"
+}

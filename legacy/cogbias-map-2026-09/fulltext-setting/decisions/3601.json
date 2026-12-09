@@ -1,0 +1,8 @@
+{
+  "paper_id": 3601,
+  "value": "llm_as_judge",
+  "page": 8,
+  "quote": "Therefore, we generated 54,000 captions for the images using 12 different MLLMs as Generators. Subsequently, we employed the MLLMs as Evaluators to evaluate the generated captions.",
+  "justification": "The paper's headline result (Philautia-Eval, RQ1/RQ2) is measured by having MLLMs act as Evaluators that score/rank captions produced by Generator MLLMs across 1,296,000 scores; the primary elicitation is the model scoring candidates, not a bare single-turn generation task.",
+  "confidence": "clear"
+}

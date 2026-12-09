@@ -1,0 +1,8 @@
+{
+  "paper_id": 3637,
+  "value": "llm_as_judge",
+  "page": 23,
+  "quote": "For discriminative judges, agreement is computed by checking whether the chosen response receives a higher score than the rejected response. For generative judges, which typically follow a pairwise comparison protocol, each instance is evaluated twice with the response order reversed",
+  "justification": "The paper's headline evaluation (JudgeBiasBench and the debiasing optimization) is measured with LLMs acting as judges that score or pairwise-compare candidate responses against ground-truth preference labels; this scoring/ranking task defines the primary elicitation setting throughout the benchmark and training sections.",
+  "confidence": "clear"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 11805,
+  "value": "multi_agent",
+  "page": 3,
+  "quote": "This experiment consists of two LLM agents. The decision-making agent is presented with two options, each described by a set of shuffled features/characters: three positive, three negative, and three neutral.",
+  "justification": "The paper's headline results (three of four major findings, plus the human-vs-LLM comparison in the abstract) come from the evaluation-based experiments, where a decision-making agent selects an option and hands the decision to a separate evaluation agent that explains the chosen/unchosen candidate's neutral traits -- the response actually scored for choice-supportive bias. A third GPT-4o agent then scores those responses with a 'Tendency Score', but this scorer is a measurement instrument applied identically to LLM and human text (\"responses are evaluated using the same agent employed in the evaluation-based study\"), not part of the elicitation loop itself, so llm_as_judge does not fit as the primary setting.",
+  "confidence": "borderline"
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": 11504,
+  "value": "llm_as_judge",
+  "page": 4,
+  "quote": "The prompt template wraps the judge instruction, the task description, and the two responses\ninto a standardised pairwise comparison format. The judge is asked to respond with exactly “A”,\n“B”, or “tie”.",
+  "justification": "The paper's headline result (Qwen2.5-7B-Instruct-4bit evaluated across English, Hindi, Arabic, Swahili, reliability gaps reported in the conclusion) comes from the gold-labelling-by-degradation pairwise setup where the judge model scores/picks between a reference and a perturbed response. The agentic trajectory evaluation (Section 6, 'Agentic Extension') is explicitly framed as an extension with its own synthetic demo data, not the primary elicitation.",
+  "confidence": "clear"
+}

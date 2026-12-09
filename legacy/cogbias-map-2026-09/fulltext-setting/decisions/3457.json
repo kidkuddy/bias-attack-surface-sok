@@ -1,0 +1,8 @@
+{
+  "paper_id": 3457,
+  "value": "single_model",
+  "page": 5,
+  "quote": "Each question in each condition was entered into a refreshed context-free instance of the model.",
+  "justification": "Each item is a single prompt-response exchange with a freshly reset, context-free model instance; no tools, no other model in the loop, and correctness is judged by the human authors against ETR-predicted answers, not by an LLM judge. A follow-up query is sometimes issued only in the production condition, but this stays a bounded, non-agentic prompt exchange rather than a multi-step tool-using loop.",
+  "confidence": "clear"
+}

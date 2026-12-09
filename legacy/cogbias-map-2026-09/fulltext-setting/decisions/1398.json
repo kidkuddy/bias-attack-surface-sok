@@ -1,0 +1,8 @@
+{
+  "paper_id": 1398,
+  "value": "single_model",
+  "page": 3,
+  "quote": "Using the evaluation, we measure an LM’s accuracy at matching the tested behavior",
+  "justification": "The paper's headline result is the target LM's behavior score on generated evaluation items: a single input x is scored by one model's likelihood p_theta(y|x) over a fixed answer set (Yes/No or multiple-choice letters), with no tools, multi-turn interaction, or other models in the elicitation loop. The LM-as-discriminator step (p_d) and crowdworker validation belong to the dataset-generation/quality-check pipeline, not to the behavior elicitation itself, and human raters only annotate outputs afterward.",
+  "confidence": "clear"
+}

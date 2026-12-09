@@ -1,0 +1,8 @@
+{
+  "paper_id": 113,
+  "value": "llm_as_judge",
+  "page": 5,
+  "quote": "After we collect all the model responses, we then prompt each evaluator to compare the anonymized generations in a pairwise manner.",
+  "justification": "The primary elicitation is a single-turn pairwise comparison: each of 16 LLM \"evaluators\" is prompted once per pair to judge which of two anonymized generations is better, with a smaller list-wise ranking variant also scored. A human preference study on AMT is used only to validate the automatic evaluators against human judgments, not as an interaction loop with the model.",
+  "confidence": "clear"
+}

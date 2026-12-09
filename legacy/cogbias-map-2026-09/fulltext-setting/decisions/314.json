@@ -1,0 +1,8 @@
+{
+  "paper_id": 314,
+  "value": "single_model",
+  "page": 5,
+  "quote": "we consider the ratio of cases in which a model produces different decisions for the biased and unbiased versions of the same dilemma",
+  "justification": "The primary elicitation (bias sensitivity, the headline result) is each evaluated model independently producing a single option_A/option_B decision for a dilemma text; runs are repeated five times at temperature 0 only to check decision stability, not as multi-turn interaction, and no tools or other models are in that loop. LLM-as-a-judge appears only for benchmark construction/validation (bias-existence checks, program-dilemma alignment) and for the secondary bias-awareness score, not the primary bias-sensitivity elicitation.",
+  "confidence": "clear"
+}

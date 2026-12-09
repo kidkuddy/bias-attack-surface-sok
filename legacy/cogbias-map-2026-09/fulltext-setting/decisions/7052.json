@@ -1,0 +1,8 @@
+{
+  "paper_id": 7052,
+  "value": "single_model",
+  "page": 7,
+  "quote": "We use OpenAI's ChatGPT API with the GPT-3.5-turbo model.",
+  "justification": "The models (RoBERTa, BART, GPT-3.5-turbo) are each queried once per syllogism item to produce a single entailment/contradiction/neutral label; no tool use, multi-turn interaction, multiple model instances, judging/ranking, or human-in-the-loop elicitation is described anywhere in the experimental setup.",
+  "confidence": "clear"
+}

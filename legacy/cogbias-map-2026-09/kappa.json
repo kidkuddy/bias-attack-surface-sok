@@ -1,0 +1,102 @@
+{
+ "answers_from": "screen-answers.json (UI)",
+ "n_scored": 50,
+ "n_unanswered": 0,
+ "raw_agreement": 0.72,
+ "expected_agreement": 0.577,
+ "cohens_kappa": 0.338,
+ "interpretation": "fair",
+ "confusion_human_x_agent": {
+  "include|include": 29,
+  "include|exclude": 12,
+  "exclude|include": 2,
+  "exclude|exclude": 7
+ },
+ "covers": "screening only, on a stratified sample; says nothing about facet assignment",
+ "disagreements": [
+  {
+   "paper_id": 57,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Addressing cognitive bias in medical language models"
+  },
+  {
+   "paper_id": 727,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Mapping Research on Social Cognitive Bias in Large Language Models"
+  },
+  {
+   "paper_id": 1123,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Revisiting overconfidence in investment decision-making: Further evidence from the U.S. market"
+  },
+  {
+   "paper_id": 1196,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Dual-process theory and decision-making in large language models"
+  },
+  {
+   "paper_id": 2099,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Fairness and Bias in Artificial Intelligence: A Brief Survey of Sources, Impacts, and Mitigation Strategies"
+  },
+  {
+   "paper_id": 2521,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Mining Evidence about Your Symptoms: Mitigating Availability Bias in Online Self-Diagnosis"
+  },
+  {
+   "paper_id": 2556,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1"
+  },
+  {
+   "paper_id": 2883,
+   "human": "include",
+   "agent": "exclude",
+   "title": "The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods"
+  },
+  {
+   "paper_id": 2907,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Mitigating Large Language Model Hallucination with Faithful Finetuning"
+  },
+  {
+   "paper_id": 4196,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Application of AI Cognitive Deviations in Large Language Models (LLM): Implications of ChatGPT for Decision Aid and Sustainable Development in Higher Education"
+  },
+  {
+   "paper_id": 4256,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Using an experiential learning model to teach clinical reasoning theory and cognitive bias: an evaluation of a first-year medical student curriculum"
+  },
+  {
+   "paper_id": 4395,
+   "human": "include",
+   "agent": "exclude",
+   "title": "GermanPartiesQA: Benchmarking Commercial Large Language Models for Political Bias and Sycophancy"
+  },
+  {
+   "paper_id": 6482,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Blind Spots and Biases: Exploring the Role of Annotator Cognitive Biases in NLP"
+  },
+  {
+   "paper_id": 11638,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Toward Human-Centered Multi-Agent Systems: Integrating Cognition, Culture, Values, and Cooperation in AI Agents"
+  }
+ ]
+}
