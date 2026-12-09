@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "openalex",
+   "found": 4554,
+   "matched": 4554,
+   "stored": 0
+  }
+ ],
+ "query": "(\"cognitive bias\" OR \"cognitive biases\" OR \"heuristics and biases\" OR \"anchoring bias\" OR \"anchoring effect\" OR \"framing effect\" OR \"framing bias\" OR \"confirmation bias\" OR \"sycophancy\" OR \"sycophantic\" OR \"overconfidence\" OR \"position bias\" OR \"order bias\" OR \"verbosity bias\" OR \"self-preference\" OR \"authority bias\" OR \"bandwagon effect\" OR \"conformity\" OR \"sunk cost\" OR \"loss aversion\" OR \"status quo bias\" OR \"default effect\" OR \"conjunction fallacy\" OR \"base rate neglect\" OR \"availability heuristic\" OR \"representativeness heuristic\" OR \"decoy effect\" OR \"primacy effect\" OR \"recency bias\" OR \"irrationality\" OR \"behavioral economics\") AND (\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")",
+ "stored": 4441,
+ "total": 4554,
+ "native_query": "(\"cognitive bias\" OR \"cognitive biases\" OR \"heuristics and biases\" OR \"anchoring bias\" OR \"anchoring effect\" OR \"framing effect\" OR \"framing bias\" OR \"confirmation bias\" OR \"sycophancy\" OR \"sycophantic\" OR \"overconfidence\" OR \"position bias\" OR \"order bias\" OR \"verbosity bias\" OR \"self-preference\" OR \"authority bias\" OR \"bandwagon effect\" OR \"conformity\" OR \"sunk cost\" OR \"loss aversion\" OR \"status quo bias\" OR \"default effect\" OR \"conjunction fallacy\" OR \"base rate neglect\" OR \"availability heuristic\" OR \"representativeness heuristic\" OR \"decoy effect\" OR \"primacy effect\" OR \"recency bias\" OR \"irrationality\" OR \"behavioral economics\") AND (\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")"
+}

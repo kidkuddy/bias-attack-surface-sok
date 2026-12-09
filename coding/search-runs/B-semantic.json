@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "semantic",
+   "found": 720,
+   "matched": 720,
+   "stored": 0
+  }
+ ],
+ "query": "(\"jailbreak\" | \"jailbreaking\" | \"jailbreaks\" | \"prompt injection\" | \"adversarial attack\" | \"adversarial attacks\" | \"red teaming\" | \"red-teaming\") + (\"persuasion\" | \"persuasive\" | \"psychological\" | \"psychology\" | \"social engineering\" | \"manipulation\" | \"cognitive\" | \"authority\" | \"deception\") + (\"large language model\" | \"large language models\" | \"LLM\" | \"LLMs\" | \"ChatGPT\" | \"language model\" | \"language models\")",
+ "stored": 720,
+ "total": 720,
+ "native_query": "(\"jailbreak\" | \"jailbreaking\" | \"jailbreaks\" | \"prompt injection\" | \"adversarial attack\" | \"adversarial attacks\" | \"red teaming\" | \"red-teaming\") + (\"persuasion\" | \"persuasive\" | \"psychological\" | \"psychology\" | \"social engineering\" | \"manipulation\" | \"cognitive\" | \"authority\" | \"deception\") + (\"large language model\" | \"large language models\" | \"LLM\" | \"LLMs\" | \"ChatGPT\" | \"language model\" | \"language models\")"
+}

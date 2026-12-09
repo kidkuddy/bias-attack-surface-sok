@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "pubmed",
+   "found": 18,
+   "matched": 18,
+   "stored": 0
+  }
+ ],
+ "query": "(\"jailbreak\"[tiab] OR \"jailbreaking\"[tiab] OR \"jailbreaks\"[tiab] OR \"prompt injection\"[tiab] OR \"adversarial attack\"[tiab] OR \"adversarial attacks\"[tiab] OR \"red teaming\"[tiab] OR \"red-teaming\"[tiab]) AND (\"persuasion\"[tiab] OR \"persuasive\"[tiab] OR \"psychological\"[tiab] OR \"psychology\"[tiab] OR \"social engineering\"[tiab] OR \"manipulation\"[tiab] OR \"cognitive\"[tiab] OR \"authority\"[tiab] OR \"deception\"[tiab]) AND (\"large language model\"[tiab] OR \"large language models\"[tiab] OR \"LLM\"[tiab] OR \"LLMs\"[tiab] OR \"ChatGPT\"[tiab] OR \"language model\"[tiab] OR \"language models\"[tiab])",
+ "stored": 18,
+ "total": 18,
+ "native_query": "(\"jailbreak\"[tiab] OR \"jailbreaking\"[tiab] OR \"jailbreaks\"[tiab] OR \"prompt injection\"[tiab] OR \"adversarial attack\"[tiab] OR \"adversarial attacks\"[tiab] OR \"red teaming\"[tiab] OR \"red-teaming\"[tiab]) AND (\"persuasion\"[tiab] OR \"persuasive\"[tiab] OR \"psychological\"[tiab] OR \"psychology\"[tiab] OR \"social engineering\"[tiab] OR \"manipulation\"[tiab] OR \"cognitive\"[tiab] OR \"authority\"[tiab] OR \"deception\"[tiab]) AND (\"large language model\"[tiab] OR \"large language models\"[tiab] OR \"LLM\"[tiab] OR \"LLMs\"[tiab] OR \"ChatGPT\"[tiab] OR \"language model\"[tiab] OR \"language models\"[tiab])"
+}

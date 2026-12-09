@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "openalex",
+   "found": 22,
+   "matched": 22,
+   "stored": 0
+  }
+ ],
+ "query": "(\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")",
+ "stored": 22,
+ "total": 22,
+ "native_query": "(\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")"
+}

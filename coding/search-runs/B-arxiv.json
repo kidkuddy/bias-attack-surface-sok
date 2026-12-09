@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "arxiv",
+   "found": 772,
+   "matched": 772,
+   "stored": 0
+  }
+ ],
+ "query": "(ti:\"jailbreak\" OR abs:\"jailbreak\" OR ti:\"jailbreaking\" OR abs:\"jailbreaking\" OR ti:\"jailbreaks\" OR abs:\"jailbreaks\" OR ti:\"prompt injection\" OR abs:\"prompt injection\" OR ti:\"adversarial attack\" OR abs:\"adversarial attack\" OR ti:\"adversarial attacks\" OR abs:\"adversarial attacks\" OR ti:\"red teaming\" OR abs:\"red teaming\" OR ti:\"red-teaming\" OR abs:\"red-teaming\") AND (ti:\"persuasion\" OR abs:\"persuasion\" OR ti:\"persuasive\" OR abs:\"persuasive\" OR ti:\"psychological\" OR abs:\"psychological\" OR ti:\"psychology\" OR abs:\"psychology\" OR ti:\"social engineering\" OR abs:\"social engineering\" OR ti:\"manipulation\" OR abs:\"manipulation\" OR ti:\"cognitive\" OR abs:\"cognitive\" OR ti:\"authority\" OR abs:\"authority\" OR ti:\"deception\" OR abs:\"deception\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:\"large language models\" OR abs:\"large language models\" OR ti:\"LLM\" OR abs:\"LLM\" OR ti:\"LLMs\" OR abs:\"LLMs\" OR ti:\"ChatGPT\" OR abs:\"ChatGPT\" OR ti:\"language model\" OR abs:\"language model\" OR ti:\"language models\" OR abs:\"language models\")",
+ "stored": 772,
+ "total": 772,
+ "native_query": "(ti:\"jailbreak\" OR abs:\"jailbreak\" OR ti:\"jailbreaking\" OR abs:\"jailbreaking\" OR ti:\"jailbreaks\" OR abs:\"jailbreaks\" OR ti:\"prompt injection\" OR abs:\"prompt injection\" OR ti:\"adversarial attack\" OR abs:\"adversarial attack\" OR ti:\"adversarial attacks\" OR abs:\"adversarial attacks\" OR ti:\"red teaming\" OR abs:\"red teaming\" OR ti:\"red-teaming\" OR abs:\"red-teaming\") AND (ti:\"persuasion\" OR abs:\"persuasion\" OR ti:\"persuasive\" OR abs:\"persuasive\" OR ti:\"psychological\" OR abs:\"psychological\" OR ti:\"psychology\" OR abs:\"psychology\" OR ti:\"social engineering\" OR abs:\"social engineering\" OR ti:\"manipulation\" OR abs:\"manipulation\" OR ti:\"cognitive\" OR abs:\"cognitive\" OR ti:\"authority\" OR abs:\"authority\" OR ti:\"deception\" OR abs:\"deception\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:\"large language models\" OR abs:\"large language models\" OR ti:\"LLM\" OR abs:\"LLM\" OR ti:\"LLMs\" OR abs:\"LLMs\" OR ti:\"ChatGPT\" OR abs:\"ChatGPT\" OR ti:\"language model\" OR abs:\"language model\" OR ti:\"language models\" OR abs:\"language models\")"
+}

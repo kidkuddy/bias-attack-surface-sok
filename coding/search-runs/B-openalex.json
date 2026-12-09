@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "openalex",
+   "found": 1290,
+   "matched": 1290,
+   "stored": 0
+  }
+ ],
+ "query": "(\"jailbreak\" OR \"jailbreaking\" OR \"jailbreaks\" OR \"prompt injection\" OR \"adversarial attack\" OR \"adversarial attacks\" OR \"red teaming\" OR \"red-teaming\") AND (\"persuasion\" OR \"persuasive\" OR \"psychological\" OR \"psychology\" OR \"social engineering\" OR \"manipulation\" OR \"cognitive\" OR \"authority\" OR \"deception\") AND (\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")",
+ "stored": 1272,
+ "total": 1290,
+ "native_query": "(\"jailbreak\" OR \"jailbreaking\" OR \"jailbreaks\" OR \"prompt injection\" OR \"adversarial attack\" OR \"adversarial attacks\" OR \"red teaming\" OR \"red-teaming\") AND (\"persuasion\" OR \"persuasive\" OR \"psychological\" OR \"psychology\" OR \"social engineering\" OR \"manipulation\" OR \"cognitive\" OR \"authority\" OR \"deception\") AND (\"large language model\" OR \"large language models\" OR \"LLM\" OR \"LLMs\" OR \"ChatGPT\" OR \"language model\" OR \"language models\")"
+}

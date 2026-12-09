@@ -1,0 +1,41 @@
+run   A-pubmed                     ... matched=244 retrieved=244
+run   A-arxiv                      ... INCOMPLETE matched=2579 found=2570  - not kept, retried on the next run
+run   A-semantic                   ... matched=2521 retrieved=2521
+run   A-openalex                   ... matched=4554 retrieved=4554
+run   B-pubmed                     ... matched=18 retrieved=18
+run   B-arxiv                      ... INCOMPLETE matched=772 found=771  - not kept, retried on the next run
+run   B-semantic                   ... matched=720 retrieved=720
+run   B-openalex                   ... matched=1290 retrieved=1290
+run   V-usenix-security            ... matched=120 retrieved=120
+run   V-ieee-sp                    ... matched=101 retrieved=101
+run   V-euro-sp                    ... matched=11 retrieved=11
+run   V-ccs                        ... matched=208 retrieved=208
+run   V-asiaccs                    ... matched=33 retrieved=33
+run   V-ndss                       ... matched=77 retrieved=77
+run   V-acsac                      ... matched=22 retrieved=22
+run   V-satml                      ... matched=29 retrieved=29
+run   V-raid                       ... matched=10 retrieved=10
+run   V-computers-and-security     ... matched=44 retrieved=44
+run   V-tifs                       ... matched=142 retrieved=142
+run   V-tdsc                       ... matched=102 retrieved=102
+
+run                           matched retrieved
+A-openalex                       4554      4554
+A-pubmed                          244       244
+A-semantic                       2521      2521
+B-openalex                       1290      1290
+B-pubmed                           18        18
+B-semantic                        720       720
+V-acsac                            22        22
+V-asiaccs                          33        33
+V-ccs                             208       208
+V-computers-and-security           44        44
+V-euro-sp                          11        11
+V-ieee-sp                         101       101
+V-ndss                             77        77
+V-raid                             10        10
+V-satml                            29        29
+V-tdsc                            102       102
+V-tifs                            142       142
+V-usenix-security                 120       120
+18 of 20 runs complete

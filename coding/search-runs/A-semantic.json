@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "semantic",
+   "found": 2521,
+   "matched": 2521,
+   "stored": 0
+  }
+ ],
+ "query": "(\"cognitive bias\" | \"cognitive biases\" | \"heuristics and biases\" | \"anchoring bias\" | \"anchoring effect\" | \"framing effect\" | \"framing bias\" | \"confirmation bias\" | \"sycophancy\" | \"sycophantic\" | \"overconfidence\" | \"position bias\" | \"order bias\" | \"verbosity bias\" | \"self-preference\" | \"authority bias\" | \"bandwagon effect\" | \"conformity\" | \"sunk cost\" | \"loss aversion\" | \"status quo bias\" | \"default effect\" | \"conjunction fallacy\" | \"base rate neglect\" | \"availability heuristic\" | \"representativeness heuristic\" | \"decoy effect\" | \"primacy effect\" | \"recency bias\" | \"irrationality\" | \"behavioral economics\") + (\"large language model\" | \"large language models\" | \"LLM\" | \"LLMs\" | \"ChatGPT\" | \"language model\" | \"language models\")",
+ "stored": 2517,
+ "total": 2521,
+ "native_query": "(\"cognitive bias\" | \"cognitive biases\" | \"heuristics and biases\" | \"anchoring bias\" | \"anchoring effect\" | \"framing effect\" | \"framing bias\" | \"confirmation bias\" | \"sycophancy\" | \"sycophantic\" | \"overconfidence\" | \"position bias\" | \"order bias\" | \"verbosity bias\" | \"self-preference\" | \"authority bias\" | \"bandwagon effect\" | \"conformity\" | \"sunk cost\" | \"loss aversion\" | \"status quo bias\" | \"default effect\" | \"conjunction fallacy\" | \"base rate neglect\" | \"availability heuristic\" | \"representativeness heuristic\" | \"decoy effect\" | \"primacy effect\" | \"recency bias\" | \"irrationality\" | \"behavioral economics\") + (\"large language model\" | \"large language models\" | \"LLM\" | \"LLMs\" | \"ChatGPT\" | \"language model\" | \"language models\")"
+}

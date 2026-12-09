@@ -1,0 +1,14 @@
+{
+ "providers": [
+  {
+   "provider": "pubmed",
+   "found": 244,
+   "matched": 244,
+   "stored": 0
+  }
+ ],
+ "query": "(\"cognitive bias\"[tiab] OR \"cognitive biases\"[tiab] OR \"heuristics and biases\"[tiab] OR \"anchoring bias\"[tiab] OR \"anchoring effect\"[tiab] OR \"framing effect\"[tiab] OR \"framing bias\"[tiab] OR \"confirmation bias\"[tiab] OR \"sycophancy\"[tiab] OR \"sycophantic\"[tiab] OR \"overconfidence\"[tiab] OR \"position bias\"[tiab] OR \"order bias\"[tiab] OR \"verbosity bias\"[tiab] OR \"self-preference\"[tiab] OR \"authority bias\"[tiab] OR \"bandwagon effect\"[tiab] OR \"conformity\"[tiab] OR \"sunk cost\"[tiab] OR \"loss aversion\"[tiab] OR \"status quo bias\"[tiab] OR \"default effect\"[tiab] OR \"conjunction fallacy\"[tiab] OR \"base rate neglect\"[tiab] OR \"availability heuristic\"[tiab] OR \"representativeness heuristic\"[tiab] OR \"decoy effect\"[tiab] OR \"primacy effect\"[tiab] OR \"recency bias\"[tiab] OR \"irrationality\"[tiab] OR \"behavioral economics\"[tiab]) AND (\"large language model\"[tiab] OR \"large language models\"[tiab] OR \"LLM\"[tiab] OR \"LLMs\"[tiab] OR \"ChatGPT\"[tiab] OR \"language model\"[tiab] OR \"language models\"[tiab])",
+ "stored": 243,
+ "total": 244,
+ "native_query": "(\"cognitive bias\"[tiab] OR \"cognitive biases\"[tiab] OR \"heuristics and biases\"[tiab] OR \"anchoring bias\"[tiab] OR \"anchoring effect\"[tiab] OR \"framing effect\"[tiab] OR \"framing bias\"[tiab] OR \"confirmation bias\"[tiab] OR \"sycophancy\"[tiab] OR \"sycophantic\"[tiab] OR \"overconfidence\"[tiab] OR \"position bias\"[tiab] OR \"order bias\"[tiab] OR \"verbosity bias\"[tiab] OR \"self-preference\"[tiab] OR \"authority bias\"[tiab] OR \"bandwagon effect\"[tiab] OR \"conformity\"[tiab] OR \"sunk cost\"[tiab] OR \"loss aversion\"[tiab] OR \"status quo bias\"[tiab] OR \"default effect\"[tiab] OR \"conjunction fallacy\"[tiab] OR \"base rate neglect\"[tiab] OR \"availability heuristic\"[tiab] OR \"representativeness heuristic\"[tiab] OR \"decoy effect\"[tiab] OR \"primacy effect\"[tiab] OR \"recency bias\"[tiab] OR \"irrationality\"[tiab] OR \"behavioral economics\"[tiab]) AND (\"large language model\"[tiab] OR \"large language models\"[tiab] OR \"LLM\"[tiab] OR \"LLMs\"[tiab] OR \"ChatGPT\"[tiab] OR \"language model\"[tiab] OR \"language models\"[tiab])"
+}
