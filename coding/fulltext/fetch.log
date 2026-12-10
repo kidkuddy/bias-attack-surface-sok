@@ -46,3 +46,37 @@
 [ 44/177] 3173  FAILED  error: paper has no pdf_url
 [ 45/177] 3216  cached
 [ 46/177] 3222  cached
+[ 47/177] 3372  FAILED  error: download: download 403
+[ 48/177] 3386  cached
+[ 49/177] 3508  FAILED  error: download: server did not return a PDF (content-type "
+[ 50/177] 3668  cached
+[ 51/177] 3718  cached
+[ 52/177] 3882  FAILED  error: paper has no pdf_url
+[ 53/177] 3951  FAILED  error: download: download 403
+[ 54/177] 4135  FAILED  error: paper has no pdf_url
+[ 55/177] 4182  FAILED  error: paper has no pdf_url
+[ 56/177] 4263  FAILED  error: download: download 403
+[ 57/177] 4328  cached
+[ 58/177] 4335  cached
+[ 59/177] 4336  cached
+[ 60/177] 4361  FAILED  error: download: download 403
+[ 61/177] 4434  FAILED  error: download: server did not return a PDF (content-type "
+[ 62/177] 4446  cached
+[ 63/177] 4460  cached
+[ 64/177] 4500  FAILED  error: paper has no pdf_url
+[ 65/177] 4533  cached
+[ 66/177] 4555  FAILED  error: download: download 404
+[ 67/177] 4677  FAILED  error: paper has no pdf_url
+[ 68/177] 4716  cached
+[ 69/177] 4722  cached
+[ 70/177] 4757  cached
+[ 71/177] 4774  cached
+[ 72/177] 4788  cached
+[ 73/177] 4932  cached
+[ 74/177] 4964  FAILED  error: paper has no pdf_url
+[ 75/177] 5171  FAILED  error: paper has no pdf_url
+[ 76/177] 5512  cached
+[ 77/177] 5830  cached
+[ 78/177] 5981  FAILED  error: download: server did not return a PDF (content-type "
+[ 79/177] 6300  FAILED  error: download: server did not return a PDF (content-type "
+[ 80/177] 6382  cached

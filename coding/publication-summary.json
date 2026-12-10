@@ -1,25 +1,25 @@
 {
  "resolved_on": "2026-12-10",
- "records": 4399,
- "published": 2248,
- "preprint_only": 1977,
- "unresolved": 174,
+ "records": 6807,
+ "published": 3756,
+ "preprint_only": 2786,
+ "unresolved": 265,
  "published_by_basis": {
-  "openalex": 1809,
-  "semantic": 308,
-  "venue-name": 131
+  "openalex": 3241,
+  "semantic": 349,
+  "venue-name": 166
  },
  "published_by_venue_type": {
-  "journal": 904,
-  "conference": 1292,
-  "workshop": 52
+  "journal": 1451,
+  "conference": 2218,
+  "workshop": 87
  },
  "published_by_branch": {
-  "security": 1446,
-  "named": 485,
-  "psych": 114,
-  "generic": 94,
-  "named+psych": 50,
+  "security": 2838,
+  "named": 491,
+  "psych": 221,
+  "generic": 95,
+  "named+psych": 52,
   "generic+psych": 25,
   "generic+named": 17,
   "generic+named+psych": 17

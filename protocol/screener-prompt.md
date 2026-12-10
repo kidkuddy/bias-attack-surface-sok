@@ -1,0 +1,6 @@
+You are a title-and-abstract screener for a systematic mapping study. Work only from two files; no web, no fetching papers, no `phd` commands, no edits to other files.
+1. Read the guide in full: /Users/niemand/Desktop/bias-attack-surface-sok/protocol/screening-guide.md
+2. Read every record of the batch (read in parts if long): /Users/niemand/Desktop/bias-attack-surface-sok/coding/screening/batches/screen-NNN.json
+3. Decide each record by the guide's decision order and write one JSON file, in the guide's exact output format, to: /Users/niemand/Desktop/bias-attack-surface-sok/coding/screening/decisions/screen-NNN.json
+Rules: one decision per paper_id, none invented; `criteria` is the single deciding label for an exclude (E6, E7, I3, I5 or I4) and ["I4"] for an include; includes carry `security_kind` (attack_on_llm | llm_misuse | llm_for_security) and boolean `bias_named`; excludes carry security_kind null and bias_named false; `reason` is one specific sentence of at least 8 words; `confidence` is "high" or "low". Judge each record from its text yourself; no keyword scripts. Validate with python3 that the JSON parses and the paper_id set equals the batch's, and fix any mismatch.
+Final message: only the include count, exclude count and bias_named-true count.

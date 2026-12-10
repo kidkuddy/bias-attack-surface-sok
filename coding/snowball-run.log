@@ -1,2 +1,25 @@
 seeds 80, resolved in OpenAlex 78, unresolved 2
 backward: 2225 referenced works
+forward done; 6171 distinct candidates; 219 OpenAlex requests this run
+{
+ "seeds": 80,
+ "seeds_resolved": 78,
+ "seeds_unresolved": [
+  3149,
+  10934
+ ],
+ "references_identified": 2225,
+ "candidates_distinct": 6171,
+ "removed": {
+  "before_2022": 633,
+  "already_in_database": 567,
+  "duplicate_candidate": 71,
+  "no_title": 11
+ },
+ "new_candidates_inserted": 4889,
+ "by_direction": {
+  "backward": 1282,
+  "backward+forward": 87,
+  "forward": 3520
+ }
+}

@@ -3795,5 +3795,19 @@
    12409
   ],
   "title": "Beyond the Gatekeeper: A Framework for AI-Assisted Open Peer Review and Decentralized Scientific Evaluation"
+ },
+ {
+  "kept": 17447,
+  "merged": [
+   18102
+  ],
+  "title": "DrAttack: Prompt Decomposition and Reconstruction Makes Powerful LLMs Jailbreakers"
+ },
+ {
+  "kept": 19822,
+  "merged": [
+   20164
+  ],
+  "title": "PyRIT: A Framework for Security Risk Identification and Red Teaming in Generative AI System"
  }
 ]

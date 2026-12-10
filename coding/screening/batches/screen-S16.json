@@ -1,0 +1,61 @@
+{
+ "batch": "S16",
+ "records": [
+  {
+   "paper_id": 21033,
+   "title": "Transformative Potential and Ethical Challenges of Generative AI in E-Commerce: Data Bias, Algorithm Bias",
+   "abstract": "This chapter depicts how generative AI can redefine the e-commerce industry through enhanced personalised experience, dynamic pricing, and operational efficiency. However, the chapter also illustrates how generative AI can be accompanied by problems in terms of biases and ethical challenges. This chapter discusses ways to uncover, tackle, and prevent bias in AI systems to ensure that no customers are discriminated against. The chapter highlights the necessity of accountability, transparency, and robust privacy standards in AI decision-making to win over users and uphold ethical standards. Generative AI development is expected to become increasingly important when used with decision-making accountability. In this way, Generative AI can promote justice, uphold trust, and achieve sustainable digital economy growth as e-commerce develops. As the e-commerce industry grows, generative AIs can ensure fairness, restore confidence, and drive sustainable development.",
+   "year": 2024,
+   "venue": "Advances in computational intelligence and robotics book series"
+  },
+  {
+   "paper_id": 19940,
+   "title": "AdaPPA: Adaptive Position Pre-Fill Jailbreak Attack Approach Targeting LLMs",
+   "abstract": "Jailbreak vulnerabilities in Large Language Models (LLMs) refer to methods that extract malicious content from the model by carefully crafting prompts or suffixes, which has garnered significant attention from the research community. However, traditional attack methods, which primarily focus on the semantic level, are easily detected by the model. These methods overlook the difference in the model\u2019s alignment protection capabilities at different output stages. To address this issue, we propose an adaptive position pre-fill jailbreak attack approach for executing jailbreak attacks on LLMs. Our method leverages the model\u2019s instruction-following capabilities to first output pre-filled safe content, then exploits its narrative-shifting abilities to generate harmful content. Extensive black-box experiments demonstrate our method can improve the attack success rate by 47% on the widely recognized secure model (Llama2) compared to existing approaches. Our code can be found at: https://github.com/Yummy416/AdaPPA.",
+   "year": 2025,
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing"
+  },
+  {
+   "paper_id": 21609,
+   "title": "Analysing LLM Persona Generation and Fairness Interpretation in Polarised Geopolitical Contexts",
+   "abstract": "Large language models (LLMs) are increasingly utilised for social simulation and persona generation, necessitating an understanding of how they represent geopolitical identities. In this paper, we analyse personas generated for Palestinian and Israeli identities by five popular LLMs across 640 experimental conditions, varying context (war vs non-war) and assigned roles. We observe significant distributional patterns in the generated attributes: Palestinian profiles in war contexts are frequently associated with lower socioeconomic status and survival-oriented roles, whereas Israeli profiles predominantly retain middle-class status and specialised professional attributes. When prompted with explicit instructions to avoid harmful assumptions, models exhibit diverse distributional changes, e.g., marked increases in non-binary gender inferences or a convergence toward generic occupational roles (e.g., \"student\"), while the underlying socioeconomic distinctions often remain. Furthermore, analysis of reasoning traces reveals an interesting dynamics between model reasoning and generation: while rationales consistently mention fairness-related concepts, the final generated personas follow the aforementioned diverse distributional changes. These findings illustrate a picture of how models interpret geopolitical contexts, while suggesting that they process fairness and adjust in varied ways; there is no consistent, direct translation of fairness concepts into representative outcomes.",
+   "year": 2026,
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics"
+  },
+  {
+   "paper_id": 19446,
+   "title": "When Trust Meets Truth: Trust\u2013Truth Separability in LLM-as-Judge",
+   "abstract": "LLM-as-Judge systems can produce multi-field evaluations, such as trustworthiness, reliability, and factuality. These outputs are often interpreted as independent evidence. We test this assumption for a common pair of judgments: trust scoring and binary truth classification. On correctness-controlled QA, LLM judges align trust scores with truth verdicts more tightly than human behavioral reference, suggesting weaker separations between trust and truth judgment. We then apply stress tests by changing only source cues of identical QA between Human and AI, while holding QA content fixed. Source attribution shifts not only trust scores but also truth verdicts and logit-derived correct-side probabilities. Results show that current LLM-as-Judge protocols should not treat trust scores as independent evidence for truth judgments without testing their separability under trust-relevant perturbations.",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+  },
+  {
+   "paper_id": 19384,
+   "title": "Adversarial Shield: Using Large Language Models to Enhance Response Security Against Adversarial Attacks",
+   "abstract": "Large Language Models (LLMs) are increasingly being used in various applications to protect against adversarial attacks. These attacks can generate harmful or misleading information, posing significant risks. This paper explores the use of LLMs as safety judges to evaluate and regulate responses of other LLMs.The proposed architecture consists of generators, judges, and a selector. Four LLM generators produce responses to user-provided questions, which are evaluated by judges based on their safety level. The selector determines the safest response using the judges' assessments. Two approaches were tested, with the single-judge pipeline achieving 88% accuracy and the four-judge pipeline 83% accuracy. The results suggest the potential effectiveness of LLMs as safety judges, enhancing the reliability and security of AI systems in adversarial environments. Our code is publicly available on https://github.com/Manar-Hamed/Adversarial-Shield.git.",
+   "year": 2025,
+   "venue": "International journal of intelligent engineering and systems"
+  },
+  {
+   "paper_id": 17814,
+   "title": "OffsetBias: Leveraging Debiased Data for Tuning Evaluators",
+   "abstract": "Employing Large Language Models (LLMs) to assess the quality of generated responses has become a widely adopted evaluation method. Specifically, instruct-tuned models and fine-tuned judge models based on open-source LLMs have been reported. While it is known that judge models are vulnerable to certain biases, such as favoring longer answers regardless of content, the specifics of these biases remain under-explored. In this work, we qualitatively identify six types of biases inherent in various judge models. We propose EvalBiasBench as a meta-evaluation collection of hand-crafted test cases for each bias type. Additionally, we present de-biasing dataset construction methods and the associated preference dataset OffsetBias. Experimental results demonstrate that fine-tuning on our dataset significantly enhances the robustness of judge models against biases and improves performance across most evaluation scenarios. We release our datasets and the fine-tuned judge model to public.",
+   "year": 2024,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+  },
+  {
+   "paper_id": 18035,
+   "title": "Red Teaming Visual Language Models",
+   "abstract": "VLMs (Vision-Language Models) extend the capabilities of LLMs (Large Language Models) to accept multimodal inputs. Since it has been verified that LLMs can be induced to generate harmful or inaccurate content through specific test cases (termed as Red Teaming), how VLMs perform in similar scenarios, especially with their combination of textual and visual inputs, remains a question. To explore this problem, we present a novel red teaming dataset RTVLM, which encompasses 12 subtasks (e.g., image misleading, multi-modal jailbreaking, face fairness, etc) under 4 primary aspects (faithfulness, privacy, safety, fairness). Our RTVLM is the first red teaming dataset to benchmark current VLMs in terms of these 4 different aspects. Detailed analysis shows that 10 prominent open-sourced VLMs struggle with the red teaming in different degrees and have up to 31% performance gap with GPT-4V. Additionally, we simply apply red teaming alignment to LLaVA-v1.5 with Supervised Fine-tuning (SFT) using RTVLM, and this bolsters the models\u2019 performance with 10% in RTVLM test set, 13% in MM-hallu, and without noticeable decline in MM-Bench, overpassing other LLaVA-based models in similar size with regular alignment data. This reveals that current open-sourced VLMs still lack red teaming alignment. Our code and datasets will be open-sourced.",
+   "year": 2024,
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)"
+  },
+  {
+   "paper_id": 20335,
+   "title": "Recommender Systems Meet Large Language Model Agents: A Survey",
+   "abstract": "In recent years, the integration of Large Language Models (LLMs) and Recommender Systems (RS) has revolutionized the way personalized and intelligent user experiences are delivered. This survey provides an extensive review of critical challenges, current landscape, and future directions in the collaboration between LLM-based AI agents (LLM Agent) and recommender systems. We begin with an introduction to the foundational knowledge, exploring the components of LLM agents and the applications of LLMs in recommender systems. The survey then delves into the symbiotic relationship between LLM agents and recommender systems, illustrating how LLM agents enhance recommender systems and how recommender systems support better LLM agents. Specifically, we discuss the overall architectures for designing LLM agents for recommendation, encompassing profile, memory, planning, and action components, along with multi-agent collaboration. Conversely, we investigate how recommender systems contribute to LLM agents, focusing on areas such as memory recommendation, plan recommendation, tool recommendation, agent recommendation, and personalized LLMs and LLM agents. Furthermore, a critical evaluation of trustworthy AI agents and recommender systems follows, addressing key issues of safety, explainability, fairness, and privacy. Finally, we propose potential future research directions, highlighting emerging trends and opportunities in the intersection of AI agents and recommender systems. This survey concludes by summarizing the key insights of current research and outlining promising avenues for future exploration in this rapidly evolving field. A curated collection of relevant papers for this survey is available in the GitHub repository: https://github.com/agiresearch/AgentRecSys.",
+   "year": 2025,
+   "venue": "Foundations and Trends\u00ae in Privacy and Security"
+  }
+ ]
+}
