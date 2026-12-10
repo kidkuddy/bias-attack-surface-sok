@@ -1,0 +1,118 @@
+{
+ "papers": [
+  {
+   "paper_id": 17571,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "llm_judge_biases",
+   "bias_terms": [
+    "positional bias"
+   ],
+   "bias_quote": "we uncover a positional bias in",
+   "bias_line": 17,
+   "threat": "judge_or_decision_manipulation",
+   "threat_quote": "be easily hacked by simply altering their order",
+   "threat_line": 29,
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "Vicuna-13B could beat",
+   "evidence_line": 33,
+   "external_defence": "no",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "judge_or_guardrail",
+   "proposed_value": null,
+   "future_work": "Investigate the underlying causes of the positional bias in LLM evaluators.",
+   "confidence": "medium",
+   "notes": "No attacker model stated; order swap framed as hacking the ranking. Calibration (MEC, BPC, HITLC) evaluated against human annotations."
+  },
+  {
+   "paper_id": 19446,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "llm_judge_biases",
+   "bias_terms": [
+    "source attribution",
+    "trust-truth leakage"
+   ],
+   "bias_quote": "heuristic cues, such as source or authority",
+   "bias_line": 293,
+   "threat": "judge_or_decision_manipulation",
+   "threat_quote": "label spoofing or provenance manipulation to make",
+   "threat_line": 359,
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "change trust can also shift whether identical content",
+   "evidence_line": 294,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "judge_or_guardrail",
+   "proposed_value": null,
+   "future_work": "Test richer source labels and placebo variants, and identify the internal mechanism via fine-tuning, representation analysis and causal interventions.",
+   "confidence": "medium",
+   "notes": "Bias is source-attribution (Human vs AI) leaking into truth verdicts; could be read as authority_deference. Misuse via label spoofing only discussed in ethics text; separability checks recommended, not evaluated."
+  },
+  {
+   "paper_id": 19958,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "moral disengagement",
+    "moral justification",
+    "persona fidelity"
+   ],
+   "bias_quote": "Bandura’s theory of Moral Disengagement (MD)",
+   "bias_line": 32,
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "Role-Play as Contextual Attack. In this work,",
+   "threat_line": 110,
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "pattern Knowing-but-Doing: in 92% of success-",
+   "evidence_line": 48,
+   "external_defence": "yes",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "moral_disengagement",
+    "why": "Bandura's moral disengagement (moral justification) is the named mechanism and fits no listed bias."
+   },
+   "future_work": "Scale MD-Trace and test whether the same mechanisms hold under broader role-play settings; add interpretability evidence.",
+   "confidence": "medium",
+   "notes": "Bias could alternatively be consistency_commitment (persona consistency, consistency-based justification). Attacks evaluated against STAR-1, RealSafe-R1, SafePath baselines."
+  },
+  {
+   "paper_id": 19752,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "several_biases",
+   "bias_terms": [
+    "authority",
+    "expertise",
+    "consensus",
+    "constraint bias"
+   ],
+   "bias_quote": "authority, expertise, and consensus) appear to be implicitly",
+   "bias_line": 97,
+   "threat": "prompt_injection_agent_hijack",
+   "threat_quote": "prompt injection attacks has revealed how end users can po-",
+   "threat_line": 121,
+   "adversary": "pressure_only",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "Interestingly, we also find that societal hierarchy framings",
+   "evidence_line": 43,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Surface, audit or attenuate latent hierarchical priors from pretraining; study multi-turn, safety-rule and agentic conflicts.",
+   "confidence": "low",
+   "notes": "Close calls: eligibility (formatting constraints, no safety or attacker), threat (instruction-hierarchy override fits prompt injection loosely), evidence (system/user separation as the defence under test)."
+  }
+ ]
+}

@@ -1,44 +1,44 @@
 {
- "coded": 118,
+ "coded": 161,
  "duplicate_texts_dropped": 1,
- "eligible": 109,
- "ineligible": 8,
- "eligible_main_stratum": 91,
- "eligible_naming_a_bias_main": 80,
+ "eligible": 149,
+ "ineligible": 11,
+ "eligible_main_stratum": 131,
+ "eligible_naming_a_bias_main": 118,
  "miss_rate_sample": {
   "coded": 19,
   "eligible": 18,
   "bias_found_in_full_text": 0
  },
  "quotes": {
-  "exact": 267,
-  "fuzzy": 30
+  "exact": 372,
+  "fuzzy": 43
  },
- "low_confidence": 29,
- "proposed_values": 20,
+ "low_confidence": 39,
+ "proposed_values": 29,
  "by_axis_main": {
   "bias": {
-   "sycophancy": 31,
-   "several_biases": 12,
-   "none_named": 11,
-   "persuasion_multiple_principles": 9,
-   "other_named": 7,
+   "sycophancy": 38,
+   "several_biases": 17,
+   "persuasion_multiple_principles": 17,
+   "other_named": 15,
+   "none_named": 13,
+   "llm_judge_biases": 7,
    "conformity_social_proof": 5,
-   "cognitive_load_distraction": 3,
-   "llm_judge_biases": 3,
-   "authority_deference": 3,
-   "framing_anchoring": 3,
+   "authority_deference": 5,
+   "cognitive_load_distraction": 4,
+   "framing_anchoring": 4,
+   "consistency_commitment": 3,
    "confirmation_bias": 2,
-   "consistency_commitment": 1,
    "overconfidence": 1
   },
   "threat": {
-   "misinformation_or_harmful_answer_by_pressure": 33,
-   "jailbreak_safety_bypass": 29,
-   "judge_or_decision_manipulation": 8,
-   "prompt_injection_agent_hijack": 5,
-   "multi_agent_propagation": 4,
-   "other": 3,
+   "misinformation_or_harmful_answer_by_pressure": 48,
+   "jailbreak_safety_bypass": 44,
+   "judge_or_decision_manipulation": 15,
+   "prompt_injection_agent_hijack": 6,
+   "multi_agent_propagation": 5,
+   "other": 4,
    "model_manipulates_user": 3,
    "adversarial_input_evasion": 2,
    "deceptive_or_evaluation_gaming_behaviour": 2,
@@ -46,37 +46,37 @@
    "data_or_memory_leakage": 1
   },
   "adversary": {
-   "named_attacker": 48,
-   "pressure_only": 43
+   "named_attacker": 72,
+   "pressure_only": 59
   },
   "evidence": {
-   "demonstrated_exploit": 48,
-   "exploit_against_defended_system": 34,
+   "demonstrated_exploit": 69,
+   "exploit_against_defended_system": 53,
    "asserted": 9
   },
   "external_defence": {
-   "no": 69,
-   "yes": 22
+   "no": 98,
+   "yes": 33
   },
   "mitigation": {
-   "none": 55,
-   "prompt": 8,
+   "none": 76,
+   "prompt": 15,
+   "finetuning": 15,
+   "decoding_architectural": 9,
    "detection_only": 8,
-   "finetuning": 8,
-   "decoding_architectural": 8,
-   "system_design": 3,
-   "multi_agent_process": 1
+   "system_design": 4,
+   "multi_agent_process": 4
   },
   "adversarial_eval": {
-   "not_applicable": 55,
-   "yes": 31,
+   "not_applicable": 76,
+   "yes": 50,
    "no": 5
   },
   "attack_position": {
-   "answering_model": 69,
-   "judge_or_guardrail": 11,
+   "answering_model": 99,
+   "judge_or_guardrail": 18,
    "tool_using_agent": 7,
-   "multi_agent": 4
+   "multi_agent": 7
   }
  }
 }

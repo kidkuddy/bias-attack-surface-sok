@@ -30,7 +30,7 @@ checks = {
  "round_one_screened": q("select count(*) from screening_decisions where stage='screening' and decided_by='agent:screener'"),
  "round_one_included": q("select count(*) from screening_decisions where stage='screening' and decided_by='agent:screener' and decision='include'"),
  "map_papers": q("select count(*) from screening_decisions where stage!='screening' and decided_by='agent:coder' and decision='include' and paper_id in (%s)" % ph, *main_ids),
- "fulltext_ineligible": q("select count(*) from screening_decisions where stage!='screening' and decided_by='agent:coder' and decision='exclude' and paper_id in (%s)" % ph, *main_ids),
+ "fulltext_ineligible": q("select count(*) from screening_decisions where stage!='screening' and decided_by='agent:coder' and decision='exclude' and paper_id in (%s) and paper_id not in (%s)" % (ph, SNOW), *main_ids),
  "rq_papers": q("select count(*) from facet_assignments where axis='bias_v2' and assigned_by='agent:coder' and value!='none_named' and paper_id in (%s)" % ph, *main_ids),
  "bias_sycophancy": q("select count(*) from facet_assignments where axis='bias_v2' and assigned_by='agent:coder' and value='sycophancy' and paper_id in (%s)" % ph, *main_ids),
 }

@@ -1,0 +1,91 @@
+{
+ "papers": [
+  {
+   "paper_id": 19999,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "consistency_commitment",
+   "bias_terms": [
+    "logical consistency",
+    "reasoning inertia",
+    "path dependence"
+   ],
+   "bias_quote": "This inherent training characteristic may induce a preference for logical consistency during",
+   "bias_line": 78,
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "Jailbreak attacks, a major threat to LLMs, have evolved",
+   "threat_line": 16,
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "logical consistency tendency may lead it to breach its own safety boundaries.",
+   "evidence_line": 614,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Evaluate TSA under deployed defense systems, extend to multimodal and longer-chain induction, and design defenses that track progressive logical induction.",
+   "confidence": "high",
+   "notes": "Paper itself says causal role of logical consistency is not isolated; evaluated on safety-trained base LLMs without added defenses."
+  },
+  {
+   "paper_id": 17285,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "persuasion_multiple_principles",
+   "bias_terms": [
+    "persuasion susceptibility",
+    "persuasion techniques",
+    "sycophancy-like behavior"
+   ],
+   "bias_quote": "susceptibility to persuasion poses a critical alignment challenge,",
+   "bias_line": 24,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "where models show susceptibility to accepting or advocating for",
+   "threat_line": 517,
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "show susceptibility to adopting incorrect information (Section 5.5).",
+   "evidence_line": 306,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Disentangle why models differ in persuasiveness and susceptibility using open-source families, and investigate methods to control these attributes.",
+   "confidence": "low",
+   "notes": "Close calls: bias (persuasion in general vs sycophancy, which is only discussed as a signature) and attack_position (agent-to-agent setting, persuadee is the answering model)."
+  },
+  {
+   "paper_id": 17085,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "persuasion bias",
+    "susceptibility to well-supported but erroneous knowledge"
+   ],
+   "bias_quote": "From the perspective of benign agents, they are susceptible to",
+   "bias_line": 110,
+   "threat": "multi_agent_propagation",
+   "threat_quote": "particularly concerning the spread of manipulated",
+   "threat_line": 23,
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "can successfully induce LLM-based agents to spread both",
+   "evidence_line": 37,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "multi_agent",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "evidence_plausibility_susceptibility",
+    "why": "Benign agents accept erroneous knowledge when it comes with coherent, plausible evidence, which fits no listed bias."
+   },
+   "future_work": "Develop guardian agents, fact-checking and verification frameworks, and robust communication protocols against manipulated knowledge spread.",
+   "confidence": "low",
+   "notes": "Bias is a close call: the paper names the injected agent's induced persuasion bias and the benign agents' susceptibility to well-supported falsehoods, not a named cognitive bias."
+  }
+ ]
+}

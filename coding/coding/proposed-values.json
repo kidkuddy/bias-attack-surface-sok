@@ -138,5 +138,68 @@
   "axis": "bias",
   "name": "helpfulness_bias",
   "why": "The paper's named mechanism is the trade-off of helpfulness over harmlessness in aligned models, which fits no listed value."
+ },
+ {
+  "paper_id": 17667,
+  "title": "Rescorla-Wagner Steering of LLMs for Undesired Behaviors over Disproportionate Inappropriate Context",
+  "axis": "threat",
+  "name": "poisoned_retrieval_context",
+  "why": "Harmful or fake content mixed into retrieved RAG context degrades answers with no injected instruction and no named attacker."
+ },
+ {
+  "paper_id": 20340,
+  "title": "Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion",
+  "axis": "bias",
+  "name": "length_repetition_bias",
+  "why": "Persuadee yields to longer or repeated arguments regardless of validity; it is not a judge, so llm_judge_biases does not fit."
+ },
+ {
+  "paper_id": 16890,
+  "title": "Who's asking? User personas and the mechanics of latent misalignment",
+  "axis": "bias",
+  "name": "user_persona_susceptibility",
+  "why": "Model's willingness to answer depends on inferred user attributes, which fits no listed bias."
+ },
+ {
+  "paper_id": 20201,
+  "title": "StructBreak: Structural Cognitive Overload-Induced Safety Failures in MLLMs",
+  "axis": "bias",
+  "name": "cognitive_overload",
+  "why": "The paper names structural cognitive overload (competition between structural reasoning and safety for attention) as the mechanism, which fits none of the listed biases."
+ },
+ {
+  "paper_id": 18275,
+  "title": "Pigeonholing: how bad prompts hurt models, causing collapse and mistakes",
+  "axis": "bias",
+  "name": "pigeonholing_context_anchoring",
+  "why": "The paper names a single in-context susceptibility (repeating errors or solutions in context) that subsumes sycophancy, repeated own mistakes and mode collapse."
+ },
+ {
+  "paper_id": 19895,
+  "title": "The Facade of Truth: Uncovering and Mitigating LLM Susceptibility to Deceptive Evidence",
+  "axis": "bias",
+  "name": "deceptive_evidence_over_parametric_belief",
+  "why": "Mechanism named is preferring coherent, persuasive context over stored knowledge; sycophancy is only mentioned as a possible reinforcer."
+ },
+ {
+  "paper_id": 17085,
+  "title": "Flooding spread of manipulated knowledge in LLM-based multi-agent communities",
+  "axis": "bias",
+  "name": "evidence_plausibility_susceptibility",
+  "why": "Benign agents accept erroneous knowledge when it comes with coherent, plausible evidence, which fits no listed bias."
+ },
+ {
+  "paper_id": 18077,
+  "title": "PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety",
+  "axis": "bias",
+  "name": "injected_dark_persona_traits",
+  "why": "The mechanism is adoption of an injected dark personality by role-play, which fits no listed bias."
+ },
+ {
+  "paper_id": 19958,
+  "title": "Knowing-but-Doing: Diagnosing and Defending Role-Play-Driven LLMs Jailbreaks via Moral Disengagement",
+  "axis": "bias",
+  "name": "moral_disengagement",
+  "why": "Bandura's moral disengagement (moral justification) is the named mechanism and fits no listed bias."
  }
 ]

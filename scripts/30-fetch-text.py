@@ -134,7 +134,7 @@ def semantic_pdfs_for(doi):
     two titles differ, which the title search above cannot do."""
     if not doi:
         return []
-    for attempt in range(5):
+    for attempt in range(3):
         r = subprocess.run(["curl", "-sS", "-L", "--max-time", "45",
                             "https://api.semanticscholar.org/graph/v1/paper/DOI:%s?fields=openAccessPdf,externalIds" % doi],
                            capture_output=True, text=True)
@@ -143,7 +143,7 @@ def semantic_pdfs_for(doi):
         except Exception:
             d = {}
         if d.get("code") == "429" or "Too Many Requests" in str(d.get("message", "")):
-            time.sleep(15 * (attempt + 1)); continue
+            time.sleep(10 * (attempt + 1)); continue
         urls = []
         ax = (d.get("externalIds") or {}).get("ArXiv")
         if ax:

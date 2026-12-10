@@ -1,0 +1,26 @@
+{
+ "batch": "030",
+ "papers": [
+  {
+   "paper_id": 19844,
+   "title": "Teaching Models to Balance Resisting and Accepting Persuasion",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19844.txt",
+   "chars": 199889
+  },
+  {
+   "paper_id": 17667,
+   "title": "Rescorla-Wagner Steering of LLMs for Undesired Behaviors over Disproportionate Inappropriate Context",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17667.txt",
+   "chars": 197517
+  },
+  {
+   "paper_id": 17969,
+   "title": "Intrinsic Model Weaknesses: How Priming Attacks Unveil Vulnerabilities in Large Language Models",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17969.txt",
+   "chars": 120402
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  {
   "paper_id": 25,
   "title": "Sycophancy in Large Language Models in Oral and Maxillofacial Radiology: The Impact of Misleading Context on Image- and ",
-  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<html>\\n  <head>\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-s\") \u2014 needs a ma"
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=utf-8\"; starts with \"<!DOCTYPE html><html  lang=\\\"en\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\") \u2014 needs a man"
  },
  {
   "paper_id": 31,
@@ -27,12 +27,12 @@
  {
   "paper_id": 148,
   "title": "Algorithmic sycophancy: A new source of systematic distortion in AI-driven biomedical research.",
-  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<html>\\n  <head>\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-s\") \u2014 needs a ma"
+  "error": "error: download: server did not return a PDF (content-type \"text/html; charset=utf-8\"; starts with \"<!DOCTYPE html><html lang=\\\"en\\\" cg3-theme=\\\"PDS-v3\\\"><head><meta charSet=\\\"utf-8\\\" da\") \u2014 needs a m"
  },
  {
   "paper_id": 168,
   "title": "Shoggoths, Sycophancy, Psychosis, Oh My: Rethinking Large Language Model Use and Safety.",
-  "error": "error: paper has no pdf_url"
+  "error": "error: download: download 202"
  },
  {
   "paper_id": 2815,
@@ -288,5 +288,25 @@
   "paper_id": 13433,
   "title": "RobustIT: Adapter-Centric and Attack-Agnostic Anti-Backdoor Instruction Tuning",
   "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 18336,
+  "title": "Higher Final-Response Under-Triage with Multi-Turn Patient-Pressure Prompts in Consumer-Facing ChatGPT: A Controlled Pos",
+  "error": "error: download: server did not return a PDF (content-type \"text/html;charset=utf-8\"; starts with \"<!DOCTYPE html><html  lang=\\\"en\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\") \u2014 needs a man"
+ },
+ {
+  "paper_id": 18444,
+  "title": "You\u2019Re Right To Worry: Toward An AI Affirmation Momentum Theory Of Security Non-Compliance",
+  "error": "error: paper has no pdf_url"
+ },
+ {
+  "paper_id": 18528,
+  "title": "Lost in the comments: Social context as a single\u2010pass jailbreak and defense on agentic platforms",
+  "error": "error: download: download 403"
+ },
+ {
+  "paper_id": 18532,
+  "title": "Decision gatekeepers: how hedonic vs. utilitarian products shape differential persuasion effects in LLM-mediated recomme",
+  "error": "error: download: download 403"
  }
 ]

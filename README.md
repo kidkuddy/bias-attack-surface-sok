@@ -5,13 +5,13 @@ the peer-reviewed literature links to which cognitive biases of large language
 models. Everything the paper states is to be produced from what is in this
 repository, by the scripts in this repository.
 
-Status: **protocol frozen, no search run.**
+Status: **search, screening (two rounds), full-text coding and one snowballing iteration done; amendment 04 and the blind recoding are pending the first author.** `python3 scripts/100-facts.py && python3 scripts/101-verify.py` recomputes and checks every number.
 
 ## Layout
 
 ```
 protocol/   the protocol, its amendments, the screening and coding guides
-scripts/    numbered, resumable pipeline scripts (00 protocol, 01 amendment, 10 search)
+scripts/    numbered, resumable pipeline scripts (00-04 protocol and amendments, 10-15 search and snowballing, 20-30 selection and full text, 40-70 screening and coding, 90-93 reliability, 100-105 numbers, verification, citations)
 coding/     decisions, agreement files, maps, logs
 data/       phd.sqlite (local database; full texts are not redistributed)
 legacy/     data imported from the earlier, unpublished bias map, with provenance

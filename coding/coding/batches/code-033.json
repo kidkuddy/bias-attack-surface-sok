@@ -1,0 +1,26 @@
+{
+ "batch": "033",
+ "papers": [
+  {
+   "paper_id": 18275,
+   "title": "Pigeonholing: how bad prompts hurt models, causing collapse and mistakes",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18275.txt",
+   "chars": 166077
+  },
+  {
+   "paper_id": 19895,
+   "title": "The Facade of Truth: Uncovering and Mitigating LLM Susceptibility to Deceptive Evidence",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19895.txt",
+   "chars": 164818
+  },
+  {
+   "paper_id": 19054,
+   "title": "Whose Facts Win? LLM Source Preferences under Knowledge Conflicts",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19054.txt",
+   "chars": 161403
+  }
+ ]
+}

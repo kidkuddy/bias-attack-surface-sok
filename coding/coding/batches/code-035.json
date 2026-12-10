@@ -1,0 +1,33 @@
+{
+ "batch": "035",
+ "papers": [
+  {
+   "paper_id": 18077,
+   "title": "PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18077.txt",
+   "chars": 147751
+  },
+  {
+   "paper_id": 19799,
+   "title": "Do Images Speak Louder than Words? Investigating the Effect of Textual Misinformation in VLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19799.txt",
+   "chars": 142319
+  },
+  {
+   "paper_id": 19597,
+   "title": "Bias Fitting to Mitigate Length Bias of Reward Model in RLHF",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19597.txt",
+   "chars": 141555
+  },
+  {
+   "paper_id": 18087,
+   "title": "Exploiting Large Language Models (LLMs) through Deception Techniques and Persuasion Principles",
+   "year": 2023,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18087.txt",
+   "chars": 80733
+  }
+ ]
+}

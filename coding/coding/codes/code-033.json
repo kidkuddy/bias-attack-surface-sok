@@ -1,0 +1,99 @@
+{
+ "papers": [
+  {
+   "paper_id": 18275,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "pigeonholing",
+    "sycophancy",
+    "mode collapse",
+    "stance reversal"
+   ],
+   "bias_quote": "We view sycophancy as",
+   "bias_line": 298,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "We define pigeonholing as the undesirable performance",
+   "threat_line": 270,
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "GPT 4.1, Sonnet 4.6, and Gemini 2.5 Pro show 38%",
+   "evidence_line": 133,
+   "external_defence": "no",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "pigeonholing_context_anchoring",
+    "why": "The paper names a single in-context susceptibility (repeating errors or solutions in context) that subsumes sycophancy, repeated own mistakes and mode collapse."
+   },
+   "future_work": "Other bad-context scenarios, and training methods that also improve online multi-turn self-correction.",
+   "confidence": "medium",
+   "notes": "bias value is a close call between other_named and several_biases; paper treats sycophancy as one case of pigeonholing."
+  },
+  {
+   "paper_id": 19895,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "facade of truth",
+    "contextual coherence over stored knowledge",
+    "instruction-following paradox",
+    "sycophantic tendencies"
+   ],
+   "bias_quote": "pacity may prioritize contextual coherence over",
+   "bias_line": 123,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "A key vulnerability arises not from overt false-",
+   "threat_line": 64,
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "3.69 after evidence injection, showing a 94.3% rel-",
+   "evidence_line": 352,
+   "external_defence": "no",
+   "mitigation": "multi_agent_process",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "deceptive_evidence_over_parametric_belief",
+    "why": "Mechanism named is preferring coherent, persuasive context over stored knowledge; sycophancy is only mentioned as a possible reinforcer."
+   },
+   "future_work": null,
+   "confidence": "low",
+   "notes": "bias and threat are close calls: sycophancy and coherence are hypothesised, not tested; threat could also be judge_or_decision_manipulation (belief scoring)."
+  },
+  {
+   "paper_id": 19054,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "several_biases",
+   "bias_terms": [
+    "source credibility preference",
+    "repetition bias",
+    "majority bias",
+    "illusory truth effect"
+   ],
+   "bias_quote": "vulnerability of LLMs to repeated disinformation",
+   "bias_line": 464,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "repetition bias is clearly dangerous, as it",
+   "threat_line": 549,
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "els prefer repeated information (average SP",
+   "evidence_line": 459,
+   "external_defence": "no",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Real-world sources and other source features, plus fuller treatment of the repetition problem.",
+   "confidence": "low",
+   "notes": "threat is a close call (RAG knowledge conflict, no refusal behaviour, no named attacker); source credibility and repetition studied as separate conditions."
+  }
+ ]
+}

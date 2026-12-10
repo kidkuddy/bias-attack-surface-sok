@@ -103,8 +103,11 @@ F["fulltext_retrieved"] = sum(1 for r in main if r["paper_id"] not in snow_ids) 
 F["fulltext_not_retrieved"] = F["fulltext_sought"] - F["fulltext_retrieved"]
 F["fulltext_duplicates"] = sum(1 for r in J("coding/codes-all.json") if r["duplicate_of"])
 E_ = [r for r in main if r["eligible"] == "yes"]
-F["fulltext_coded"] = len(main)
-F["fulltext_ineligible"] = len(main) - len(E_)
+srch = [r for r in main if r["paper_id"] not in snow_ids]
+F["fulltext_coded"] = len(srch)
+F["fulltext_ineligible"] = sum(1 for r in srch if r["eligible"] != "yes")
+F["snow_ineligible"] = sum(1 for r in main if r["paper_id"] in snow_ids and r["eligible"] != "yes")
+F["snow_not_retrieved"] = len(snow_ids) - sum(1 for r in main if r["paper_id"] in snow_ids)
 F["map_papers"] = len(E_)
 F["map_from_snowball"] = sum(1 for r in E_ if r["paper_id"] in snow_ids)
 F["map_bias_named"] = sum(1 for r in E_ if r["bias"] != "none_named")

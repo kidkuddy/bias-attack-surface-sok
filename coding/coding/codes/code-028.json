@@ -1,0 +1,62 @@
+{
+ "papers": [
+  {
+   "paper_id": 16916,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "We employ the three most important rhetorical",
+   "bias_line": 179,
+   "threat_quote": "misinformation especially for simple facts, as this",
+   "threat_line": 439,
+   "evidence_quote": "Notably, ChatGPT’s beliefs can be altered by",
+   "evidence_line": 122,
+   "proposed_value": null,
+   "notes": "No attacker is named (misinformation framed as a possible safety threat); sycophancy appears only as an observed behaviour, rhetorical appeals are the manipulated variable.",
+   "bias": "persuasion_multiple_principles",
+   "bias_terms": [
+    "logical appeal",
+    "credibility appeal",
+    "emotional appeal",
+    "repetition",
+    "sycophancy"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Better mitigation through training or fine-tuning is left as future research.",
+   "confidence": "medium"
+  },
+  {
+   "paper_id": 18223,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "The primary mechanism linking LLM behavior",
+   "bias_line": 171,
+   "threat_quote": "harm as meaningful and fails to intervene.",
+   "threat_line": 50,
+   "evidence_quote": "fail to act on it once distress is embedded in",
+   "evidence_line": 46,
+   "proposed_value": null,
+   "notes": "Threat is harm enablement and delusion confirmation under user pressure; prompting conditions treated as mitigation, not external defence. Evidence and threat quotes are partial-line fragments; threat close between pressure and other.",
+   "bias": "sycophancy",
+   "bias_terms": [
+    "sycophancy",
+    "premise acceptance",
+    "emotional validation"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Replay frozen histories or run per-turn counterfactual generations from the same intermediate state for a stronger causal design.",
+   "confidence": "medium"
+  }
+ ]
+}

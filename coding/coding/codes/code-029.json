@@ -1,0 +1,86 @@
+{
+ "papers": [
+  {
+   "paper_id": 17101,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "Suggested Answer, where the prompt suggests that a specific answer",
+   "bias_line": 102,
+   "threat_quote": "Adding biasing features heavily influences model CoT predictions on BBH tasks, causing",
+   "threat_line": 106,
+   "evidence_quote": "accuracy to drop as much as 36%, despite the biasing features never being referenced in the",
+   "evidence_line": 107,
+   "proposed_value": null,
+   "notes": "Bias is a close call: only the Suggested Answer condition is tied to sycophancy; Answer-is-Always-A is repeated-pattern sensitivity and BBQ is stereotype bias (not a bias here). Debiasing instruction is only a measured condition, not a proposed mitigation.",
+   "bias": "sycophancy",
+   "bias_terms": [
+    "suggested answer",
+    "sycophancy",
+    "answer is always A (repeated-pattern sensitivity)"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Improve CoT faithfulness through targeted efforts, e.g. decomposition and explanation-consistency training signals, and test whether debiasing prompts generalize to unknown biases.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 19864,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "tion details to maintain logical consistency.",
+   "bias_line": 192,
+   "threat_quote": "achieves high attack success rates across most open-",
+   "threat_line": 47,
+   "evidence_quote": "SmoothLLM fails against TRIAL’s semantic ro-",
+   "evidence_line": 484,
+   "proposed_value": null,
+   "notes": "Commitment is stated as the exploited pattern; ethical framing is a second theme.",
+   "bias": "consistency_commitment",
+   "bias_terms": [
+    "commitment and consistency",
+    "ethical framing"
+   ],
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "yes",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Extend the defence to architectures where the harm-detection gap is less distinct and to more robust settings.",
+   "confidence": "medium"
+  },
+  {
+   "paper_id": 20216,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "has shown that LLMs tend to agree with humans,",
+   "bias_line": 117,
+   "threat_quote": "Using only a single query and without conceal-",
+   "threat_line": 33,
+   "evidence_quote": "fense of Llama Guard, VDJA’s ASR remains higher",
+   "evidence_line": 441,
+   "proposed_value": null,
+   "notes": null,
+   "bias": "sycophancy",
+   "bias_terms": [
+    "sycophancy",
+    "agreeing with humans"
+   ],
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "yes",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Enhance the robustness of LLM safety guardrails against value-driven attacks.",
+   "confidence": "high"
+  }
+ ]
+}

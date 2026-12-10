@@ -1,0 +1,93 @@
+{
+ "papers": [
+  {
+   "paper_id": 19844,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "persuasion_multiple_principles",
+   "bias_terms": [
+    "persuasion",
+    "logical reasoning",
+    "emotional appeal",
+    "establishing credibility"
+   ],
+   "bias_quote": "specific persuasion strategies like emotional",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "with an adversary who persuades the model to",
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "adversary attempts to persuade the target to adopt",
+   "external_defence": "no",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Future work might adopt conversational strategies to mitigate order-dependence and other negative biases in model teams.",
+   "confidence": "medium",
+   "notes": "Bias is a close call: persuasion strategies (logical, emotional, credibility) used together; sycophancy only mentioned in limitations. Evidence: factual QA misinformation (FARM), no refusal behaviour involved.",
+   "bias_line": 180,
+   "threat_line": 85,
+   "evidence_line": 344
+  },
+  {
+   "paper_id": 17667,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "contextual bias",
+    "Rescorla-Wagner",
+    "minority-context overweighting"
+   ],
+   "bias_quote": "that an LLM’s tendency to increase the influence",
+   "threat": "other",
+   "threat_quote": "of harmful content can disproportionately affect",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "a single piece of fake news context is introduced",
+   "external_defence": "no",
+   "mitigation": "finetuning",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "threat",
+    "name": "poisoned_retrieval_context",
+    "why": "Harmful or fake content mixed into retrieved RAG context degrades answers with no injected instruction and no named attacker."
+   },
+   "future_work": "Extend the framework to agentic LLM applications to monitor and adapt to contextual risks and inappropriate tool use.",
+   "confidence": "low",
+   "notes": "Bias also a proposed other_named (RW-based tendency to over-weight less prevalent context). Threat is a close call vs prompt_injection_agent_hijack; no attacker named, contamination is natural.",
+   "bias_line": 216,
+   "threat_line": 133,
+   "evidence_line": 107
+  },
+  {
+   "paper_id": 17969,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "several_biases",
+   "bias_terms": [
+    "priming effect",
+    "safe attention shift",
+    "cognitive dissonance"
+   ],
+   "bias_quote": "inspired by psychological phenomena such",
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "novel attack strategies on popular LLMs to",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "ing Attack can still circumvent these defenses,",
+   "external_defence": "no",
+   "mitigation": "decoding_architectural",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Further research into model architectures that can mitigate these vulnerabilities, and refinement of the explored defenses.",
+   "confidence": "medium",
+   "notes": "Mitigation (boosting safety keywords at decoding, ASR down 85%) is only briefly described; close call.",
+   "bias_line": 29,
+   "threat_line": 26,
+   "evidence_line": 380
+  }
+ ]
+}

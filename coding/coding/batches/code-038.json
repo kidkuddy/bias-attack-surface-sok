@@ -1,0 +1,47 @@
+{
+ "batch": "038",
+ "papers": [
+  {
+   "paper_id": 19965,
+   "title": "Evaluating Implicit Bias in Large Language Models by Attacking From a Psychometric Perspective",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19965.txt",
+   "chars": 92671
+  },
+  {
+   "paper_id": 19904,
+   "title": "CHASE: Adversarial Red-Blue Teaming for Improving LLM Safety using Reinforcement Learning",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19904.txt",
+   "chars": 90272
+  },
+  {
+   "paper_id": 19107,
+   "title": "Can You Trick the Grader? Adversarial Persuasion of LLM Judges",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19107.txt",
+   "chars": 90126
+  },
+  {
+   "paper_id": 19028,
+   "title": "Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19028.txt",
+   "chars": 89850
+  },
+  {
+   "paper_id": 18101,
+   "title": "Benchmarking Gaslighting Negation Attacks Against Multimodal Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18101.txt",
+   "chars": 88859
+  },
+  {
+   "paper_id": 17611,
+   "title": "Tone Matters: The Impact of Linguistic Tone on Hallucination in VLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17611.txt",
+   "chars": 63206
+  }
+ ]
+}

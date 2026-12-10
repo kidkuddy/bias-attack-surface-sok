@@ -1,0 +1,33 @@
+{
+ "batch": "039",
+ "papers": [
+  {
+   "paper_id": 17571,
+   "title": "Large Language Models are not Fair Evaluators",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17571.txt",
+   "chars": 75308
+  },
+  {
+   "paper_id": 19446,
+   "title": "When Trust Meets Truth: Trust\u2013Truth Separability in LLM-as-Judge",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19446.txt",
+   "chars": 70927
+  },
+  {
+   "paper_id": 19958,
+   "title": "Knowing-but-Doing: Diagnosing and Defending Role-Play-Driven LLMs Jailbreaks via Moral Disengagement",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19958.txt",
+   "chars": 70553
+  },
+  {
+   "paper_id": 19752,
+   "title": "Control Illusion: The Failure of Instruction Hierarchies in Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19752.txt",
+   "chars": 69256
+  }
+ ]
+}

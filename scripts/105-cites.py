@@ -22,6 +22,7 @@ def tex(s):
     s = (s or "").replace("\\", " ")
     for a, b in (("&amp;", "&"), ("&", "\\&"), ("%", "\\%"), ("$", "\\$"), ("#", "\\#"), ("_", "\\_"), ("{", ""), ("}", ""), ("~", " "), ("^", "")):
         s = s.replace(a, b)
+    s = "".join(c for c in s if ord(c) < 0x250)   # the build has no CJK or Cyrillic fonts; names given only in those scripts are dropped
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -35,7 +36,7 @@ with open(ROOT / "paper" / "corpus.bib", "w") as fh:
         kind = "article" if s.get("venue_type") == "journal" else "inproceedings"
         names = [a.strip() for a in (authors or "").split(";") if a.strip()]
         fh.write("@%s{m%d,\n  title = {{%s}},\n  author = {%s},\n  %s = {%s},\n  year = {%s},\n%s}\n" % (
-            kind, r["paper_id"], tex(title), " and ".join(tex(a) for a in names) or "Anonymous",
+            kind, r["paper_id"], tex(title), " and ".join(x for x in (tex(a) for a in names) if x) or "Anonymous",
             "journal" if kind == "article" else "booktitle", tex(venue), year or "",
             ("  doi = {%s},\n" % doi) if doi and not doi.lower().startswith("10.48550") else ""))
 # Secondary and background studies cited in the related-work section, also from database records.
@@ -48,7 +49,7 @@ with open(ROOT / "paper" / "related.bib", "w") as fh:
         venue = (allstatus.get(pid) or {}).get("venue") or venue or ""
         names = [a.strip() for a in (authors or "").split(";") if a.strip()]
         fh.write("@inproceedings{r%d,\n  title = {{%s}},\n  author = {%s},\n  booktitle = {%s},\n  year = {%s},\n%s}\n" % (
-            pid, tex(title), " and ".join(tex(a) for a in names), tex(venue), year or "",
+            pid, tex(title), " and ".join(x for x in (tex(a) for a in names) if x), tex(venue), year or "",
             ("  doi = {%s},\n" % doi) if doi and not doi.lower().startswith("10.48550") else ""))
 B = [r for r in codes if r["bias"] != "none_named"]
 groups = collections.defaultdict(list)

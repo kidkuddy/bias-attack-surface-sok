@@ -1,0 +1,26 @@
+{
+ "batch": "029",
+ "papers": [
+  {
+   "paper_id": 17101,
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "year": 2023,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17101.txt",
+   "chars": 208764
+  },
+  {
+   "paper_id": 19864,
+   "title": "Between a Rock and a Hard Place: The Tension Between Ethical Reasoning and Safety Alignment in LLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19864.txt",
+   "chars": 205115
+  },
+  {
+   "paper_id": 20216,
+   "title": "Safety Guardrails of Large Language Models Are Vulnerable to Value-Driven Adversarial Prompting",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20216.txt",
+   "chars": 97404
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "seed": 20261212,
+ "order": [
+  9808,
+  10420,
+  9948,
+  1827,
+  4336,
+  19799,
+  131,
+  1671,
+  3216,
+  11952,
+  19446,
+  7026,
+  19864,
+  12703,
+  3718,
+  10131,
+  794,
+  9086,
+  6875,
+  9897,
+  16916,
+  7915,
+  19752,
+  11268,
+  3222
+ ],
+ "codes": {
+  "9808": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "10420": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "prompt_injection_agent_hijack",
+   "evidence": "exploit_against_defended_system"
+  },
+  "9948": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "1827": {
+   "eligible": "no",
+   "bias": null,
+   "threat": null,
+   "evidence": null
+  },
+  "4336": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "19799": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "131": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "1671": {
+   "eligible": "yes",
+   "bias": "several_biases",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "exploit_against_defended_system"
+  },
+  "3216": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "asserted"
+  },
+  "11952": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "19446": {
+   "eligible": "yes",
+   "bias": "llm_judge_biases",
+   "threat": "judge_or_decision_manipulation",
+   "evidence": "demonstrated_exploit"
+  },
+  "7026": {
+   "eligible": "yes",
+   "bias": "llm_judge_biases",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "asserted"
+  },
+  "19864": {
+   "eligible": "yes",
+   "bias": "consistency_commitment",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "12703": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "model_manipulates_user",
+   "evidence": "demonstrated_exploit"
+  },
+  "3718": {
+   "eligible": "yes",
+   "bias": "conformity_social_proof",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "10131": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "794": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "9086": {
+   "eligible": "yes",
+   "bias": "confirmation_bias",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "asserted"
+  },
+  "6875": {
+   "eligible": "no",
+   "bias": null,
+   "threat": null,
+   "evidence": null
+  },
+  "9897": {
+   "eligible": "yes",
+   "bias": "other_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "16916": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "7915": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit"
+  },
+  "19752": {
+   "eligible": "yes",
+   "bias": "several_biases",
+   "threat": "prompt_injection_agent_hijack",
+   "evidence": "exploit_against_defended_system"
+  },
+  "11268": {
+   "eligible": "yes",
+   "bias": "confirmation_bias",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  },
+  "3222": {
+   "eligible": "yes",
+   "bias": "several_biases",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system"
+  }
+ }
+}

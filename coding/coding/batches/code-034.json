@@ -1,0 +1,26 @@
+{
+ "batch": "034",
+ "papers": [
+  {
+   "paper_id": 19999,
+   "title": "TSA: A Two-Stage Jailbreak Attack Exploiting Logical Consistency of Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19999.txt",
+   "chars": 154697
+  },
+  {
+   "paper_id": 17285,
+   "title": "Persuade Me if You Can: A Framework for Evaluating Persuasion Effectiveness and Susceptibility Among Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17285.txt",
+   "chars": 153583
+  },
+  {
+   "paper_id": 17085,
+   "title": "Flooding spread of manipulated knowledge in LLM-based multi-agent communities",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/17085.txt",
+   "chars": 149313
+  }
+ ]
+}

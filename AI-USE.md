@@ -22,6 +22,15 @@ a resolved DOI or venue entry.
 | Date | Stage | Model | Notes |
 |---|---|---|---|
 | 2026-12-09 | Protocol, search scripts, repository scaffold | Claude Fable 5.2 (Claude Code) | Research questions, preprint rule and second rater approved by the first author before the freeze |
+| 2026-12-10 | Search (Boolean queries, venue search) | none: scripts call the libraries' APIs | Queries in scripts/10-search.py; amendment 01 |
+| 2026-12-10 | Scope filter, publication status | none: rule-based scripts | scripts/20, scripts/22 |
+| 2026-12-10 | Screening round 1 (1985 records, guide v1-v2) | Claude Sonnet via Claude Code subagents (alias `sonnet`; exact model id to be confirmed) | Blind human sample of 50: kappa 0.21; led to amendment 02 |
+| 2026-12-10 | Screening round 2 (2248 records, guide v3) | same | Blind human sample of 50: kappa 0.75 |
+| 2026-12-10 | Keywording pilot (20 full texts) | Claude Fable 5.2 via Claude Code subagents | Value lists approved by the first author; amendment 03 |
+| 2026-12-10 | Abstract-level threat coding (817 records) | Claude Sonnet via subagents | Not yet checked by a human |
+| 2026-12-10 | Full-text coding (161 papers) | Claude Sonnet via subagents | Every quotation verified by script; blind human recoding of 25 pending |
+| 2026-12-10 | Snowball screening (1508 records) | Claude Sonnet via subagents | Same guide as round 2; not separately sampled |
+| 2026-12-10 | Analysis scripts, draft manuscript | Claude Fable 5.2 (Claude Code) | Draft unreviewed by the authors as of this entry |
 
 ## Text for the paper
 

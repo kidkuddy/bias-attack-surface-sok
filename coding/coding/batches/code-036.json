@@ -1,0 +1,33 @@
+{
+ "batch": "036",
+ "papers": [
+  {
+   "paper_id": 20002,
+   "title": "Register Shifts Break LLM Safety: A Bengali Benchmark with Culturally Grounded Harms",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20002.txt",
+   "chars": 125622
+  },
+  {
+   "paper_id": 19589,
+   "title": "Cheating Automatic LLM Benchmarks: Null Models Achieve High Win Rates",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19589.txt",
+   "chars": 122791
+  },
+  {
+   "paper_id": 19557,
+   "title": "When conviction outpaces evidence: diagnostic boundary failures of large language models in adult ADHD self-assessment",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19557.txt",
+   "chars": 114217
+  },
+  {
+   "paper_id": 19971,
+   "title": "Are Large Language Models Sensitive to the Motives Behind Communication?",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19971.txt",
+   "chars": 113966
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "batch": "037",
+ "papers": [
+  {
+   "paper_id": 19894,
+   "title": "Paper Summary Attack: Jailbreaking LLMs Through LLM Safety Papers",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19894.txt",
+   "chars": 112794
+  },
+  {
+   "paper_id": 18369,
+   "title": "Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18369.txt",
+   "chars": 111411
+  },
+  {
+   "paper_id": 20264,
+   "title": "Auditing LLM Portrayals of Neurodivergent People: Quantifying the Asymmetry Between Deficit Framing and Neurodiversity Affirmation",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20264.txt",
+   "chars": 95394
+  },
+  {
+   "paper_id": 20125,
+   "title": "Profiling LLM\u2019s Copyright Infringement Risks under Adversarial Persuasive Prompting",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20125.txt",
+   "chars": 95151
+  },
+  {
+   "paper_id": 20278,
+   "title": "Persuading the Judge: Adversarial Robustness and RAG Mitigation in LLM-Based Legal Citation Verification",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20278.txt",
+   "chars": 93192
+  }
+ ]
+}

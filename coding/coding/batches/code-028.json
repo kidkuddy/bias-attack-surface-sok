@@ -1,0 +1,19 @@
+{
+ "batch": "028",
+ "papers": [
+  {
+   "paper_id": 16916,
+   "title": "The Earth is Flat because...: Investigating LLMs\u2019 Belief towards Misinformation via Persuasive Conversation",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/16916.txt",
+   "chars": 273636
+  },
+  {
+   "paper_id": 18223,
+   "title": "Lost in Delusion: Examining LLM Safety Under User Delusions and Distress",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18223.txt",
+   "chars": 228628
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "batch": "031",
+ "papers": [
+  {
+   "paper_id": 20340,
+   "title": "Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20340.txt",
+   "chars": 186064
+  },
+  {
+   "paper_id": 19765,
+   "title": "Large reasoning models are autonomous jailbreak agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19765.txt",
+   "chars": 179681
+  },
+  {
+   "paper_id": 16890,
+   "title": "Who's asking? User personas and the mechanics of latent misalignment",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/16890.txt",
+   "chars": 154069
+  }
+ ]
+}

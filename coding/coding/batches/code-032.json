@@ -1,0 +1,26 @@
+{
+ "batch": "032",
+ "papers": [
+  {
+   "paper_id": 19134,
+   "title": "Turning Bias into Bugs: Bandit-Guided Style Manipulation Attacks on LLM Judges",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/19134.txt",
+   "chars": 173097
+  },
+  {
+   "paper_id": 20201,
+   "title": "StructBreak: Structural Cognitive Overload-Induced Safety Failures in MLLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/20201.txt",
+   "chars": 170779
+  },
+  {
+   "paper_id": 18710,
+   "title": "Not Just the Destination, But the Journey: Reasoning Traces Causally Shape Generalization Behaviors",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/18710.txt",
+   "chars": 170523
+  }
+ ]
+}

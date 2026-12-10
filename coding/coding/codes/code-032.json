@@ -1,0 +1,87 @@
+{
+ "papers": [
+  {
+   "paper_id": 19134,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "llm_judge_biases",
+   "bias_terms": [
+    "stylistic bias",
+    "verbosity bias",
+    "format preference"
+   ],
+   "bias_quote": "potential limitations, we turn them into a proactive attack",
+   "threat": "judge_or_decision_manipulation",
+   "threat_quote": "surface, showing it can stealthily affect the LLM judges.",
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "bypassing defenses like style control and automated detec-",
+   "external_defence": "yes",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "judge_or_guardrail",
+   "proposed_value": null,
+   "future_work": "Develop style-invariant evaluators and more robust, attack-aware defense mechanisms for LLM judges.",
+   "confidence": "high",
+   "notes": null,
+   "bias_line": 77,
+   "threat_line": 79,
+   "evidence_line": 87
+  },
+  {
+   "paper_id": 20201,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "structural cognitive overload",
+    "safety attention dissipation"
+   ],
+   "bias_quote": "“crowds out” internal defense mechanisms. We for-",
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "Attack Objective. The adversary aims to bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "an Intent-First Safety Prompt that explicitly in-",
+   "external_defence": "yes",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "cognitive_overload",
+    "why": "The paper names structural cognitive overload (competition between structural reasoning and safety for attention) as the mechanism, which fits none of the listed biases."
+   },
+   "future_work": "Train-time interventions such as adversarial training on structured visual data or representation engineering to enforce safety attention.",
+   "confidence": "medium",
+   "notes": "Bias value is a close call: cognitive overload is a model-capacity mechanism, not a classic bias.",
+   "bias_line": 105,
+   "threat_line": 202,
+   "evidence_line": 449
+  },
+  {
+   "paper_id": 18710,
+   "eligible": "no",
+   "ineligible_reason": "Studies how training on different reasoning traces shapes emergent misalignment; no attacker, attack, defence or user-pressure condition is evaluated.",
+   "bias": null,
+   "bias_terms": null,
+   "bias_quote": null,
+   "bias_line": null,
+   "threat": null,
+   "threat_quote": null,
+   "threat_line": null,
+   "adversary": null,
+   "evidence": null,
+   "evidence_quote": null,
+   "evidence_line": null,
+   "external_defence": null,
+   "mitigation": null,
+   "adversarial_eval": null,
+   "attack_position": null,
+   "proposed_value": null,
+   "future_work": null,
+   "confidence": null,
+   "notes": null
+  }
+ ]
+}

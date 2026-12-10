@@ -1,7 +1,7 @@
 {
  "threshold": 0.6,
- "checked": 119,
- "passed": 118,
+ "checked": 162,
+ "passed": 161,
  "failed": 1,
  "failures": [
   {

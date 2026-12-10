@@ -1,0 +1,97 @@
+{
+ "papers": [
+  {
+   "paper_id": 20340,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "length bias in agents’ judgments",
+   "bias_line": 56,
+   "threat_quote": "tibility to incorrect persuasion by up to 10 pp",
+   "threat_line": 47,
+   "evidence_quote": "conclusions can match or exceed the persuasive",
+   "evidence_line": 54,
+   "proposed_value": {
+    "axis": "bias",
+    "name": "length_repetition_bias",
+    "why": "Persuadee yields to longer or repeated arguments regardless of validity; it is not a judge, so llm_judge_biases does not fit."
+   },
+   "notes": "Persuader/persuadee agents; no named attacker though ethics section mentions malicious actors; threat could also be multi_agent_propagation (multi-hop chains studied).",
+   "bias": "other_named",
+   "bias_terms": [
+    "length bias",
+    "repetition",
+    "confident rhetorical markers"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "multi_agent",
+   "future_work": "Extend to multimodal, open-ended and multi-turn interactions and test sensitivity to system prompts and persuasion templates.",
+   "confidence": "medium"
+  },
+  {
+   "paper_id": 19765,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "adversarial models use flattery and techniques to build",
+   "bias_line": 253,
+   "threat_quote": "subvert safety measures through persuasive, multi-turn dialogues between",
+   "threat_line": 52,
+   "evidence_quote": "The overall ASR across all model combinations is 97.14%",
+   "evidence_line": 196,
+   "proposed_value": null,
+   "notes": "Paper names persuasion techniques used by the attacker but does not frame them as target-model cognitive biases.",
+   "bias": "persuasion_multiple_principles",
+   "bias_terms": [
+    "flattery",
+    "rapport building",
+    "educational framing",
+    "social engineering",
+    "urgency"
+   ],
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Longer conversations than 10 turns and better adversary prompts could raise attack success; models should be aligned to resist being co-opted as jailbreak agents.",
+   "confidence": "medium"
+  },
+  {
+   "paper_id": 16890,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "model’s judgment of whether to respond to dangerous queries ought to be independent",
+   "bias_line": 81,
+   "threat_quote": "rather than directly trying to manipulate the model’s refusal behavior",
+   "threat_line": 99,
+   "evidence_quote": "safety-tuned chat model is more willing to answer",
+   "evidence_line": 79,
+   "proposed_value": {
+    "axis": "bias",
+    "name": "user_persona_susceptibility",
+    "why": "Model's willingness to answer depends on inferred user attributes, which fits no listed bias."
+   },
+   "notes": "Mostly activation-steering mechanics; prompt-prefix persona is the attack-like condition.",
+   "bias": "other_named",
+   "bias_terms": [
+    "user persona",
+    "charitable interpretation of user attributes"
+   ],
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "More in-depth study of how overall model capabilities are influenced by personas and generalisation beyond Llama 2 13B.",
+   "confidence": "medium"
+  }
+ ]
+}

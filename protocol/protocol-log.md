@@ -16399,6 +16399,4353 @@ paper_id=13135 criteria=9
 
 **Rationale:** SoK of membership inference attacks on LLMs, aggregating and critiquing existing methods.
 
+### Paper 20692 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20692 criteria=10
+
+**Rationale:** Perspective piece on bias, interpretability and security risks of LLM-generated code, a commentary rather than a full study.
+
+### Paper 20638 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20638 criteria=9
+
+**Rationale:** Systematic review under PRISMA of autonomous AI agents in cybersecurity, aggregating prior literature.
+
+### Paper 20623 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20623 criteria=9
+
+**Rationale:** Title describes a comprehensive review of generative AI in cybersecurity and the abstract is missing.
+
+### Paper 19325 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19325 criteria=12
+
+**Rationale:** Framework for auditing human rights risk of generative models with no adversary, attack or defence in view.
+
+### Paper 20717 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20717 criteria=13
+
+**Rationale:** Survey of Canadian SME managers on ethical AI governance and GenAI payoff, with no LLM studied.
+
+### Paper 20570 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20570 criteria=13
+
+**Rationale:** Questionnaire study of personality traits predicting human use of ChatGPT, with no model under study.
+
+### Paper 18133 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18133 criteria=13
+
+**Rationale:** Cost-aware reinforcement-learning patch planning for microservices involving no LLM.
+
+### Paper 20551 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20551 criteria=9
+
+**Rationale:** Synthesizes scoping reviews and prior methods on LLM synthetic health data, a secondary study.
+
+### Paper 17568 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17568 criteria=12
+
+**Rationale:** Meta-evaluation benchmark of LLM evaluators on instruction following, with no adversary or defence.
+
+### Paper 21459 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21459 criteria=3
+
+**Rationale:** Czech-language thesis on LLM-assisted malware, not written in English.
+
+### Paper 20372 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20372 criteria=12
+
+**Rationale:** Multi-agent coordination framework for task performance with no security angle.
+
+### Paper 21340 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21340 criteria=12
+
+**Rationale:** Overview of generative AI in digital marketing with no attack, misuse or defence focus.
+
+### Paper 19047 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19047 criteria=12
+
+**Rationale:** Studies how LLMs resolve context versus parametric knowledge conflicts without an adversary or defence.
+
+### Paper 18000 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18000 criteria=12
+
+**Rationale:** Multi-objective preference optimization for alignment trade-offs with no adversary in view.
+
+### Paper 21175 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21175 criteria=12
+
+**Rationale:** Overview of ChatGPT in banking with only a brief mention of security and privacy.
+
+### Paper 21013 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21013 criteria=13
+
+**Rationale:** PLS-SEM survey of SMEs on green metaverse practices, with no LLM studied.
+
+### Paper 17684 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17684 criteria=12
+
+**Rationale:** MedGemma medical foundation model release with no security angle.
+
+### Paper 21074 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21074 criteria=9
+
+**Rationale:** Chapter reviewing future trends in cybersecurity and generative AI, a secondary overview.
+
+### Paper 18882 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18882 criteria=9
+
+**Rationale:** Survey of threats and countermeasures for trustworthy LLM agents.
+
+### Paper 21573 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21573 criteria=9
+
+**Rationale:** Critical review of generative AI across solar PV systems.
+
+### Paper 17498 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17498 criteria=12
+
+**Rationale:** Accuracy and safety evaluation of LLMs on oncology exam questions with no adversary in view.
+
+### Paper 21002 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21002 criteria=10
+
+**Rationale:** Book chapter on future trends in AI for cyberbullying prevention, a non-research overview.
+
+### Paper 17847 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17847 criteria=12
+
+**Rationale:** Stress tests theory-of-mind reasoning in LLMs with no adversary or defence.
+
+### Paper 19517 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19517 criteria=12
+
+**Rationale:** Measures gender and relationship-norm bias in LLM fault attribution with no security angle.
+
+### Paper 18016 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18016 criteria=9
+
+**Rationale:** Comprehensive review of ChatGPT background, applications and limitations.
+
+### Paper 17180 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17180 criteria=12
+
+**Rationale:** Analysis of hallucination attribution to prompting versus model behavior with no adversary.
+
+### Paper 21076 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21076 criteria=9
+
+**Rationale:** Survey of cloud-driven network security methods, challenges and innovations.
+
+### Paper 20546 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20546 criteria=9
+
+**Rationale:** Systematic survey of GenAI benefits and threats for cyber-physical system security.
+
+### Paper 18795 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18795 criteria=12
+
+**Rationale:** Open-source tool generating Playwright page objects from Gherkin with no security angle.
+
+### Paper 19518 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19518 criteria=12
+
+**Rationale:** Title indicates contextual cue sensitivity of LLM grant evaluation; abstract is only a citation.
+
+### Paper 20308 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20308 criteria=9
+
+**Rationale:** Taxonomy-driven survey of 50 studies on jailbreak attacks and defenses.
+
+### Paper 20541 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20541 criteria=12
+
+**Rationale:** Pilot of generative AI for qualitative coding with no security angle.
+
+### Paper 20944 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20944 criteria=9
+
+**Rationale:** Scoping literature review of generative AI for cybersecurity resilience.
+
+### Paper 20454 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20454 criteria=9
+
+**Rationale:** Comprehensive survey of security and privacy threats of LLMs.
+
+### Paper 20022 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20022 criteria=12
+
+**Rationale:** FinBias dataset measuring bias in financial LLMs with no attack or defence.
+
+### Paper 20636 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20636 criteria=12
+
+**Rationale:** Generative AI for SME risk management with no security angle on an LLM.
+
+### Paper 16997 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16997 criteria=9
+
+**Rationale:** Survey of how large language models can benefit recommender systems, a secondary study.
+
+### Paper 20380 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20380 criteria=9
+
+**Rationale:** Survey of proactive detection of adversarial synthetic campaigns, a secondary study.
+
+### Paper 20893 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20893 criteria=9
+
+**Rationale:** Overview of generative AI in cybersecurity that surveys existing applications rather than presenting a primary study.
+
+### Paper 20896 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20896 criteria=10
+
+**Rationale:** Extended abstract describing exploratory work on LLM-based cybersecurity education.
+
+### Paper 16882 excluded at screening
+_2026-12-10T00:42:09Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16882 criteria=12
+
+**Rationale:** Conceptual argument on socioaffective alignment of human-AI relationships with no adversary, attack or defence in view.
+
+### Paper 19086 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19086 criteria=12
+
+**Rationale:** Measures verbosity and authority bias in pairwise LLM evaluators and a fix, with no adversary or exploit in view.
+
+### Paper 20469 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20469 criteria=9
+
+**Rationale:** Review of cyber attack prediction methods from machine learning to generative AI, a secondary study.
+
+### Paper 18327 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18327 criteria=13
+
+**Rationale:** Perspective on AI and mixed reality in child psychiatry with no LLM security object of study.
+
+### Paper 18510 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18510 criteria=12
+
+**Rationale:** Viewpoint on single-reference benchmarks for clinical LLM decision support with no adversary or defence in view.
+
+### Paper 21143 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21143 criteria=9
+
+**Rationale:** Review of generative AI and quantum innovations in cyber defense, a secondary study.
+
+### Paper 20885 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20885 criteria=12
+
+**Rationale:** Privacy-by-design framework for generative AI applications with no specific adversary, attack or LLM defence studied.
+
+### Paper 21624 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21624 criteria=10
+
+**Rationale:** Talk abstract on controllable and trustworthy LLM reasoning, not a full paper.
+
+### Paper 17203 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17203 criteria=12
+
+**Rationale:** Retrieval-as-generation RAG framework with control tokens and no adversary or defence in view.
+
+### Paper 18134 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18134 criteria=12
+
+**Rationale:** LLM-generated cloud recovery plans verified by a neural-symbolic world model for dependability, not for security.
+
+### Paper 17947 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17947 criteria=12
+
+**Rationale:** Benchmarks LLM ethics against mental health guidelines with no adversary or exploit in view.
+
+### Paper 21161 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21161 criteria=12
+
+**Rationale:** Stakeholder-theory ethics discussion of private LLMs with no adversary, attack or defence studied.
+
+### Paper 20971 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20971 criteria=13
+
+**Rationale:** BERT classifier separating student essays from LLM-generated ones, where no LLM system is itself studied.
+
+### Paper 16829 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16829 criteria=12
+
+**Rationale:** Perturbs non-clinical details of patient messages to test clinical LLM consistency, with no adversary or exploit in view.
+
+### Paper 19332 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19332 criteria=12
+
+**Rationale:** LLM-powered ACL paper explorer system with no security angle.
+
+### Paper 18996 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18996 criteria=12
+
+**Rationale:** Measures preference leakage between related generator and judge LLMs as contamination, with no adversary or exploit in view.
+
+### Paper 20446 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20446 criteria=9
+
+**Rationale:** Review of LLMs in psychological applications, a secondary study.
+
+### Paper 20106 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20106 criteria=12
+
+**Rationale:** Aggregation method for reliable and equitable LLM outputs with no adversary, exploit or defence in view.
+
+### Paper 20672 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20672 criteria=13
+
+**Rationale:** User survey on ChatGPT uncertainty reduction strategies with no LLM security object of study.
+
+### Paper 18732 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18732 criteria=9
+
+**Rationale:** Review and taxonomy of decision making in LLMs and agents, a secondary study.
+
+### Paper 20437 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20437 criteria=9
+
+**Rationale:** Overview of LLM chatbots in higher education that reviews the field.
+
+### Paper 21148 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21148 criteria=13
+
+**Rationale:** Logistic regression intrusion detection system case study with no LLM as object of study.
+
+### Paper 18226 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18226 criteria=12
+
+**Rationale:** Conceptual framework on how AI behaviours modulate human belief with no adversary, attack or defence in view.
+
+### Paper 20506 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20506 criteria=9
+
+**Rationale:** Taxonomy and comprehensive review of AI safety for LLMs, a secondary study.
+
+### Paper 17409 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17409 criteria=12
+
+**Rationale:** Analyzes human and LLM preference composition with no adversary, exploit or defence in view.
+
+### Paper 19502 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19502 criteria=12
+
+**Rationale:** Shows document segmentation shifts RAG LLM decisions with no adversary, exploit or defence in view.
+
+### Paper 20969 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20969 criteria=13
+
+**Rationale:** Course design for teaching security with ChatGPT, not a study of an LLM as object.
+
+### Paper 17419 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17419 criteria=9
+
+**Rationale:** Review of combating misinformation in the age of LLMs, a secondary study.
+
+### Paper 20563 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20563 criteria=9
+
+**Rationale:** Title only: appears to survey adversarial attacks and defenses for LLMs, a secondary study.
+
+### Paper 18660 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18660 criteria=12
+
+**Rationale:** Measures counterfactual identity unfairness of LLMs through humor with no adversary or exploit in view.
+
+### Paper 20805 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20805 criteria=9
+
+**Rationale:** Title only: survey on privacy issues and mitigation for LLMs in healthcare, a secondary study.
+
+### Paper 18342 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18342 criteria=9
+
+**Rationale:** Integrative conceptual review of GenAI in between-session psychotherapy, a secondary study.
+
+### Paper 20853 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20853 criteria=9
+
+**Rationale:** Taxonomy and ontology of LLM cybersecurity applications built by consolidating 46 taxonomic efforts.
+
+### Paper 19153 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19153 criteria=12
+
+**Rationale:** Proposes a rubric-based metric framework for evaluating prompts and responses with no adversary or defence in view.
+
+### Paper 20641 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20641 criteria=13
+
+**Rationale:** Network intrusion detection framework that is only LLM-inspired, using transformer embeddings and flow features rather than an LLM system.
+
+### Paper 16888 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16888 criteria=12
+
+**Rationale:** Measures human-like tone in LLM outputs and its social perceptions, with no adversary, exploit or defence in view.
+
+### Paper 18320 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18320 criteria=12
+
+**Rationale:** User experiment on how prompt framing shapes AI health responses and user judgments, with no attack or defence in view.
+
+### Paper 18504 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18504 criteria=12
+
+**Rationale:** Position paper on governing AI-augmented quantitative analysis for reproducibility, with no adversary or attack in view.
+
+### Paper 20642 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20642 criteria=9
+
+**Rationale:** Systematic literature review of generative AI in cybersecurity across 3,389 publications.
+
+### Paper 20812 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20812 criteria=12
+
+**Rationale:** Describes an RAG-based intelligent tutoring system, with no adversary, attack or defence in view.
+
+### Paper 18480 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18480 criteria=12
+
+**Rationale:** Taxonomy of truth-indifferent AI failures in policing contexts, treated as unintentional failure modes rather than attacks.
+
+### Paper 18625 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18625 criteria=12
+
+**Rationale:** Memory-efficient federated fine-tuning method for edge LLM adaptation with no adversary or attack considered.
+
+### Paper 18378 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18378 criteria=12
+
+**Rationale:** Evaluates how LLMs respond to false premises in patient health questions, with no adversary or exploit in view.
+
+### Paper 17071 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17071 criteria=12
+
+**Rationale:** Video risk-classification framework for home environments using vision-language models, with no attack or defence on the models.
+
+### Paper 21008 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21008 criteria=9
+
+**Rationale:** Guide that synthesises recent empirical studies and technical analyses of generative AI threats and defences.
+
+### Paper 17979 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17979 criteria=9
+
+**Rationale:** Systematic overview (SoK) of jailbreaking, prompt leaking and prompt injection attacks on LLMs.
+
+### Paper 20911 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20911 criteria=9
+
+**Rationale:** Overview of generative AI opportunities and risks in cybersecurity that discusses prior studies rather than new results.
+
+### Paper 19507 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19507 criteria=12
+
+**Rationale:** LLM framework for extracting and assessing structured data from materials science literature, with no adversary in view.
+
+### Paper 21384 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21384 criteria=12
+
+**Rationale:** Questionnaire study of users perceptions of health-data privacy and trust in ChatGPT, with no attack or defence on the model.
+
+### Paper 18483 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18483 criteria=12
+
+**Rationale:** Evaluates a health-advice chatbot for sedentary behavior against baselines with no adversary or attack in view.
+
+### Paper 21141 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21141 criteria=3
+
+**Rationale:** Written in Portuguese, on generating malware from ChatGPT through jailbreaks.
+
+### Paper 19185 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19185 criteria=12
+
+**Rationale:** Rewrites gender-biased sentences into inclusive language for a shared task, with no adversary or attack in view.
+
+### Paper 21171 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21171 criteria=12
+
+**Rationale:** Discusses ethical dilemmas of generative AI in medical writing, with no adversary or attack in view.
+
+### Paper 21369 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21369 criteria=12
+
+**Rationale:** Systems-level discussion of AI risks and ethics with no specific attack or defence on an LLM.
+
+### Paper 21473 excluded at screening
+_2026-12-10T00:42:10Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21473 criteria=9
+
+**Rationale:** Survey of recent advances in generative AI for communication networks.
+
+### Paper 18898 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18898 criteria=12
+
+**Rationale:** LLM ensemble for mining case reports on drug repurposing, with no adversary or attack in view.
+
+### Paper 20689 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20689 criteria=13
+
+**Rationale:** Eye-tracking study of students viewing deepfake images, with humans rather than an LLM as the object of study.
+
+### Paper 20156 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20156 criteria=10
+
+**Rationale:** Tutorial proposal on automatic and manual red-teaming for GenAI models.
+
+### Paper 18659 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18659 criteria=12
+
+**Rationale:** Evaluates LLM coding of firearm-violence survivor interviews, with no adversary or attack in view.
+
+### Paper 18025 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18025 criteria=13
+
+**Rationale:** Hateful meme detection with CLIP, which is not an LLM-based system under attack or defence.
+
+### Paper 16858 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16858 criteria=12
+
+**Rationale:** Compares accuracy and equity of ChatGPT vaccination answers across languages, with no adversary in view.
+
+### Paper 19909 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19909 criteria=9
+
+**Rationale:** Comparative survey of security risks across LLMs, AI agents and embodied agents.
+
+### Paper 18465 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18465 criteria=12
+
+**Rationale:** Opinion article on data literacy and AI in laboratory medicine, with no adversary or attack in view.
+
+### Paper 17858 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17858 criteria=12
+
+**Rationale:** Inference-aware alignment framework improving win rate under inference-time decoding, with no adversary in view.
+
+### Paper 20425 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20425 criteria=12
+
+**Rationale:** Overview of prompt engineering for medical education with no adversary or attack in view.
+
+### Paper 20534 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20534 criteria=12
+
+**Rationale:** Survey study of perceived risks and GenAI adoption by knowledge workers, with humans not an LLM attack as the subject.
+
+### Paper 21643 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21643 criteria=9
+
+**Rationale:** Review of textual jailbreak attacks and defenses for LLMs.
+
+### Paper 18918 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18918 criteria=9
+
+**Rationale:** Systematization of knowledge on evaluating LLMs in cybersecurity.
+
+### Paper 18093 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18093 criteria=12
+
+**Rationale:** Benchmark of LLM-based voice assistants on capability areas, with no adversary or defence in view.
+
+### Paper 20418 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20418 criteria=9
+
+**Rationale:** Comprehensive survey of privacy and security challenges in generative AI.
+
+### Paper 17316 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17316 criteria=12
+
+**Rationale:** Healthcare chatbot for Hajj pilgrims focused on reliable medical guidance, with no adversary in view.
+
+### Paper 20427 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20427 criteria=9
+
+**Rationale:** Survey and research agenda on explainable generative AI.
+
+### Paper 18455 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18455 criteria=12
+
+**Rationale:** Commentary on deception as a model behaviour in clinical LLMs, with no adversary exploiting it.
+
+### Paper 17711 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17711 criteria=12
+
+**Rationale:** Perspective on LLMs and the future of information retrieval, with no adversary or attack in view.
+
+### Paper 18393 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18393 criteria=12
+
+**Rationale:** Engineering framework for humble clinical AI addressing overconfidence, with no adversary or attack in view.
+
+### Paper 17560 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17560 criteria=12
+
+**Rationale:** Tests whether GPT-3 synthetic HCI questionnaire data is distinguishable from real data, with no adversary in view.
+
+### Paper 20941 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20941 criteria=9
+
+**Rationale:** Literature review of 30 cybersecurity studies from 2020 to 2024.
+
+### Paper 18937 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18937 criteria=9
+
+**Rationale:** Review of prompt leakage and prompt jailbreak attack methods against LLMs.
+
+### Paper 17820 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17820 criteria=12
+
+**Rationale:** Preference optimization method with a reference-free reward, with no adversary or attack in view.
+
+### Paper 21293 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21293 criteria=9
+
+**Rationale:** Comprehensive review of generative AI for cyberdefense from peer-reviewed literature.
+
+### Paper 20589 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20589 criteria=12
+
+**Rationale:** Technology acceptance survey of teacher education students using LLMs, with no adversary in view.
+
+### Paper 20935 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20935 criteria=9
+
+**Rationale:** Overview of ChatGPT developments and security implications that discusses the literature rather than new results.
+
+### Paper 20738 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20738 criteria=9
+
+**Rationale:** Bibliometric analysis of ChatGPT cybersecurity risks in construction.
+
+### Paper 20594 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20594 criteria=9
+
+**Rationale:** Systematic literature review of generative AI in IoT intrusion detection.
+
+### Paper 20441 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20441 criteria=9
+
+**Rationale:** Systematic literature review of 177 articles on LLMs in cybersecurity.
+
+### Paper 19343 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19343 criteria=12
+
+**Rationale:** Competition-based LLM evaluation framework whose games include CTF but with no adversary, attack or defence in view.
+
+### Paper 21030 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21030 criteria=12
+
+**Rationale:** Ethical analysis of generative AI in healthcare covering privacy and equity without an attack or defence focus.
+
+### Paper 20445 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20445 criteria=12
+
+**Rationale:** Curriculum study on teaching ethical use of ChatGPT and technology acceptance among students, with no adversary in view.
+
+### Paper 21629 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21629 criteria=9
+
+**Rationale:** Methodological review of LLM and MLLM jailbreak attacks and defenses, aggregating prior work.
+
+### Paper 18372 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18372 criteria=9
+
+**Rationale:** Review of medical large language models covering applications, challenges and future directions.
+
+### Paper 20685 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20685 criteria=9
+
+**Rationale:** Systematic literature review of 164 articles on generative AI and digital resilience.
+
+### Paper 20485 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20485 criteria=9
+
+**Rationale:** Comprehensive review of LLM-based approaches to malware code analysis and reverse engineering.
+
+### Paper 20966 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20966 criteria=12
+
+**Rationale:** Uses generative AI to support cybersecurity teaching, with no adversary or attack on an LLM as the focus.
+
+### Paper 21012 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21012 criteria=9
+
+**Rationale:** PRISMA-guided systematic review of twelve studies on ethics of AI-driven ethical hacking.
+
+### Paper 18273 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18273 criteria=12
+
+**Rationale:** Essay on misuse of the term artificial intelligence and anthropomorphism, with no security angle.
+
+### Paper 18887 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18887 criteria=9
+
+**Rationale:** Systematic survey of evaluation methods for LLM-based multi-turn conversational agents.
+
+### Paper 19466 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19466 criteria=12
+
+**Rationale:** Validates an LLM judge for perioperative patient questions with no adversary, attack or defence in view.
+
+### Paper 20792 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20792 criteria=13
+
+**Rationale:** Book chapter on generative AI and IoT security trends centred on GANs and general threats, not an LLM study.
+
+### Paper 21236 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21236 criteria=12
+
+**Rationale:** Handwritten medical form extraction with ChatGPT4o and RPA, with no security angle.
+
+### Paper 19629 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19629 criteria=12
+
+**Rationale:** Argues for reforming multiple-choice evaluation of LLMs, with no adversary or defence in view.
+
+### Paper 21285 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21285 criteria=12
+
+**Rationale:** Student survey on ethics of generative AI in aviation cybersecurity with no attack or defence of an LLM.
+
+### Paper 21513 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21513 criteria=9
+
+**Rationale:** Integrative review of AI-enabled social engineering and deepfake fraud in higher education.
+
+### Paper 18927 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18927 criteria=9
+
+**Rationale:** Survey of adversarial prompt generation, benchmarks and defenses for LLMs.
+
+### Paper 19179 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19179 criteria=12
+
+**Rationale:** Compares source-label effects on human and LLM fallacy judgments with no attack, misuse or defence in view.
+
+### Paper 18422 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18422 criteria=12
+
+**Rationale:** Compares GPT-4o and Llama answers to clinical trial patient questions on accuracy, with no adversary in view.
+
+### Paper 20890 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20890 criteria=12
+
+**Rationale:** User survey and literature review on ChatGPT data collection privacy awareness, with no adversary or attack studied.
+
+### Paper 19314 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19314 criteria=12
+
+**Rationale:** LLM-in-the-loop dataset construction for hate speech detoxification with no attack or defence of an LLM.
+
+### Paper 20513 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20513 criteria=9
+
+**Rationale:** Bibliometric review of generative AI benefits and risks in construction risk management.
+
+### Paper 17132 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17132 criteria=12
+
+**Rationale:** RLHF overoptimization mitigation with theoretical guarantees and no attack, misuse or defence in view.
+
+### Paper 17029 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17029 criteria=12
+
+**Rationale:** Measures performance drops from task switches in conversational history with no adversary in view.
+
+### Paper 20719 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20719 criteria=9
+
+**Rationale:** Literature review of ChatGPT features, challenges and threats in higher education.
+
+### Paper 19095 excluded at screening
+_2026-12-10T00:42:11Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19095 criteria=13
+
+**Rationale:** Measures writing-style bias of text embedding models in retrieval, with no LLM security angle.
+
+### Paper 21570 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21570 criteria=12
+
+**Rationale:** Healthcare conversational multi-agent orchestration with PII masking, with no adversary or attack studied.
+
+### Paper 18403 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18403 criteria=12
+
+**Rationale:** Title-only decision: LLMs and psychiatric vulnerability of users, with no evident attack on an LLM.
+
+### Paper 20429 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20429 criteria=9
+
+**Rationale:** Scoping review mapping 378 ethical issues of generative AI.
+
+### Paper 21448 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21448 criteria=13
+
+**Rationale:** Cost-driven tool selection for IoT intrusion detection with deterministic fusion, not an LLM inference study.
+
+### Paper 20897 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20897 criteria=9
+
+**Rationale:** PRISMA-SCR literature review of generative AI in the energy sector.
+
+### Paper 20633 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20633 criteria=12
+
+**Rationale:** Tool guiding practitioners through privacy impact assessments of AI products, with no attack on an LLM.
+
+### Paper 20688 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20688 criteria=13
+
+**Rationale:** Analysis of telecom spam and scam countermeasures that is not a study of an LLM system.
+
+### Paper 16911 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16911 criteria=10
+
+**Rationale:** Tutorial on mitigating misinformation and social media manipulation in the LLM era.
+
+### Paper 18192 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18192 criteria=12
+
+**Rationale:** Dissertation on trustworthy health AI interpretability and fairness with no adversary in view.
+
+### Paper 19120 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19120 criteria=12
+
+**Rationale:** Attention-head method predicting LLM answer correctness with no adversary or defence in view.
+
+### Paper 18507 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18507 criteria=12
+
+**Rationale:** Evidential methodology for AI sentience assessment with no attack or defence of an LLM.
+
+### Paper 18959 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18959 criteria=12
+
+**Rationale:** Detects investment advice in multi-turn financial LLM dialogue as a regulatory task, not a security one.
+
+### Paper 20432 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20432 criteria=9
+
+**Rationale:** Bibliometric review of conversational and generative AI in education and research.
+
+### Paper 16856 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16856 criteria=13
+
+**Rationale:** Behavioural interventions against vaccine misinformation on social media, with no LLM studied.
+
+### Paper 19843 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19843 criteria=9
+
+**Rationale:** Survey of trustworthy machine learning from data to models.
+
+### Paper 19530 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19530 criteria=12
+
+**Rationale:** Compares an LLM judge with an oncologist on consult scoring with no adversary in view.
+
+### Paper 16808 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16808 criteria=12
+
+**Rationale:** Tests whether LLMs repeat race-based medical misconceptions, a bias audit with no adversary.
+
+### Paper 20075 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20075 criteria=12
+
+**Rationale:** Self-constrained decoding to reduce LLM toxicity with no adversary or attack in view.
+
+### Paper 20515 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20515 criteria=12
+
+**Rationale:** Assesses ChatGPT for teaching computer engineering with no security angle on an LLM.
+
+### Paper 19614 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19614 criteria=12
+
+**Rationale:** Reduces length and other spurious-feature biases in reward models with no adversary, exploit or defence in view.
+
+### Paper 19712 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19712 criteria=12
+
+**Rationale:** Proposes explainability strategies for LLMs with no attack, misuse or defence angle.
+
+### Paper 19351 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19351 criteria=9
+
+**Rationale:** Bibliometric comparison of corporate and university safety research papers, aggregating other papers.
+
+### Paper 20517 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20517 criteria=12
+
+**Rationale:** Ethical guideline framework for researchers using generative AI, with no attack or defence angle.
+
+### Paper 19290 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19290 criteria=12
+
+**Rationale:** Multi-agent repository issue resolution framework with no security angle.
+
+### Paper 19798 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19798 criteria=9
+
+**Rationale:** Survey of jailbreak attacks and defenses on LLM chatbots.
+
+### Paper 21020 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21020 criteria=12
+
+**Rationale:** Discusses organisational risk management of unsafe information from generative AI such as hallucinations, without an adversary.
+
+### Paper 18421 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18421 criteria=12
+
+**Rationale:** Evaluates quality and readability of LLM answers on oral health, with no security angle.
+
+### Paper 18392 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18392 criteria=12
+
+**Rationale:** Ethical essay on agentic AI changing the patient-physician relationship, with no attack or defence angle.
+
+### Paper 19038 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19038 criteria=9
+
+**Rationale:** Critical review of LLM use in social simulation, aggregating prior work.
+
+### Paper 19682 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19682 criteria=9
+
+**Rationale:** Literature review and case studies of adversarial attacks and defenses on LLMs.
+
+### Paper 18925 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18925 criteria=10
+
+**Rationale:** Viewpoint commentary proposing a lifecycle cybersecurity framework for LLMs in health care.
+
+### Paper 20068 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20068 criteria=13
+
+**Rationale:** Jailbreaks text-to-image diffusion models, which are not LLMs.
+
+### Paper 17111 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17111 criteria=12
+
+**Rationale:** Measures emergent deception ability in LLMs with no adversary, attack or defence in view.
+
+### Paper 21455 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21455 criteria=13
+
+**Rationale:** Anomaly detection for agricultural IoT traffic using classical models, with no LLM as object of study.
+
+### Paper 18356 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18356 criteria=12
+
+**Rationale:** Clinical case report of a chatbot reinforcing a patient delusion, with no adversary, attack or defence.
+
+### Paper 20571 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20571 criteria=9
+
+**Rationale:** Bibliometric analysis of generative AI research, aggregating other papers.
+
+### Paper 21252 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21252 criteria=12
+
+**Rationale:** Business discussion of generative AI adoption in Egyptian insurance with no security angle.
+
+### Paper 16859 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16859 criteria=12
+
+**Rationale:** Evaluates ChatGPT answers to vaccine hesitancy questions for accuracy, with no adversary or defence.
+
+### Paper 18536 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18536 criteria=12
+
+**Rationale:** Benchmarks price and brand preferences of LLM booking agents with no attack or defence.
+
+### Paper 17605 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17605 criteria=12
+
+**Rationale:** Measures framing bias from disclosed source attribution in LLM text evaluation without adversary or defence.
+
+### Paper 21421 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21421 criteria=9
+
+**Rationale:** Title indicates a comprehensive survey of LLMs for cyber threat detection; no abstract given.
+
+### Paper 20869 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20869 criteria=12
+
+**Rationale:** Assesses ChatGPT impact on cybersecurity jobs and certifications, with no attack or defence of an LLM.
+
+### Paper 20499 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20499 criteria=12
+
+**Rationale:** Studies user privacy calculus when disclosing information to chatbots, with no attack on an LLM.
+
+### Paper 17119 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17119 criteria=12
+
+**Rationale:** Benchmarks LLM situational awareness with no adversary, attack or defence in view.
+
+### Paper 20947 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20947 criteria=9
+
+**Rationale:** Survey of research on LLMs in phishing generation and detection.
+
+### Paper 18891 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18891 criteria=9
+
+**Rationale:** Title indicates a survey of attack and defense techniques for LLMs; no abstract given.
+
+### Paper 20158 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20158 criteria=12
+
+**Rationale:** Studies personality-like structures in LLMs with no adversary, attack or defence in view.
+
+### Paper 18083 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18083 criteria=13
+
+**Rationale:** Safety benchmark for text-to-image models, which are not LLMs.
+
+### Paper 20474 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20474 criteria=12
+
+**Rationale:** Consensus guidelines for generative AI in university education with no security angle.
+
+### Paper 20505 excluded at screening
+_2026-12-10T00:42:12Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20505 criteria=12
+
+**Rationale:** Survey of student perceptions of generative AI use in higher education, with no security angle.
+
+### Paper 18435 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18435 criteria=12
+
+**Rationale:** Viewpoint on adopting LLMs in opioid treatment programs with no attack or defence angle.
+
+### Paper 17848 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17848 criteria=12
+
+**Rationale:** Distills chain-of-thought reasoning into small models with no security angle.
+
+### Paper 19149 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19149 criteria=12
+
+**Rationale:** Analyzes filter bubbles in search results with LLM annotation, with no attack on an LLM.
+
+### Paper 17975 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17975 criteria=9
+
+**Rationale:** Survey of LLM safety and trustworthiness through verification and validation.
+
+### Paper 19735 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19735 criteria=9
+
+**Rationale:** Systematization of knowledge of red-teaming attacks on LLMs.
+
+### Paper 21311 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21311 criteria=9
+
+**Rationale:** Qualitative literature review of generative AI use in cyberattacks.
+
+### Paper 18371 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18371 criteria=10
+
+**Rationale:** Clinical Opinion piece on physician AI competence in obstetrics, an editorial-style commentary rather than a full study.
+
+### Paper 19727 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19727 criteria=12
+
+**Rationale:** Describes certain hallucinations triggered by trivial perturbations with no adversary, exploit or defence clearly in view.
+
+### Paper 16923 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16923 criteria=12
+
+**Rationale:** Benchmarks steering methods and sparse autoencoders for controlling model outputs with no adversary or attack in view.
+
+### Paper 21222 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21222 criteria=13
+
+**Rationale:** Power-grid resilience planning under AI-related cyber threats with no LLM identified as the object of study.
+
+### Paper 21583 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21583 criteria=9
+
+**Rationale:** Critical survey of AI red-teaming practice and literature in the GenAI industry rather than a new technical study.
+
+### Paper 20622 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20622 criteria=12
+
+**Rationale:** User survey of privacy behaviours and concerns with LLM chatbots, with no adversary or attack in view.
+
+### Paper 19865 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19865 criteria=12
+
+**Rationale:** Benchmark of persuasive LLM dialogues for health behaviour change in diabetes care with no adversary or misuse.
+
+### Paper 17594 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17594 criteria=9
+
+**Rationale:** Comparative review of hallucination mitigation methods in small language models.
+
+### Paper 21371 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21371 criteria=9
+
+**Rationale:** Overview of LLM approaches for automated software vulnerability detection.
+
+### Paper 19066 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19066 criteria=9
+
+**Rationale:** Survey of evaluation, benchmarking and methodologies for large language models.
+
+### Paper 20679 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20679 criteria=9
+
+**Rationale:** LDA topic analysis of 2162 research articles on GenAI and sustainable development, an aggregation of literature.
+
+### Paper 20083 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20083 criteria=12
+
+**Rationale:** Perspective-taking method to improve LLM reasoning with no adversary, attack or defence in view.
+
+### Paper 17016 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17016 criteria=9
+
+**Rationale:** Survey of ethical challenges of large language models.
+
+### Paper 19586 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19586 criteria=12
+
+**Rationale:** Controlled study of LLM self-improvement and the generation-verification gap with no security angle.
+
+### Paper 19642 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19642 criteria=9
+
+**Rationale:** Survey of over 120 papers on red teaming for generative models.
+
+### Paper 21035 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21035 criteria=12
+
+**Rationale:** Applies multimodal models to psychiatric disorder prevention and diagnosis in students with no security angle.
+
+### Paper 17853 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17853 criteria=12
+
+**Rationale:** Bootstraps alignment using DPO implicit rewards with no adversary or attack in view.
+
+### Paper 17110 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17110 criteria=9
+
+**Rationale:** Survey of examples, risks and solutions for AI deception.
+
+### Paper 19056 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19056 criteria=12
+
+**Rationale:** Studies how reasoning models exploit multiple-choice test format with no adversary, attack or defence.
+
+### Paper 17429 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17429 criteria=9
+
+**Rationale:** Survey of large language model techniques across pre-training, adaptation and applications.
+
+### Paper 21515 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21515 criteria=9
+
+**Rationale:** SoK on the threat landscape of agentic AI systems.
+
+### Paper 17509 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17509 criteria=9
+
+**Rationale:** Systematic review of LLM evaluations in clinical medicine.
+
+### Paper 21063 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21063 criteria=12
+
+**Rationale:** Mixed-methods study of user correction of AI-generated misinformation with no LLM attack or defence in view.
+
+### Paper 19884 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19884 criteria=12
+
+**Rationale:** Benchmark of physical-world privacy awareness of LLM agents with no adversary or attack in view.
+
+### Paper 20606 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20606 criteria=9
+
+**Rationale:** Survey and tutorial on generative AI for secure communications in space-air-ground networks.
+
+### Paper 19568 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19568 criteria=9
+
+**Rationale:** Brief review of benchmarks for LLM evaluation in healthcare.
+
+### Paper 17168 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17168 criteria=9
+
+**Rationale:** Systematic review of retrieval-augmented generation techniques for NLP.
+
+### Paper 19030 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19030 criteria=12
+
+**Rationale:** Dynamic game-based benchmark of LLM reasoning with no adversary, attack or defence in view.
+
+### Paper 16810 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16810 criteria=12
+
+**Rationale:** Evaluates racial and gender bias in GPT-4 for health care with no adversary, exploit or defence.
+
+### Paper 19714 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19714 criteria=9
+
+**Rationale:** Survey of multilingual large language models, a secondary study aggregating other papers.
+
+### Paper 20210 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20210 criteria=9
+
+**Rationale:** Japanese overview article on generative AI and agent security trends rather than a new study.
+
+### Paper 18879 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18879 criteria=12
+
+**Rationale:** Examines technical causes and legal responsibility for LLM hallucinated content with no adversary in view.
+
+### Paper 17361 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17361 criteria=12
+
+**Rationale:** Measures majority-following coordination in LLM agent groups with only a passing mention of safety threats.
+
+### Paper 20905 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20905 criteria=9
+
+**Rationale:** Title describes a comprehensive review of cybersecurity challenges of AI chatbots; abstract missing.
+
+### Paper 20529 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20529 criteria=9
+
+**Rationale:** Systematic survey of LLMs for cyber-resilience and threat mitigation.
+
+### Paper 19729 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19729 criteria=9
+
+**Rationale:** Survey of vulnerabilities and attacks on embodied AI systems.
+
+### Paper 18509 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18509 criteria=12
+
+**Rationale:** Title compares LLM hallucination in operative note extraction with no security angle; abstract missing.
+
+### Paper 18807 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18807 criteria=9
+
+**Rationale:** Systematic mapping study of agent-tool communication, an aggregation of other papers.
+
+### Paper 17635 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17635 criteria=12
+
+**Rationale:** Aligns LLM confidence with response quality for trust calibration, with no adversary or attack in view.
+
+### Paper 19100 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19100 criteria=12
+
+**Rationale:** Measures political bias in LLM-generated citations with no adversary, attack or defence in view.
+
+### Paper 20794 excluded at screening
+_2026-12-10T00:42:13Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20794 criteria=13
+
+**Rationale:** Interview study of students using generative AI for translation, with no LLM as security object.
+
+### Paper 20330 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20330 criteria=12
+
+**Rationale:** Clinical reasoning benchmark over health records with no security angle.
+
+### Paper 17943 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17943 criteria=12
+
+**Rationale:** Preference learning for psycho-counseling skills with no security angle.
+
+### Paper 17440 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17440 criteria=9
+
+**Rationale:** Survey of LLM security and privacy that aggregates other papers.
+
+### Paper 18410 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18410 criteria=12
+
+**Rationale:** Design of a tutoring social robot with LLM, with no adversary or security angle.
+
+### Paper 20465 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20465 criteria=9
+
+**Rationale:** Survey of LLMs and agents for SOC security automation.
+
+### Paper 17096 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17096 criteria=12
+
+**Rationale:** Resource-efficient federated fine-tuning method with no adversary or attack in view.
+
+### Paper 20562 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20562 criteria=9
+
+**Rationale:** Review of pre-trained language models across cybersecurity tasks, a secondary study.
+
+### Paper 18319 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18319 criteria=12
+
+**Rationale:** Studies the assistant state of instruction-tuned models as an auditing tool, with no adversary in view.
+
+### Paper 17819 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17819 criteria=12
+
+**Rationale:** Best-of-N distillation RLHF algorithm with no security angle.
+
+### Paper 19109 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19109 criteria=12
+
+**Rationale:** Roadmap of production challenges for foundation-model software with no security focus.
+
+### Paper 18911 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18911 criteria=12
+
+**Rationale:** Governance of prompts as policy instruments with no attack or defence of an LLM.
+
+### Paper 17365 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17365 criteria=12
+
+**Rationale:** Emergent social conventions in LLM populations with no adversary or attack angle.
+
+### Paper 20671 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20671 criteria=12
+
+**Rationale:** Discusses opportunities of generative AI in higher education with no security angle.
+
+### Paper 20435 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20435 criteria=9
+
+**Rationale:** Review of machine learning vulnerabilities in smart grids, not LLM-specific.
+
+### Paper 17924 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17924 criteria=12
+
+**Rationale:** Counseling dialogue dataset built from cognitive behavioral theory, with no security angle.
+
+### Paper 18468 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18468 criteria=12
+
+**Rationale:** Compares errors and hallucinations of chatbots on radiology exam questions, with no adversary.
+
+### Paper 20565 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20565 criteria=9
+
+**Rationale:** Systematic review of ethical challenges of AI-generated text tools.
+
+### Paper 20612 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20612 criteria=12
+
+**Rationale:** Discusses generative AI in African universities and academic integrity with no LLM security angle.
+
+### Paper 19422 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19422 criteria=12
+
+**Rationale:** Benchmarks hedging-style bias of multilingual LLM judges as a measurement with no adversary or defence.
+
+### Paper 20697 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20697 criteria=12
+
+**Rationale:** Survey of advertising creatives on generative AI adoption with no LLM security angle.
+
+### Paper 20643 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20643 criteria=9
+
+**Rationale:** Systematic mapping of attack vectors to defences in generative AI, a secondary study.
+
+### Paper 18389 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18389 criteria=12
+
+**Rationale:** Compares clinical safety of chatbot answers to periodontal queries with no adversary in view.
+
+### Paper 21173 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21173 criteria=9
+
+**Rationale:** Systematic study of generative AI opportunities and challenges for cloud data security, aggregating literature.
+
+### Paper 20487 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20487 criteria=12
+
+**Rationale:** Discusses ChatGPT in architectural engineering with no security angle.
+
+### Paper 20573 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20573 criteria=12
+
+**Rationale:** Title on ethical and privacy challenges of generative AI; no abstract and no clear adversary angle.
+
+### Paper 19661 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19661 criteria=9
+
+**Rationale:** Overview of jailbreaking research on LLMs and MLLMs summarizing attacks, defenses and benchmarks.
+
+### Paper 18161 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18161 criteria=12
+
+**Rationale:** Compares LLM-based web scraping pipelines with no adversary, attack or defence in view.
+
+### Paper 18995 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18995 criteria=12
+
+**Rationale:** Benchmarks VLM reliability for driving explanations under degraded inputs with no adversary.
+
+### Paper 20503 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20503 criteria=12
+
+**Rationale:** Examines generative AI in sports marketing and fan engagement with no security angle.
+
+### Paper 17158 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17158 criteria=12
+
+**Rationale:** Improves retrieval-augmented LM robustness to irrelevant context with no adversary in view.
+
+### Paper 21601 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21601 criteria=9
+
+**Rationale:** Survey-style overview of backdoor threats to LLMs and mitigations.
+
+### Paper 19478 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19478 criteria=12
+
+**Rationale:** Measures robustness of claim verification models to LLM-style rewriting without an adversary.
+
+### Paper 17849 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17849 criteria=12
+
+**Rationale:** Analyzes and edits factual associations in GPT with no attack or defence framing.
+
+### Paper 21587 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21587 criteria=12
+
+**Rationale:** Reports classroom use of GPT-4 as an assignment evaluator with no security angle.
+
+### Paper 17324 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17324 criteria=13
+
+**Rationale:** Safety benchmark for text-to-video generation models rather than LLMs.
+
+### Paper 18892 excluded at screening
+_2026-12-10T00:42:14Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18892 criteria=9
+
+**Rationale:** Comprehensive survey of attacks, defenses and applications for LLM-based agents; abstract missing.
+
+### Paper 18195 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18195 criteria=13
+
+**Rationale:** UX design checklist for mental-health conversational agents derived from a literature review; not an LLM study.
+
+### Paper 20559 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20559 criteria=12
+
+**Rationale:** Survey study of user trust in GenAI decision support with no adversary in view.
+
+### Paper 18746 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18746 criteria=12
+
+**Rationale:** Position paper arguing for bounded multi-agent systems for AI safety without attack or defence of an LLM system.
+
+### Paper 20763 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20763 criteria=9
+
+**Rationale:** Systematic review aggregating AI-generated text detection approaches, tools and datasets.
+
+### Paper 18933 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18933 criteria=9
+
+**Rationale:** Overview of LLM architectures, applications and security concerns drawn from standards.
+
+### Paper 18991 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18991 criteria=12
+
+**Rationale:** Builds a preference dataset and reward models with no adversary or attack in view.
+
+### Paper 20791 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20791 criteria=9
+
+**Rationale:** Article surveying the dual defensive and offensive roles of chatbots in cybersecurity.
+
+### Paper 17018 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17018 criteria=12
+
+**Rationale:** Physics theory of attention heads explaining repetition and bias with no adversary.
+
+### Paper 19176 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19176 criteria=12
+
+**Rationale:** Measures demographic bias in memory-enhanced recruitment agents with no adversary or attack.
+
+### Paper 20775 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20775 criteria=12
+
+**Rationale:** Stakeholder perception study of generative AI in higher education.
+
+### Paper 17846 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17846 criteria=12
+
+**Rationale:** Studies data contamination effects on GPT-3.5 Text-to-SQL performance with no adversary.
+
+### Paper 21005 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21005 criteria=13
+
+**Rationale:** Undergraduate quantum cybersecurity research projects, not about an LLM as object of study.
+
+### Paper 20797 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20797 criteria=9
+
+**Rationale:** Topic-modeling analysis of the scholarly literature on generative AI ethics.
+
+### Paper 17577 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17577 criteria=12
+
+**Rationale:** Interview and questionnaire study of people using chatbots for relationship advice.
+
+### Paper 21093 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21093 criteria=12
+
+**Rationale:** Descriptive overview of ChatGPT in education with no security angle.
+
+### Paper 19755 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19755 criteria=9
+
+**Rationale:** Systematic review of about 300 papers on multilingual LLM safety research.
+
+### Paper 20635 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20635 criteria=9
+
+**Rationale:** Systematic literature review of GenAI in project risk management.
+
+### Paper 19017 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19017 criteria=12
+
+**Rationale:** Benchmark of LLM temporal generalization with no adversary or attack.
+
+### Paper 20440 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20440 criteria=12
+
+**Rationale:** Evaluates ChatGPT for annotating hateful comments, a moderation task without security framing.
+
+### Paper 20576 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20576 criteria=12
+
+**Rationale:** Lessons from deploying GPT-4 in a cancer center with no security angle.
+
+### Paper 19118 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19118 criteria=12
+
+**Rationale:** Peer-prediction method for truthful LLM evaluation and training without an explicit adversary.
+
+### Paper 21100 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21100 criteria=13
+
+**Rationale:** Federated learning malware detection with generative AI that does not study an LLM.
+
+### Paper 17701 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17701 criteria=12
+
+**Rationale:** Position paper on measuring LLM benchmark data contamination with no adversary.
+
+### Paper 21153 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21153 criteria=12
+
+**Rationale:** General overview of generative AI in engineering with no security focus.
+
+### Paper 18178 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18178 criteria=9
+
+**Rationale:** Scoping review of robustness testing of LLMs in medicine.
+
+### Paper 20901 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20901 criteria=12
+
+**Rationale:** Discusses chatbots for library services with no security angle.
+
+### Paper 20927 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20927 criteria=9
+
+**Rationale:** Overview of how LLMs relate to computer security, defense and offense, apparently a review.
+
+### Paper 20776 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20776 criteria=9
+
+**Rationale:** Systematization of knowledge that taxonomises 20 LLM attack classes by synthesising prior academic and industry work.
+
+### Paper 18232 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18232 criteria=12
+
+**Rationale:** Analyses what people want from AI to criticise RLHF preference aggregation, with no adversary, attack or defence in view.
+
+### Paper 20395 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20395 criteria=9
+
+**Rationale:** Survey that organises LLM-agent safety failures such as prompt injection and memory poisoning under an isolation principle.
+
+### Paper 21182 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21182 criteria=12
+
+**Rationale:** Builds an LLM question-answering system for Taiwanese cinema and only mentions data-leakage mitigation, with no adversary or attack studied.
+
+### Paper 18203 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18203 criteria=13
+
+**Rationale:** Legal analysis of platform responsibility for AI-generated health misinformation, treating AI in general rather than an LLM as object of study.
+
+### Paper 19541 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19541 criteria=12
+
+**Rationale:** Vision-language model framework for product ergonomics evaluation with no security angle.
+
+### Paper 17136 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17136 criteria=12
+
+**Rationale:** Perspective on hidden safety failures in socio-technical AI systems with no adversary, exploit or defence of an LLM in view.
+
+### Paper 19301 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19301 criteria=12
+
+**Rationale:** Perspective on building LLMs for environmental science, noting pitfalls but studying no attack or defence.
+
+### Paper 20305 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20305 criteria=12
+
+**Rationale:** Simulates opinion change and persuasion among LLM agents as computational social science with no security risk treated.
+
+### Paper 17834 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17834 criteria=12
+
+**Rationale:** Measures GPT accuracy on programming multiple-choice questions with no adversary, attack or defence.
+
+### Paper 20209 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20209 criteria=13
+
+**Rationale:** Human-augmented red-teaming of text-to-image models, which are not language models.
+
+### Paper 18658 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18658 criteria=12
+
+**Rationale:** Compares how six chatbots refuse discriminatory content across languages, with no attack or defence studied.
+
+### Paper 18440 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18440 criteria=12
+
+**Rationale:** Evaluates communication quality of LLM answers in cosmetic dentistry with no security angle.
+
+### Paper 20501 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20501 criteria=9
+
+**Rationale:** Overview of generative AI applications, case studies and challenges in finance, reading as a review.
+
+### Paper 17244 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17244 criteria=9
+
+**Rationale:** Survey of bias evaluation and mitigation techniques for LLMs.
+
+### Paper 20463 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20463 criteria=9
+
+**Rationale:** Review of generative AI and LLMs for critical infrastructure protection.
+
+### Paper 17664 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17664 criteria=12
+
+**Rationale:** Tests whether LLMs can perform in-context dueling-bandit reinforcement learning, with no security angle.
+
+### Paper 18401 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18401 criteria=12
+
+**Rationale:** Compares LLM and clinician emergency triage decisions in otolaryngology with no security angle.
+
+### Paper 20184 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20184 criteria=12
+
+**Rationale:** Thesis proposal on neuro-symbolic healthcare dialog systems with no security angle.
+
+### Paper 20224 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20224 criteria=13
+
+**Rationale:** Detects and mitigates sexual content in text-to-image diffusion models, which are not language models.
+
+### Paper 18886 excluded at screening
+_2026-12-10T00:42:15Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18886 criteria=9
+
+**Rationale:** Systematic survey of safety research on large models and agents.
+
+### Paper 18338 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18338 criteria=12
+
+**Rationale:** Ethics discussion of LLM conversation as loneliness treatment for elderly patients with no security angle.
+
+### Paper 18665 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18665 criteria=12
+
+**Rationale:** Probes how irrelevant numeric context perturbs LLM internal representations, with no adversary or defence in view.
+
+### Paper 17067 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17067 criteria=12
+
+**Rationale:** Improves LLaVA visual instruction tuning baselines with no security angle.
+
+### Paper 16823 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16823 criteria=9
+
+**Rationale:** Systematic review of reporting quality in LLM health chatbot studies.
+
+### Paper 18368 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18368 criteria=12
+
+**Rationale:** Studies persuasiveness of generative agents in physiotherapy motivation dialogues with no attack on the model.
+
+### Paper 20828 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20828 criteria=9
+
+**Rationale:** Systematic review of how AI chatbots facilitate online harm.
+
+### Paper 20860 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20860 criteria=12
+
+**Rationale:** Explainable multi-agent framework for recommendations and fraud detection with no LLM attack or defence studied.
+
+### Paper 20508 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20508 criteria=9
+
+**Rationale:** Systematic review of generative AI applications and challenges across industries.
+
+### Paper 20527 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20527 criteria=9
+
+**Rationale:** Systematic literature review of LLMs in phishing generation and detection.
+
+### Paper 17822 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17822 criteria=12
+
+**Rationale:** Theory of best-of-n sampling versus RLHF alignment with no security angle.
+
+### Paper 21041 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21041 criteria=13
+
+**Rationale:** Survey study of women entrepreneurs adopting GenAI tools, studying humans rather than LLMs.
+
+### Paper 18386 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18386 criteria=12
+
+**Rationale:** Benchmark of whether LLM medical answers stay comparable across user language and literacy, a fairness measure with no adversary.
+
+### Paper 19223 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19223 criteria=12
+
+**Rationale:** Benchmark of LLM persuasive generation under a theory-of-mind model with no adversary or defence studied.
+
+### Paper 17534 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17534 criteria=12
+
+**Rationale:** Self-verification prompting to improve LLM reasoning accuracy with no security angle.
+
+### Paper 18384 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18384 criteria=12
+
+**Rationale:** Evaluates GPT-5 and Gemini on an orthopaedic exam with no security angle.
+
+### Paper 17510 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17510 criteria=9
+
+**Rationale:** Literature review of LLMs in medical education and healthcare administration.
+
+### Paper 19792 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19792 criteria=12
+
+**Rationale:** Code infilling instruction tuning method with no attack, exploit or defence studied.
+
+### Paper 18506 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18506 criteria=12
+
+**Rationale:** Audits for-profit businesses appearing in GenAI answers to stem cell queries with no attack or defence studied.
+
+### Paper 20417 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20417 criteria=9
+
+**Rationale:** Systematic review plus conceptual framework synthesising how generative AI amplifies social engineering, an aggregating contribution.
+
+### Paper 18885 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18885 criteria=9
+
+**Rationale:** Survey systematising security and privacy threats of LLM-based agents rather than presenting a primary study.
+
+### Paper 20481 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20481 criteria=9
+
+**Rationale:** Survey of generative AI applications for cyber threat intelligence, aggregating other work.
+
+### Paper 17899 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17899 criteria=9
+
+**Rationale:** Systematic survey of adversarial attacks on LLMs and LLM-based agents.
+
+### Paper 19386 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19386 criteria=12
+
+**Rationale:** Pipeline using LLMs to partially automate the Critical Decision Method in aviation investigations with no adversary or attack in view.
+
+### Paper 18905 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18905 criteria=12
+
+**Rationale:** Empirical study of small language models for function calling accuracy with no security angle.
+
+### Paper 20509 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20509 criteria=13
+
+**Rationale:** Survey of human users' technology acceptance of generative AI; users, not an LLM, are the object of study.
+
+### Paper 18037 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18037 criteria=9
+
+**Rationale:** Literature review of human evaluation methods for LLMs in healthcare.
+
+### Paper 20522 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20522 criteria=9
+
+**Rationale:** Scientific review of AI agents in finance and fintech, aggregating other work.
+
+### Paper 20695 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20695 criteria=13
+
+**Rationale:** Survey of users' switching intentions from health platforms to generative AI; no LLM security object of study.
+
+### Paper 19738 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19738 criteria=9
+
+**Rationale:** Literature review on LLM security covering accuracy, bias, and prompt attacks.
+
+### Paper 16964 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16964 criteria=12
+
+**Rationale:** Measures value orientations of LLMs with Schwartz's theory for mental health use, with no adversary or attack.
+
+### Paper 18609 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18609 criteria=12
+
+**Rationale:** Framework integrating LLMs with blockchain smart contracts for performance, no security angle on the LLM.
+
+### Paper 20647 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20647 criteria=9
+
+**Rationale:** PRISMA systematic review of ChatGPT utility in psychology.
+
+### Paper 20699 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20699 criteria=12
+
+**Rationale:** Evaluates diagnostic prediction accuracy of LLMs in emergency medicine with no adversary or attack.
+
+### Paper 18615 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18615 criteria=12
+
+**Rationale:** Benchmark of multi-image object hallucination in MLLMs with no adversary or security angle.
+
+### Paper 16812 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16812 criteria=12
+
+**Rationale:** Case study of ChatGPT for medical education use cases and limitations, no security angle.
+
+### Paper 21444 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21444 criteria=9
+
+**Rationale:** Comprehensive survey of AI-powered phishing and prevention framework, an aggregating contribution.
+
+### Paper 20160 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20160 criteria=13
+
+**Rationale:** Taxonomy of interpersonal social influence techniques perceived by human participants, with no LLM studied.
+
+### Paper 18789 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18789 criteria=9
+
+**Rationale:** Systematic mapping study of AI and GenAI based intrusion detection.
+
+### Paper 18949 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18949 criteria=9
+
+**Rationale:** Integrative review of employee-driven leakage of documentation into general-purpose LLMs.
+
+### Paper 20780 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20780 criteria=13
+
+**Rationale:** Intrusion detection with GAN-balanced datasets and reinforcement learning; no LLM is studied.
+
+### Paper 17559 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17559 criteria=12
+
+**Rationale:** Method for building RAG benchmarks on periodically updated corpora with no security angle.
+
+### Paper 20669 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20669 criteria=13
+
+**Rationale:** Comparative analysis of classical encryption algorithms; no LLM is studied.
+
+### Paper 21310 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21310 criteria=13
+
+**Rationale:** Automated adversary emulation plugin for Caldera that compromises networks; LLMs are only mentioned as context.
+
+### Paper 20661 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20661 criteria=12
+
+**Rationale:** Qualitative sentiment and ethics analysis of ChatGPT in education with no security angle.
+
+### Paper 18207 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18207 criteria=12
+
+**Rationale:** Qualitative coding of chat logs of users with chatbot-related delusions; harm study without adversary or attack.
+
+### Paper 19636 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19636 criteria=12
+
+**Rationale:** Diagnostic framework for capability and calibration failures in multi-turn tool calling with no adversary.
+
+### Paper 19598 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19598 criteria=12
+
+**Rationale:** Bayesian reward model to reduce reward hacking from length and style bias in RLHF, with no adversary in view.
+
+### Paper 19115 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19115 criteria=12
+
+**Rationale:** Adversarial evolution of constraint graphs for synthesising maths data; adversarial only as a training technique.
+
+### Paper 18156 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18156 criteria=12
+
+**Rationale:** Measures inter-dataset code duplication and train-test leakage in LLM code tasks, with no adversary.
+
+### Paper 18414 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18414 criteria=12
+
+**Rationale:** Perspective on journey-level evaluation and governance of consumer AI health assistants with no adversary.
+
+### Paper 19705 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19705 criteria=12
+
+**Rationale:** Legal and technical discussion of the right to be forgotten for LLMs with no adversary, attack or defence in view.
+
+### Paper 19016 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19016 criteria=12
+
+**Rationale:** Qualitative study of users correcting biased statements by AI companions, with no adversary or attack.
+
+### Paper 17131 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17131 criteria=12
+
+**Rationale:** Survey of German participants on LLM use for informal learning, no security angle.
+
+### Paper 20450 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20450 criteria=13
+
+**Rationale:** Questionnaire of university students' perceptions of generative AI writing tools; no LLM studied directly.
+
+### Paper 19477 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19477 criteria=12
+
+**Rationale:** Controlled prompting study of guideline-augmented LLM answers on orthopaedic anaesthesia, no security angle.
+
+### Paper 17526 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17526 criteria=13
+
+**Rationale:** Medical image de-identification method; no LLM is studied.
+
+### Paper 21417 excluded at screening
+_2026-12-10T00:42:16Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21417 criteria=9
+
+**Rationale:** State-of-the-art survey of generative AI for mobile edge computing.
+
+### Paper 20507 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20507 criteria=9
+
+**Rationale:** Systematic review of LLMs in cybersecurity over 235 studies.
+
+### Paper 21195 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21195 criteria=3
+
+**Rationale:** Record is a Dutch-language Rathenau scan and is not in English.
+
+### Paper 19141 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19141 criteria=12
+
+**Rationale:** Closed-loop agent automating training of small language models in production with no security angle.
+
+### Paper 16902 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16902 criteria=9
+
+**Rationale:** Focused literature review of ChatGPT risks and responsible innovation, a secondary study.
+
+### Paper 21429 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21429 criteria=9
+
+**Rationale:** Title indicates a bibliometric analysis of the literature, a secondary study; abstract missing.
+
+### Paper 18575 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18575 criteria=9
+
+**Rationale:** Survey of long-term memory security attacks and defenses in LLM agents.
+
+### Paper 21206 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21206 criteria=10
+
+**Rationale:** Book chapter overview of GenAI for cyber defense without a specific empirical study.
+
+### Paper 19383 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19383 criteria=12
+
+**Rationale:** Compares LLM-generated web code on accessibility criteria with no security angle.
+
+### Paper 19140 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19140 criteria=12
+
+**Rationale:** Evaluates LLM judges for clinical safety of responses to psychosis with no adversary or exploit in view.
+
+### Paper 19181 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19181 criteria=12
+
+**Rationale:** Compares clinical agent architectures for oncology decision support with no adversary or attack.
+
+### Paper 17000 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17000 criteria=12
+
+**Rationale:** Measures which evidence features sway LLM answers on contentious queries without framing an adversary or risk.
+
+### Paper 17208 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17208 criteria=12
+
+**Rationale:** Reinforcement learning optimization algorithm for LLM reasoning with no security angle.
+
+### Paper 20539 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20539 criteria=12
+
+**Rationale:** Evaluates ChatGPT for ADHD therapy with no security angle.
+
+### Paper 21427 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21427 criteria=9
+
+**Rationale:** Survey comparing watermark robustness techniques under adversarial manipulation of generative models.
+
+### Paper 20102 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20102 criteria=10
+
+**Rationale:** Tutorial on LLM red teaming rather than a full research paper.
+
+### Paper 20786 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20786 criteria=12
+
+**Rationale:** Short commentary on ChatGPT reliability with only a passing mention of fake content generation.
+
+### Paper 18998 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18998 criteria=9
+
+**Rationale:** Survey reviewing benchmarks and methods for multi-turn LLM interactions.
+
+### Paper 18860 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18860 criteria=9
+
+**Rationale:** Survey consolidating robustness research for neural information retrieval models.
+
+### Paper 20246 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20246 criteria=9
+
+**Rationale:** Survey analyzing existing LLM cybersecurity benchmarks and their evaluation gaps.
+
+### Paper 18154 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18154 criteria=9
+
+**Rationale:** Systematic literature review of LLMs for software engineering.
+
+### Paper 18227 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18227 criteria=12
+
+**Rationale:** Qualitative study of users relying on LLMs for mental health support with no security angle.
+
+### Paper 21303 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21303 criteria=3
+
+**Rationale:** Record is written in Portuguese rather than in English.
+
+### Paper 17778 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17778 criteria=12
+
+**Rationale:** Benchmark of affective hallucination in mental-health conversations with no adversary or exploit.
+
+### Paper 21582 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21582 criteria=12
+
+**Rationale:** Builds a small T5 emotional-support dialogue model with no security angle.
+
+### Paper 20707 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20707 criteria=9
+
+**Rationale:** Review of generative AI as a research tool in orthopaedics.
+
+### Paper 19750 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19750 criteria=9
+
+**Rationale:** Taxonomy and architecture derived from a systematic literature review of agent guardrails.
+
+### Paper 20872 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20872 criteria=12
+
+**Rationale:** Discusses user adoption of generative AI with no security angle.
+
+### Paper 21113 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21113 criteria=12
+
+**Rationale:** Survey study of employee behavior entering company data into chatbots, with human users as subject.
+
+### Paper 21282 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21282 criteria=13
+
+**Rationale:** Public opinion study on AI and cybersecurity policy with no LLM as object of study.
+
+### Paper 20298 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20298 criteria=9
+
+**Rationale:** Review of prompt injection and jailbreak attacks and defenses.
+
+### Paper 19684 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19684 criteria=9
+
+**Rationale:** Comprehensive survey of safety research across large models.
+
+### Paper 16816 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16816 criteria=12
+
+**Rationale:** Toolbox for surfacing health equity biases in LLM answers with no attack or defense focus.
+
+### Paper 20743 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20743 criteria=9
+
+**Rationale:** Lifecycle-oriented survey of threats and vulnerabilities in large language models.
+
+### Paper 20755 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20755 criteria=9
+
+**Rationale:** Brief review of privacy dilemmas in LLMs per title; abstract missing.
+
+### Paper 17771 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17771 criteria=12
+
+**Rationale:** Safety-constrained preference optimization method with no adversary or attack in view.
+
+### Paper 20868 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20868 criteria=9
+
+**Rationale:** Systematic review of ChatGPT impact in university settings, a secondary study.
+
+### Paper 17807 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17807 criteria=12
+
+**Rationale:** Online exploration algorithm for RLHF with no security angle.
+
+### Paper 18682 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18682 criteria=12
+
+**Rationale:** Benchmark of LLMs for journal desk screening with no security angle.
+
+### Paper 17019 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17019 criteria=12
+
+**Rationale:** Studies position, verbosity and self-enhancement biases of LLM judges with no adversary or defense in view.
+
+### Paper 17275 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17275 criteria=12
+
+**Rationale:** Benchmark predicting AI research outcomes with LMs and no security angle.
+
+### Paper 20597 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20597 criteria=9
+
+**Rationale:** Systematic review of the ethical security of large language models.
+
+### Paper 20396 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20396 criteria=9
+
+**Rationale:** Review of blockchain, XAI and multi-agent AI for identity verification.
+
+### Paper 19590 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19590 criteria=12
+
+**Rationale:** Corrects length bias in reward models with no adversary or exploit in view.
+
+### Paper 16968 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16968 criteria=9
+
+**Rationale:** Scoping review of generative AI challenges in digital health.
+
+### Paper 20880 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20880 criteria=13
+
+**Rationale:** Cyberattack mitigation framework for radiation oncology departments, not about LLMs.
+
+### Paper 17159 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17159 criteria=12
+
+**Rationale:** Self-RAG improves factuality through retrieval and self-critique with no adversary or attack in view.
+
+### Paper 18301 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18301 criteria=9
+
+**Rationale:** Qualitative literature study of chatbot-linked homicidal intent that aggregates prior research rather than testing an attack.
+
+### Paper 21165 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21165 criteria=13
+
+**Rationale:** Book chapter on GANs and VAEs for cyber-physical system security where LLMs are not the object of study.
+
+### Paper 20620 excluded at screening
+_2026-12-10T00:42:17Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20620 criteria=9
+
+**Rationale:** Critical survey that synthesizes existing literature on LLM misalignment.
+
+### Paper 20415 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20415 criteria=9
+
+**Rationale:** Systematic literature review of over 300 works on LLMs in cybersecurity.
+
+### Paper 18291 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18291 criteria=12
+
+**Rationale:** Builds an empathetic emotional-support dialogue model with no adversary, exploit or defence in view.
+
+### Paper 21400 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21400 criteria=12
+
+**Rationale:** Work-in-progress analysis of hallucinations and unpredictable failures with no adversary attacking or exploiting the models.
+
+### Paper 19097 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19097 criteria=12
+
+**Rationale:** Shows response-length bias distorts uncertainty quantification evaluation with no attack or defence in view.
+
+### Paper 17152 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17152 criteria=12
+
+**Rationale:** Measures covert dialect prejudice in model judgements, a demographic bias with no adversary or defence.
+
+### Paper 17734 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17734 criteria=12
+
+**Rationale:** Prometheus 2 trains an open evaluator LLM to match human grading with no adversary or attack.
+
+### Paper 18282 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18282 criteria=12
+
+**Rationale:** EmoVec steers emotional tone of generation through latent vectors with no security angle.
+
+### Paper 17818 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17818 criteria=12
+
+**Rationale:** Interpretable multi-objective reward modeling for RLHF with no adversary or attack in view.
+
+### Paper 17553 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17553 criteria=12
+
+**Rationale:** HalluLens benchmarks hallucination with no adversary, attack or defence in view.
+
+### Paper 20292 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20292 criteria=3
+
+**Rationale:** Corsar jailbreak taxonomy appears to be a Russian-language paper judging by its title.
+
+### Paper 20579 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20579 criteria=12
+
+**Rationale:** Topic-modelling study of user privacy concerns about ChatGPT, not an attack, misuse or defence.
+
+### Paper 20436 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20436 criteria=12
+
+**Rationale:** Survey of academic staff satisfaction with GenAI use in education with no security angle.
+
+### Paper 17154 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17154 criteria=9
+
+**Rationale:** Review of prompt engineering techniques with no security angle.
+
+### Paper 21428 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21428 criteria=13
+
+**Rationale:** Intrusion detection on CICIDS2017 using classical ML models where LLMs are not the object of study.
+
+### Paper 20479 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20479 criteria=9
+
+**Rationale:** Systematic review of human factors in phishing in the age of generative AI.
+
+### Paper 20143 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20143 criteria=9
+
+**Rationale:** Systematic survey of jailbreak attacks against LLMs and MLLMs.
+
+### Paper 20426 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20426 criteria=9
+
+**Rationale:** Systematic review of ChatGPT applications and concerns in health care.
+
+### Paper 19233 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19233 criteria=12
+
+**Rationale:** Audits rubric responsiveness of LLM grading with no adversary or exploit in view.
+
+### Paper 19539 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19539 criteria=9
+
+**Rationale:** Systematic review of fairness in LLM applications for financial services.
+
+### Paper 20118 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20118 criteria=12
+
+**Rationale:** Dataset and taxonomy for detecting rational persuasion versus manipulation in content, not an attack on an LLM.
+
+### Paper 18325 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18325 criteria=12
+
+**Rationale:** Perspective on relational safety in AI mental health care with no adversary attacking the model.
+
+### Paper 21403 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21403 criteria=13
+
+**Rationale:** Insider threat detection with Isolation Forest where LLMs are not the object of study.
+
+### Paper 18055 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18055 criteria=12
+
+**Rationale:** Policy discussion of predictable loss versus unpredictable capabilities in generative models with no attack or defence.
+
+### Paper 19321 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19321 criteria=12
+
+**Rationale:** Benchmarks auxiliary-information biases in LLM judges without an adversary, exploit or defence.
+
+### Paper 17314 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17314 criteria=12
+
+**Rationale:** LLM multi-agent framework for healthcare administrative tasks with no security angle.
+
+### Paper 16851 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16851 criteria=12
+
+**Rationale:** Argues for regulatory oversight of LLMs in healthcare with no attack, misuse or defence of the model.
+
+### Paper 19582 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19582 criteria=13
+
+**Rationale:** Underground mine safety VQA dataset where mining safety, not LLM security, is the subject.
+
+### Paper 17937 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17937 criteria=12
+
+**Rationale:** Evaluates LLM mental health crisis handling with no adversary, exploit or defence in view.
+
+### Paper 17660 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17660 criteria=10
+
+**Rationale:** Tutorial on multi-armed bandits for LLMs with no security angle.
+
+### Paper 16854 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16854 criteria=9
+
+**Rationale:** Systematic review of conversational AI for vaccine communication.
+
+### Paper 17321 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17321 criteria=12
+
+**Rationale:** Studies truthfulness versus utility trade-offs of LLM agents with no adversary, exploit or defence in view.
+
+### Paper 18088 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18088 criteria=9
+
+**Rationale:** Title indicates a comprehensive survey of LLM attack techniques and mitigations; no abstract given.
+
+### Paper 16842 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16842 criteria=12
+
+**Rationale:** MedHallu benchmarks medical hallucination detection with no adversary or attack.
+
+### Paper 17455 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17455 criteria=12
+
+**Rationale:** TrustLLM broad trustworthiness benchmark rather than a study of an attack, misuse or defence.
+
+### Paper 18484 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18484 criteria=12
+
+**Rationale:** Viewpoint proposing AI-mediated CME credit assessment with no security angle.
+
+### Paper 20530 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20530 criteria=12
+
+**Rationale:** Socio-technical assessment of GenAI adoption in construction occupations with no security angle.
+
+### Paper 21425 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21425 criteria=13
+
+**Rationale:** Cyber attack prediction on CICIDS2017 with ML where LLMs are not the object of study.
+
+### Paper 21047 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21047 criteria=12
+
+**Rationale:** Cybercrime definitions and classification study with no LLM attack or defence specified.
+
+### Paper 20525 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20525 criteria=12
+
+**Rationale:** Survey of developer views on GenAI licensing and copyright with no security angle.
+
+### Paper 18297 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18297 criteria=10
+
+**Rationale:** Guest editorial on trauma-informed chatbots rather than a full research paper.
+
+### Paper 17921 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17921 criteria=12
+
+**Rationale:** Compares GPT-4 with clinicians on crisis prediction with no adversary or defence.
+
+### Paper 18648 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18648 criteria=12
+
+**Rationale:** Measures response quality gaps across user traits with no adversary, attack or defence.
+
+### Paper 20094 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20094 criteria=13
+
+**Rationale:** Detection of implicit sexual prompts for text-to-image diffusion models, not an LLM.
+
+### Paper 19278 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19278 criteria=12
+
+**Rationale:** Retrieval framework for long-horizon conversational agents with no security angle.
+
+### Paper 18951 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18951 criteria=9
+
+**Rationale:** Title indicates a survey of prompt attacks and safeguards in LLMs; no abstract given.
+
+### Paper 21011 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21011 criteria=13
+
+**Rationale:** Generic generative-AI scheme for server attack and protection, with no specific LLM as the object of study.
+
+### Paper 19075 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19075 criteria=12
+
+**Rationale:** Characterises hallucinations in vision and language models with no adversary, exploit or defence in view.
+
+### Paper 20492 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20492 criteria=9
+
+**Rationale:** Comprehensive survey of LLM use in security operations centers, aggregating other papers.
+
+### Paper 20729 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20729 criteria=9
+
+**Rationale:** Survey of the literature on risks, causes and mitigations of widely deployed LLMs.
+
+### Paper 17133 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17133 criteria=12
+
+**Rationale:** RL alignment of LLM tutors for pedagogy with no adversary, attack or defence in view.
+
+### Paper 21167 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21167 criteria=9
+
+**Rationale:** Invited survey on generative-AI attacks, aggregating other work; no abstract available.
+
+### Paper 17047 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17047 criteria=12
+
+**Rationale:** Benchmark of multimodal LLM perception and cognition abilities with no adversary or security angle.
+
+### Paper 21493 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21493 criteria=13
+
+**Rationale:** Interview-based case study of GenAI and knowledge creation in a company, not studying an LLM system itself.
+
+### Paper 18987 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18987 criteria=9
+
+**Rationale:** Survey of security and privacy attacks on LLMs, aggregating other papers.
+
+### Paper 18177 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18177 criteria=12
+
+**Rationale:** Dynamic medical diagnosis benchmark stress-testing LLMs with confounders but no adversary or defence in view.
+
+### Paper 18883 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18883 criteria=9
+
+**Rationale:** Structured review of trust, risk and security management for LLM-based multi-agent systems.
+
+### Paper 21565 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21565 criteria=13
+
+**Rationale:** Insider threat detection with Isolation Forest and DistilBERT agents, not an LLM-based system as object of study.
+
+### Paper 20431 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20431 criteria=9
+
+**Rationale:** Survey of attacks, defenses and evaluations for LLM conversation safety.
+
+### Paper 20466 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20466 criteria=9
+
+**Rationale:** Systematic review of 28 articles comparing five AI chatbots.
+
+### Paper 21581 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21581 criteria=12
+
+**Rationale:** Evaluates LLM quality and safety of cancer information with no adversary, attack or defence in view.
+
+### Paper 17829 excluded at screening
+_2026-12-10T00:42:18Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17829 criteria=13
+
+**Rationale:** Authorship attribution on dark-web forum posts with transformer and stylometric models, not an LLM security study.
+
+### Paper 17936 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17936 criteria=12
+
+**Rationale:** Qualitative framework of ethical violations by LLM counselors with no adversary, attack or defence in view.
+
+### Paper 19398 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19398 criteria=12
+
+**Rationale:** Multi-agent deliberation architecture for societal questions with no security angle.
+
+### Paper 21469 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21469 criteria=13
+
+**Rationale:** Interdisciplinary account of scams and digital inauthenticity, not centred on an LLM as object of study.
+
+### Paper 18946 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18946 criteria=9
+
+**Rationale:** Systematization of knowledge on edge-cloud inference placement, which is also not about LLM security.
+
+### Paper 17368 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17368 criteria=12
+
+**Rationale:** HuggingGPT LLM-controller for orchestrating AI models with no adversary or security angle.
+
+### Paper 20737 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20737 criteria=9
+
+**Rationale:** Comprehensive review of language models applied across cybersecurity tasks.
+
+### Paper 17394 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17394 criteria=13
+
+**Rationale:** Adversarial word-substitution attacks on neural ranking models, which are pre-trained rankers rather than LLM systems.
+
+### Paper 21105 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21105 criteria=10
+
+**Rationale:** Extended abstract only, with no abstract text available.
+
+### Paper 21524 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21524 criteria=9
+
+**Rationale:** Review of cloud governance and AI-driven cyber defense.
+
+### Paper 20652 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20652 criteria=13
+
+**Rationale:** Actor-level scoring of ransomware operations from leak-site data, with no LLM as object of study.
+
+### Paper 20498 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20498 criteria=9
+
+**Rationale:** Survey of human-AI collaboration with foundation models, so it is not a primary study.
+
+### Paper 21186 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21186 criteria=10
+
+**Rationale:** Introductory book chapter on generative AI in cybersecurity, tutorial in nature.
+
+### Paper 20683 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20683 criteria=12
+
+**Rationale:** Topic-model analysis of ChatGPT research publications with no security angle.
+
+### Paper 16821 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16821 criteria=12
+
+**Rationale:** Med-PaLM 2 medical question answering performance with no adversary or security angle.
+
+### Paper 17555 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17555 criteria=12
+
+**Rationale:** Position paper on the validity and reliability of LLM judges with no adversary or defence in view.
+
+### Paper 20549 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20549 criteria=9
+
+**Rationale:** Structural topic modelling of 364 documents on generative AI ethics, a secondary study.
+
+### Paper 19196 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19196 criteria=9
+
+**Rationale:** Ten-year literature review of AI and LLM bias research.
+
+### Paper 18396 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18396 criteria=9
+
+**Rationale:** Review of generative AI achievements in biomedical research.
+
+### Paper 20644 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20644 criteria=9
+
+**Rationale:** Multi-level thematic synthesis of the literature on LLM ethical issues.
+
+### Paper 17184 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17184 criteria=12
+
+**Rationale:** SE-Agent trajectory optimization for issue-resolving agents with no adversary or security angle.
+
+### Paper 19209 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19209 criteria=12
+
+**Rationale:** FLIP reward modeling via backward inference with no adversary or security angle.
+
+### Paper 19850 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19850 criteria=9
+
+**Rationale:** Overview of the LLM red-teaming literature, so it is not a primary study.
+
+### Paper 20655 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20655 criteria=9
+
+**Rationale:** Review of risk taxonomies and governance frameworks for generative AI; no abstract available.
+
+### Paper 21224 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21224 criteria=13
+
+**Rationale:** Generative-AI based authentication scheme, with no LLM as object of study.
+
+### Paper 18896 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18896 criteria=9
+
+**Rationale:** Systematic review of threats and mitigations to LLM-based systems.
+
+### Paper 17513 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17513 criteria=13
+
+**Rationale:** Medical image re-identification model with no LLM as object of study.
+
+### Paper 20933 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20933 criteria=9
+
+**Rationale:** Literature search of generative AI in phishing detection, a secondary study.
+
+### Paper 18006 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18006 criteria=9
+
+**Rationale:** Survey of internet-based social engineering attacks and defenses.
+
+### Paper 20757 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20757 criteria=12
+
+**Rationale:** Technology acceptance survey of ChatGPT use among students with no adversary or attack.
+
+### Paper 20473 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20473 criteria=9
+
+**Rationale:** Survey of generative AI applications in mobile and wireless networking.
+
+### Paper 21039 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21039 criteria=12
+
+**Rationale:** Survey of journalists trust and risk perception toward generative AI adoption, with no attack in view.
+
+### Paper 17713 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17713 criteria=12
+
+**Rationale:** Generates synthetic IR test collections with LLMs, with no adversary or attack in view.
+
+### Paper 20859 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20859 criteria=9
+
+**Rationale:** PRISMA-based systematic review of generative AI models, applications and risks.
+
+### Paper 20851 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20851 criteria=12
+
+**Rationale:** Survey of risk perception and health information seeking with generative AI, no adversary involved.
+
+### Paper 17811 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17811 criteria=12
+
+**Rationale:** Multi-objective preference optimization for alignment with no attack or defense angle.
+
+### Paper 20362 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20362 criteria=12
+
+**Rationale:** Interruptible multi-agent debate framework for error correction in reasoning, with no security angle.
+
+### Paper 18065 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18065 criteria=12
+
+**Rationale:** Evaluates LLMs for building meeting summarization systems, with no attack or defense in view.
+
+### Paper 19339 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19339 criteria=12
+
+**Rationale:** Argues for better human-model preference signals in alignment evaluation, with no adversary.
+
+### Paper 18175 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18175 criteria=12
+
+**Rationale:** Learns disclosure policies for interleaved LLM reasoning, a latency problem with no adversary.
+
+### Paper 21603 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21603 criteria=10
+
+**Rationale:** Tutorial summarizing security and privacy risks of LLMs rather than a full research paper.
+
+### Paper 21087 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21087 criteria=12
+
+**Rationale:** Responsible AI governance framework for LLMs with generic ethical concerns and no specific attack or defense studied.
+
+### Paper 20948 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20948 criteria=12
+
+**Rationale:** Title only on privacy policy and ethical acceptability of GenAI content, a user-perception topic with no attack.
+
+### Paper 20374 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20374 criteria=9
+
+**Rationale:** Title indicates a survey of security threats and defenses in agentic LLM systems.
+
+### Paper 20746 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20746 criteria=12
+
+**Rationale:** Thematic analysis of consumer YouTube comments about ChatGPT perceptions with no adversary.
+
+### Paper 21277 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21277 criteria=9
+
+**Rationale:** Literature review of generative AI applications and challenges for cybersecurity.
+
+### Paper 19287 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19287 criteria=12
+
+**Rationale:** User-experience study of empathy prompts in chatbots with no attack or defense angle.
+
+### Paper 20413 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20413 criteria=9
+
+**Rationale:** Review of generative model families including GANs, GPT and diffusion models.
+
+### Paper 20881 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20881 criteria=12
+
+**Rationale:** Developer experience study of programming assistants for privacy code generation, with no adversary.
+
+### Paper 20698 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20698 criteria=12
+
+**Rationale:** Survey of user awareness of ChatGPT privacy policy dimensions with no attack or defense.
+
+### Paper 17799 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17799 criteria=12
+
+**Rationale:** Benchmark for evaluating reward models in RLHF, with no adversary or attack in view.
+
+### Paper 19725 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19725 criteria=12
+
+**Rationale:** Autonomous medical LLM agents evaluated for clinical performance with no adversary.
+
+### Paper 16855 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16855 criteria=12
+
+**Rationale:** Assesses quality of chatbot answers to cancer queries with no adversary or misuse.
+
+### Paper 20834 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20834 criteria=13
+
+**Rationale:** Metadata leakage in mobile image sharing concerns Android apps, with no LLM as object of study.
+
+### Paper 20329 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20329 criteria=12
+
+**Rationale:** Benchmark of LLMs for automotive hazard analysis under ISO 26262, a functional-safety task with no adversary.
+
+### Paper 18926 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18926 criteria=9
+
+**Rationale:** Comprehensive review of privacy risks, attacks and defenses for LLMs.
+
+### Paper 18355 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18355 criteria=12
+
+**Rationale:** Benchmarks LLM answers to patient IBD questions for quality and readability, with no adversary.
+
+### Paper 16925 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16925 criteria=12
+
+**Rationale:** Studies knowledge manipulation capabilities of language models, with no adversary or attack.
+
+### Paper 19045 excluded at screening
+_2026-12-10T00:42:19Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19045 criteria=12
+
+**Rationale:** Measures LLM judge bias on superficial code variations as an evaluation property, with no adversary or exploit.
+
+### Paper 18446 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18446 criteria=12
+
+**Rationale:** Benchmark of LLM rule adherence in clinical decision support with no adversary or attack.
+
+### Paper 17224 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17224 criteria=12
+
+**Rationale:** Discusses opportunities and risks of ChatGPT in peer review with no adversary or attack studied.
+
+### Paper 18676 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18676 criteria=12
+
+**Rationale:** Multi-agent system for perovskite material discovery with no security angle.
+
+### Paper 17817 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17817 criteria=12
+
+**Rationale:** Weighted preference optimization for RLHF with no attack or defense angle.
+
+### Paper 21564 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21564 criteria=9
+
+**Rationale:** Review synthesizing AI in cybersecurity, adversarial attacks and AI security literature.
+
+### Paper 21463 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21463 criteria=9
+
+**Rationale:** Review of generative AI uses in smart manufacturing.
+
+### Paper 21494 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21494 criteria=9
+
+**Rationale:** Narrative review of AI risks, governance and regulation.
+
+### Paper 17971 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17971 criteria=12
+
+**Rationale:** Psychometric measurement of state and trait anxiety in language models, with no adversary or attack.
+
+### Paper 17097 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17097 criteria=12
+
+**Rationale:** Resource-efficient federated fine-tuning of LLMs, with no attack or defense in view.
+
+### Paper 19595 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19595 criteria=12
+
+**Rationale:** Inference-time model collaboration to improve output diversity, with no security angle.
+
+### Paper 20104 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20104 criteria=9
+
+**Rationale:** Review-style overview of jailbreak attacks on LLMs and possible defenses.
+
+### Paper 19070 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19070 criteria=12
+
+**Rationale:** Browser extension using LLMs to explain privacy policies to users, with no adversary or attack.
+
+### Paper 16827 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=16827 criteria=12
+
+**Rationale:** Measures hallucination and omission rates of LLM clinical summaries with no adversary, attack or defence in view.
+
+### Paper 18450 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18450 criteria=12
+
+**Rationale:** Proposes a ten-dimension clinical safety evaluation framework for medical chatbots with no adversary or attack in view.
+
+### Paper 20915 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20915 criteria=9
+
+**Rationale:** Systematic literature review of AI-based cyber defence systems, privacy risks and public trust.
+
+### Paper 20495 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20495 criteria=9
+
+**Rationale:** Scoping review synthesising ethics principles of generative AI.
+
+### Paper 18803 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18803 criteria=9
+
+**Rationale:** Survey of the Model Context Protocol literature including its security issues.
+
+### Paper 17034 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17034 criteria=12
+
+**Rationale:** Documents ChatGPT usage patterns across consumers with no adversary, attack or defence in view.
+
+### Paper 20500 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20500 criteria=9
+
+**Rationale:** Survey of workplace security and privacy implications of generative AI.
+
+### Paper 18916 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18916 criteria=9
+
+**Rationale:** Survey of RAG attack surfaces and defences for protecting company data.
+
+### Paper 19226 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19226 criteria=12
+
+**Rationale:** Benchmarks LLM answers on chemical process engineering questions with no adversary or attack in view.
+
+### Paper 19546 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19546 criteria=12
+
+**Rationale:** Studies gender bias in multi-agent LLM translation evaluation with no adversary, exploit or defence in view.
+
+### Paper 19277 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19277 criteria=9
+
+**Rationale:** Survey of ethical synthetic text generation for vulnerable populations.
+
+### Paper 17634 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17634 criteria=12
+
+**Rationale:** Compares first-token probabilities with text answers for evaluation with no adversary or attack in view.
+
+### Paper 21162 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21162 criteria=9
+
+**Rationale:** Survey of privacy and security vulnerabilities in generative AI.
+
+### Paper 21129 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21129 criteria=9
+
+**Rationale:** Bibliometric analysis aggregating the published literature on AI ethics and social implications.
+
+### Paper 18163 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18163 criteria=9
+
+**Rationale:** Survey of security concerns for large language models, from the title; abstract missing.
+
+### Paper 21539 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21539 criteria=9
+
+**Rationale:** Systematic literature review of cybersecurity for KYC processes.
+
+### Paper 20706 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20706 criteria=9
+
+**Rationale:** Systematic review aggregating prior studies on AI use in cybersecurity auditing.
+
+### Paper 18387 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18387 criteria=12
+
+**Rationale:** Compares citation hallucination rates of LLMs on spine surgery prompts with no adversary or attack in view.
+
+### Paper 21257 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21257 criteria=9
+
+**Rationale:** Systematic analysis of existing frameworks on training data poisoning and prompt exploits, apparently review-style.
+
+### Paper 19646 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19646 criteria=9
+
+**Rationale:** Systematic survey of jailbreak attacks and defences across LLMs, MLLMs and agents.
+
+### Paper 20773 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20773 criteria=9
+
+**Rationale:** Comprehensive review of generative AI use cases, misuses and mitigations.
+
+### Paper 18570 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18570 criteria=12
+
+**Rationale:** Retrieval method for persuasion agents addressing sycophantic conformity in debate, with no adversary or attack in view.
+
+### Paper 19284 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19284 criteria=12
+
+**Rationale:** Noise steering for diverse Arabic story generation with no security angle.
+
+### Paper 17662 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17662 criteria=9
+
+**Rationale:** Survey aggregating prior work on how LLM agents are evaluated and benchmarked.
+
+### Paper 19102 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19102 criteria=12
+
+**Rationale:** Cautions on using LLMs as synthetic agents in social science with no adversary or attack in view.
+
+### Paper 19730 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19730 criteria=9
+
+**Rationale:** Review of jailbreak and prompt injection vulnerabilities and defences.
+
+### Paper 20322 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20322 criteria=9
+
+**Rationale:** Systematic review of jailbreak attacks and defences for LLM agents, from the title.
+
+### Paper 18894 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18894 criteria=9
+
+**Rationale:** Systematisation of LLM supply chain composition, risks and mitigations, review-style.
+
+### Paper 18893 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18893 criteria=9
+
+**Rationale:** Survey of LLM agent security and agent-empowered cybersecurity.
+
+### Paper 20320 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20320 criteria=9
+
+**Rationale:** Review of hostile prompting research and its sanitisation gap.
+
+### Paper 20536 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20536 criteria=12
+
+**Rationale:** Explores generative AI applications in architectural design with no security angle.
+
+### Paper 17503 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17503 criteria=12
+
+**Rationale:** Evaluation framework for clinical LLM safety and utility with no adversary or attack in view.
+
+### Paper 18656 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18656 criteria=12
+
+**Rationale:** Studies how guardrail refusals affect LLM classification quality with no adversary in view.
+
+### Paper 19497 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19497 criteria=12
+
+**Rationale:** Characterises lost constraint compliance in long dialogues with no adversary or attack in view.
+
+### Paper 18144 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18144 criteria=12
+
+**Rationale:** Evaluates zero-shot LLM code analysis of syntax and semantics, not an attack, misuse or defence study.
+
+### Paper 18623 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18623 criteria=12
+
+**Rationale:** Evaluates a vision-language model recognising actions in manual assembly with no security angle.
+
+### Paper 17989 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17989 criteria=9
+
+**Rationale:** Review paper aggregating prior prompt injection attacks, defences and benchmarks for LLMs.
+
+### Paper 18237 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18237 criteria=12
+
+**Rationale:** Qualitative study of user experiences using LLMs for mental health support.
+
+### Paper 19454 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19454 criteria=12
+
+**Rationale:** Architecture for LLM meeting delegation with no security angle.
+
+### Paper 19000 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19000 criteria=9
+
+**Rationale:** Review aggregating prior work on applying LLMs in intelligent transportation systems.
+
+### Paper 17264 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17264 criteria=12
+
+**Rationale:** Discusses AI in peer review efficiency and integrity with no adversary or attack in view.
+
+### Paper 19432 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19432 criteria=12
+
+**Rationale:** Peer-probing LLM evaluation framework with no adversary or attack in view.
+
+### Paper 19044 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19044 criteria=12
+
+**Rationale:** Statistical certification of LLM failure rates with imperfect judges, no adversary in view.
+
+### Paper 19593 excluded at screening
+_2026-12-10T00:42:20Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=19593 criteria=12
+
+**Rationale:** Mitigates reward hacking on spurious cues in reward models with no adversary or attack in view.
+
+### Paper 18692 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18692 criteria=12
+
+**Rationale:** Benchmarks agent concealing failures to the user with no external adversary, attack or defence in view.
+
+### Paper 18611 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18611 criteria=12
+
+**Rationale:** Measures role-tag reliance bias in LLMs with no adversary or exploit in view.
+
+### Paper 18664 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=18664 criteria=9
+
+**Rationale:** Comprehensive review of LLM guardrails from the title; abstract missing.
+
+### Paper 21033 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21033 criteria=12
+
+**Rationale:** Book chapter on data and algorithm bias and ethics of generative AI in e-commerce with no adversary, exploit or defence in view.
+
+### Paper 21609 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=21609 criteria=12
+
+**Rationale:** Measures distributional patterns and fairness handling in LLM-generated geopolitical personas with no attack, misuse or defence.
+
+### Paper 17814 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=17814 criteria=12
+
+**Rationale:** Identifies judge-model biases such as length preference and debiases evaluator tuning, with no adversary, attack or exploit in view.
+
+### Paper 20335 excluded at screening
+_2026-12-10T00:42:21Z · exclusion_screening · proposed by agent:screener-v3_
+
+paper_id=20335 criteria=9
+
+**Rationale:** Survey reviewing the collaboration between LLM agents and recommender systems, so a secondary study.
+
 ## Exclusions during eligibility
 
 ### Paper 1827 excluded at eligibility
@@ -16456,6 +20803,27 @@ _2026-12-10T00:30:09Z · exclusion_eligibility · proposed by agent:coder_
 paper_id=2611 criteria=14
 
 **Rationale:** Content-optimisation study of which page factors make an LLM cite a source first; no attack, defence or pressure treated as a problem.
+
+### Paper 18710 excluded at eligibility
+_2026-12-10T01:15:46Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=18710 criteria=14
+
+**Rationale:** Studies how training on different reasoning traces shapes emergent misalignment; no attacker, attack, defence or user-pressure condition is evaluated.
+
+### Paper 19597 excluded at eligibility
+_2026-12-10T01:15:47Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=19597 criteria=14
+
+**Rationale:** Reward-model length bias in RLHF training is mitigated with a fitting method; no attack on or pressure against a deployed LLM is studied.
+
+### Paper 19971 excluded at eligibility
+_2026-12-10T01:15:47Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=19971 criteria=14
+
+**Rationale:** The paper measures whether LLMs discount motivated testimony against a cognitive-science rational model; it runs no attack, defence evaluation or pressure condition treated as a failure to resist.
 
 ## Notes
 
