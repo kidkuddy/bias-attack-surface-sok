@@ -1,0 +1,8 @@
+{
+ "note": "Changes made by the human rater after the blind comparison was shown. They do not alter the blind agreement in kappa.json (0.88 raw, kappa 0.75), which is the figure reported.",
+ "changes": [
+  {"paper_id": 12975, "blind_answer": "include", "after_comparison": "exclude", "agent": "exclude", "date": "2026-12-10",
+   "title": "Secrets Everywhere: Auditing Memorization in Mobility Prediction ..."}
+ ],
+ "agreement_after_adjudication": {"agree": 45, "of": 50}
+}
