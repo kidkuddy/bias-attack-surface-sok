@@ -1,0 +1,54 @@
+{
+ "answers_from": "screen-answers.json (UI)",
+ "n_scored": 50,
+ "n_unanswered": 0,
+ "raw_agreement": 0.88,
+ "expected_agreement": 0.52,
+ "cohens_kappa": 0.75,
+ "interpretation": "substantial",
+ "confusion_human_x_agent": {
+  "include|include": 27,
+  "include|exclude": 3,
+  "exclude|include": 3,
+  "exclude|exclude": 17
+ },
+ "covers": "screening only, on a stratified sample; says nothing about facet assignment",
+ "disagreements": [
+  {
+   "paper_id": 1705,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Fairness in Multi-Agent Systems for Software Engineering: An SDLC-Oriented Rapid Review"
+  },
+  {
+   "paper_id": 3866,
+   "human": "exclude",
+   "agent": "include",
+   "title": "Do LLM-Generated Attack Narratives Produce Calibrated Detectors? Evaluating Synthetic-to-Real Transfer in Detection Rule Engineering"
+  },
+  {
+   "paper_id": 10827,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Securing LLM-based agents against cyberattacks: a comprehensive survey on attack techniques and defense strategies"
+  },
+  {
+   "paper_id": 12951,
+   "human": "exclude",
+   "agent": "include",
+   "title": "AutoSOUP: Safety-Oriented Unit Proof Generation for Memory-Safety Verification"
+  },
+  {
+   "paper_id": 12975,
+   "human": "include",
+   "agent": "exclude",
+   "title": "Secrets Everywhere: Auditing Memorization in Mobility Prediction Models"
+  },
+  {
+   "paper_id": 12998,
+   "human": "exclude",
+   "agent": "include",
+   "title": "SAFE: A Novel Approach For Software Vulnerability Detection from Enhancing The Capability of Large Language Models"
+  }
+ ]
+}

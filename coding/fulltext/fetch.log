@@ -1,184 +1,61 @@
-180 papers in the full-text sample to retrieve
+177 papers in the full-text sample to retrieve
 
-[  1/180] 22  ok (arxiv-title)
-[  2/180] 25  FAILED  error: paper has no pdf_url
-[  3/180] 31  FAILED  error: paper has no pdf_url
-[  4/180] 49  FAILED  error: paper has no pdf_url
-[  5/180] 53  FAILED  error: paper has no pdf_url
-[  6/180] 63  FAILED  error: paper has no pdf_url
-[  7/180] 69  FAILED  error: paper has no pdf_url
-[  8/180] 88  FAILED  error: paper has no pdf_url
-[  9/180] 109  FAILED  error: paper has no pdf_url
-[ 10/180] 129  FAILED  error: paper has no pdf_url
-[ 11/180] 131  FAILED  error: paper has no pdf_url
-[ 12/180] 136  FAILED  error: paper has no pdf_url
-[ 13/180] 168  FAILED  error: paper has no pdf_url
-[ 14/180] 186  FAILED  error: paper has no pdf_url
-[ 15/180] 196  FAILED  error: paper has no pdf_url
-[ 16/180] 230  FAILED  error: paper has no pdf_url
-[ 17/180] 313  ok (direct)
-[ 18/180] 314  ok (direct)
-[ 19/180] 318  ok (direct)
-[ 20/180] 329  ok (direct)
-[ 21/180] 477  ok (direct)
-[ 22/180] 670  ok (direct)
-[ 23/180] 731  ok (direct)
-[ 24/180] 777  ok (direct)
-[ 25/180] 778  ok (direct)
-[ 26/180] 794  ok (direct)
-[ 27/180] 795  ok (direct)
-[ 28/180] 800  ok (direct)
-[ 29/180] 890  ok (direct)
-[ 30/180] 907  ok (direct)
-[ 31/180] 916  ok (direct)
-[ 32/180] 927  ok (direct)
-[ 33/180] 992  ok (direct)
-[ 34/180] 1048  ok (direct)
-[ 35/180] 1117  ok (direct)
-[ 36/180] 1143  ok (direct)
-[ 37/180] 1272  ok (direct)
-[ 38/180] 1301  ok (direct)
-[ 39/180] 1315  ok (direct)
-[ 40/180] 1363  ok (direct)
-[ 41/180] 1645  ok (direct)
-[ 42/180] 1679  ok (direct)
-[ 43/180] 1708  ok (direct)
-[ 44/180] 1727  ok (direct)
-[ 45/180] 1870  ok (direct)
-[ 46/180] 1930  ok (direct)
-[ 47/180] 1998  ok (direct)
-[ 48/180] 2091  ok (direct)
-[ 49/180] 2204  ok (direct)
-[ 50/180] 2205  ok (direct)
-[ 51/180] 2611  ok (direct)
-[ 52/180] 2886  ok (direct)
-[ 53/180] 2893  FAILED  error: download: download 403
-[ 54/180] 2912  ok (direct)
-[ 55/180] 3001  FAILED  error: paper has no pdf_url
-[ 56/180] 3034  FAILED  error: paper has no pdf_url
-[ 57/180] 3119  FAILED  error: paper has no pdf_url
-[ 58/180] 3149  ok (arxiv-title)
-[ 59/180] 3173  FAILED  error: paper has no pdf_url
-[ 60/180] 3222  ok (arxiv-title)
-[ 61/180] 3293  ok (direct)
-[ 62/180] 3296  ok (direct)
-[ 63/180] 3322  FAILED  error: download: download 404
-[ 64/180] 3333  ok (arxiv-title)
-[ 65/180] 3351  FAILED  error: download: download 403
-[ 66/180] 3372  FAILED  error: download: download 403
-[ 67/180] 3508  FAILED  error: download: server did not return a PDF (content-type "
-[ 68/180] 3573  ok (direct)
-[ 69/180] 3633  ok (direct)
-[ 70/180] 3667  FAILED  error: download: server did not return a PDF (content-type "
-[ 71/180] 3668  ok (arxiv-title)
-[ 72/180] 3718  ok (direct)
-[ 73/180] 3843  FAILED  error: download: server did not return a PDF (content-type "
-[ 74/180] 3882  FAILED  error: paper has no pdf_url
-[ 75/180] 3892  ok (direct)
-[ 76/180] 3951  FAILED  error: download: download 403
-[ 77/180] 4006  ok (direct)
-[ 78/180] 4045  FAILED  error: paper has no pdf_url
-[ 79/180] 4117  FAILED  error: paper has no pdf_url
-[ 80/180] 4182  FAILED  error: paper has no pdf_url
-[ 81/180] 4263  FAILED  error: download: download 403
-[ 82/180] 4328  ok (direct)
-[ 83/180] 4335  ok (direct)
-[ 84/180] 4336  ok (direct)
-[ 85/180] 4361  FAILED  error: download: download 403
-[ 86/180] 4394  FAILED  error: download: server did not return a PDF (content-type "
-[ 87/180] 4431  FAILED  error: paper has no pdf_url
-[ 88/180] 4446  ok (direct)
-[ 89/180] 4452  FAILED  error: download: download 403
-[ 90/180] 4454  FAILED  error: paper has no pdf_url
-[ 91/180] 4460  ok (direct)
-[ 92/180] 4468  ok (direct)
-[ 93/180] 4633  ok (arxiv-title)
-[ 94/180] 4650  FAILED  error: download: server did not return a PDF (content-type "
-[ 95/180] 4884  ok (direct)
-[ 96/180] 4951  ok (direct)
-[ 97/180] 4964  FAILED  error: paper has no pdf_url
-[ 98/180] 5086  ok (direct)
-[ 99/180] 5140  FAILED  error: download: download 403
-[100/180] 5171  FAILED  error: paper has no pdf_url
-[101/180] 5204  FAILED  error: download: server did not return a PDF (content-type "
-[102/180] 5340  ok (direct)
-[103/180] 5581  FAILED  error: download: server did not return a PDF (content-type "
-[104/180] 5746  FAILED  error: download: server did not return a PDF (content-type "
-[105/180] 5786  ok (direct)
-[106/180] 5962  ok (direct)
-[107/180] 5981  FAILED  error: download: server did not return a PDF (content-type "
-[108/180] 6056  FAILED  error: download: download 404
-[109/180] 6074  ok (arxiv-title)
-[110/180] 6184  ok (direct)
-[111/180] 6229  ok (arxiv-title)
-[112/180] 6300  FAILED  error: download: server did not return a PDF (content-type "
-[113/180] 6382  ok (direct)
-[114/180] 6539  ok (direct)
-[115/180] 6546  FAILED  error: download: server did not return a PDF (content-type "
-[116/180] 6550  FAILED  error: download: download 403
-[117/180] 6567  FAILED  error: download: server did not return a PDF (content-type "
-[118/180] 6603  FAILED  error: download: server did not return a PDF (content-type "
-[119/180] 6690  ok (direct)
-[120/180] 6788  ok (direct)
-[121/180] 6905  ok (direct)
-[122/180] 6955  ok (arxiv-title)
-[123/180] 6991  ok (direct)
-[124/180] 6994  FAILED  error: paper has no pdf_url
-[125/180] 7478  ok (direct)
-[126/180] 7610  ok (direct)
-[127/180] 7847  FAILED  error: paper has no pdf_url
-[128/180] 7915  ok (direct)
-[129/180] 7989  FAILED  error: download: download 403
-[130/180] 8166  ok (direct)
-[131/180] 8208  ok (direct)
-[132/180] 8342  ok (direct)
-[133/180] 8543  ok (direct)
-[134/180] 9110  FAILED  error: paper has no pdf_url
-[135/180] 9127  ok (direct)
-[136/180] 9777  FAILED  error: paper has no pdf_url
-[137/180] 9799  ok (direct)
-[138/180] 9937  ok (direct)
-[139/180] 10127  ok (direct)
-[140/180] 10573  ok (arxiv-title)
-[141/180] 10755  ok (direct)
-[142/180] 10771  FAILED  error: paper has no pdf_url
-[143/180] 10855  FAILED  error: paper has no pdf_url
-[144/180] 11015  FAILED  error: download: server did not return a PDF (content-type "
-[145/180] 11090  FAILED  error: download: download 403
-[146/180] 11189  FAILED  error: download: download 404
-[147/180] 11352  FAILED  error: download: download 403
-[148/180] 11455  ok (direct)
-[149/180] 11466  FAILED  error: paper has no pdf_url
-[150/180] 11871  ok (direct)
-[151/180] 89  FAILED  error: paper has no pdf_url
-[152/180] 197  FAILED  error: paper has no pdf_url
-[153/180] 278  ok (direct)
-[154/180] 405  ok (direct)
-[155/180] 574  ok (direct)
-[156/180] 617  ok (direct)
-[157/180] 844  ok (direct)
-[158/180] 1976  ok (direct)
-[159/180] 2121  ok (direct)
-[160/180] 2816  ok (direct)
-[161/180] 3683  ok (arxiv-title)
-[162/180] 3816  FAILED  error: paper has no pdf_url
-[163/180] 4065  FAILED  error: paper has no pdf_url
-[164/180] 4238  FAILED  error: download: download 403
-[165/180] 4253  ok (direct)
-[166/180] 4347  FAILED  error: download: download: Get "https://vestnik.pstu.ru/get/
-[167/180] 4496  FAILED  error: paper has no pdf_url
-[168/180] 4809  ok (direct)
-[169/180] 5020  ok (direct)
-[170/180] 5083  ok (direct)
-[171/180] 5123  FAILED  error: paper has no pdf_url
-[172/180] 5164  ok (direct)
-[173/180] 5517  ok (direct)
-[174/180] 6696  ok (direct)
-[175/180] 6734  ok (direct)
-[176/180] 6809  ok (direct)
-[177/180] 6848  ok (direct)
-[178/180] 7038  FAILED  error: paper has no pdf_url
-[179/180] 8006  ok (direct)
-[180/180] 9019  FAILED  error: download: download 403
-
-sought 180   retrieved 107   not retrieved 73
+[  1/177] 1  FAILED  error: paper has no pdf_url
+[  2/177] 22  cached
+[  3/177] 25  FAILED  error: download: server did not return a PDF (content-type "
+[  4/177] 31  FAILED  error: paper has no pdf_url
+[  5/177] 49  FAILED  error: download: download 403
+[  6/177] 53  ok (openalex-oa)
+[  7/177] 73  ok (openalex-oa)
+[  8/177] 88  ok (openalex-oa)
+[  9/177] 131  ok (openalex-oa)
+[ 10/177] 136  FAILED  error: paper has no pdf_url
+[ 11/177] 148  FAILED  error: download: server did not return a PDF (content-type "
+[ 12/177] 168  FAILED  error: paper has no pdf_url
+[ 13/177] 177  ok (openalex-oa)
+[ 14/177] 182  ok (openalex-oa)
+[ 15/177] 199  ok (openalex-oa)
+[ 16/177] 313  cached
+[ 17/177] 477  cached
+[ 18/177] 480  ok (direct)
+[ 19/177] 731  cached
+[ 20/177] 785  ok (direct)
+[ 21/177] 794  cached
+[ 22/177] 907  cached
+[ 23/177] 1272  cached
+[ 24/177] 1301  cached
+[ 25/177] 1363  cached
+[ 26/177] 1374  ok (direct)
+[ 27/177] 1506  ok (direct)
+[ 28/177] 1645  cached
+[ 29/177] 1665  ok (direct)
+[ 30/177] 1671  ok (direct)
+[ 31/177] 1679  cached
+[ 32/177] 1727  cached
+[ 33/177] 1746  ok (direct)
+[ 34/177] 1827  ok (direct)
+[ 35/177] 1870  cached
+[ 36/177] 2204  cached
+[ 37/177] 2206  ok (direct)
+[ 38/177] 2331  ok (direct)
+[ 39/177] 2611  cached
+[ 40/177] 2815  FAILED  error: download: download 403
+[ 41/177] 3030  FAILED  error: download: server did not return a PDF (content-type "
+[ 42/177] 3114  ok (openalex-oa)
+[ 43/177] 3149  cached
+[ 44/177] 3173  FAILED  error: paper has no pdf_url
+[ 45/177] 3216  ok (direct)
+[ 46/177] 3222  cached
+[ 47/177] 3372  FAILED  error: download: download 403
+[ 48/177] 3386  ok (direct)
+[ 49/177] 3508  FAILED  error: download: server did not return a PDF (content-type "
+[ 50/177] 3668  cached
+[ 51/177] 3718  cached
+[ 52/177] 3882  FAILED  error: paper has no pdf_url
+[ 53/177] 3951  FAILED  error: download: download 403
+[ 54/177] 4135  FAILED  error: paper has no pdf_url
+[ 55/177] 4182  FAILED  error: paper has no pdf_url
+[ 56/177] 4263  FAILED  error: download: download 403
+[ 57/177] 4328  cached
+[ 58/177] 4335  cached
+[ 59/177] 4336  cached
