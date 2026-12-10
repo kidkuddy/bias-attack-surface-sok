@@ -1,0 +1,19 @@
+{
+ "batch": "002",
+ "papers": [
+  {
+   "paper_id": 22,
+   "title": "Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming.",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/22.txt",
+   "chars": 406304
+  },
+  {
+   "paper_id": 11871,
+   "title": "GOODLIAR: A Reinforcement Learning-Based Deceptive Agent for Disrupting LLM Beliefs on Foundational Principles",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11871.txt",
+   "chars": 113112
+  }
+ ]
+}

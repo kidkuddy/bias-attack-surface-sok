@@ -16,7 +16,7 @@ OUT = ROOT / "coding" / "coding"
 (OUT / "batches").mkdir(parents=True, exist_ok=True)
 (OUT / "codes").mkdir(parents=True, exist_ok=True)
 os.environ["PHD_ENV"] = str(ROOT / "phd.env"); os.environ["EPT_DATA"] = str(ROOT / "data")
-BUDGET = 330_000   # characters of paper text per batch
+BUDGET = 520_000   # characters of paper text per batch
 
 sample = json.load(open(ROOT / "coding" / "fulltext" / "sample-summary.json"))
 extra = ROOT / "coding" / "fulltext" / "extra-ids.json"          # snowballed papers, when present
@@ -40,7 +40,7 @@ items.sort(key=lambda x: -x["chars"])
 batches = []
 for it in items:   # first-fit decreasing
     for b in batches:
-        if sum(x["chars"] for x in b) + it["chars"] <= BUDGET and len(b) < 5:
+        if sum(x["chars"] for x in b) + it["chars"] <= BUDGET and len(b) < 6:
             b.append(it); break
     else:
         batches.append([it])

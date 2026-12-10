@@ -1,0 +1,40 @@
+{
+ "batch": "020",
+ "papers": [
+  {
+   "paper_id": 9991,
+   "title": "sudoLLM: On Multi-role Alignment of Language Models",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9991.txt",
+   "chars": 101993
+  },
+  {
+   "paper_id": 1870,
+   "title": "CausalT5k: Diagnosing Refusal and Failure Modes in Trustworthy Causal Reasoning Across Causal Rungs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1870.txt",
+   "chars": 101255
+  },
+  {
+   "paper_id": 731,
+   "title": "Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/731.txt",
+   "chars": 101132
+  },
+  {
+   "paper_id": 10755,
+   "title": "Exploring Cognitive Vulnerabilities: Self-Persuasion in Jailbreaking LLMs",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10755.txt",
+   "chars": 99677
+  },
+  {
+   "paper_id": 6875,
+   "title": "ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6875.txt",
+   "chars": 98653
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch": "026",
+ "papers": [
+  {
+   "paper_id": 10494,
+   "title": "PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10494.txt",
+   "chars": 54973
+  },
+  {
+   "paper_id": 4932,
+   "title": "To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4932.txt",
+   "chars": 52957
+  },
+  {
+   "paper_id": 4722,
+   "title": "Behavioral analysis of quantized small language models under hierarchical sycophancy pressure",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4722.txt",
+   "chars": 44954
+  },
+  {
+   "paper_id": 2611,
+   "title": "What Gets Cited: Competitive GEO in AI Answer Engines",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/2611.txt",
+   "chars": 43790
+  },
+  {
+   "paper_id": 10573,
+   "title": "Uncovering the Persuasive Fingerprint of LLMs in Jailbreaking Attacks",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10573.txt",
+   "chars": 43252
+  },
+  {
+   "paper_id": 12232,
+   "title": "Prompted Implicit Hacking Probes Expose Latency Risks in Autonomous Agents and Safety Mitigations",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12232.txt",
+   "chars": 42106
+  }
+ ]
+}

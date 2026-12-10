@@ -1,0 +1,40 @@
+{
+ "batch": "019",
+ "papers": [
+  {
+   "paper_id": 10420,
+   "title": "Log-To-Leak: Prompt Injection Attacks on Tool-Using LLM Agents via the Model Context Protocol",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10420.txt",
+   "chars": 107999
+  },
+  {
+   "paper_id": 480,
+   "title": "An Empirical Study of Security Calibration in Large Language Models for Code",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/480.txt",
+   "chars": 106569
+  },
+  {
+   "paper_id": 1301,
+   "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1301.txt",
+   "chars": 103508
+  },
+  {
+   "paper_id": 10152,
+   "title": "Reading Between the Pixels: An Inscriptive Jailbreak Attack on Text-to-Image Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10152.txt",
+   "chars": 103016
+  },
+  {
+   "paper_id": 1665,
+   "title": "ProtoMedAgent: Multimodal Clinical Interpretability via Privacy-Aware Agentic Workflows",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1665.txt",
+   "chars": 98867
+  }
+ ]
+}

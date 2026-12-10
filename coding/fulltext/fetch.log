@@ -83,3 +83,8 @@
 [ 81/177] 6410  FAILED  error: download: server did not return a PDF (content-type "
 [ 82/177] 6468  FAILED  error: paper has no pdf_url
 [ 83/177] 6539  cached
+[ 84/177] 6550  FAILED  error: download: download 403
+[ 85/177] 6567  cached
+[ 86/177] 6690  cached
+[ 87/177] 6875  cached
+[ 88/177] 6877  cached

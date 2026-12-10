@@ -1,0 +1,33 @@
+{
+ "batch": "008",
+ "papers": [
+  {
+   "paper_id": 1374,
+   "title": "ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1374.txt",
+   "chars": 160388
+  },
+  {
+   "paper_id": 11268,
+   "title": "Unmasking Toxicity and Vulnerabilities in Large Vision-Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11268.txt",
+   "chars": 160031
+  },
+  {
+   "paper_id": 1827,
+   "title": "Safety Training Modulates Harmful Misalignment Under On-Policy RL, But Direction Depends on Environment Design",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1827.txt",
+   "chars": 156487
+  },
+  {
+   "paper_id": 10649,
+   "title": "Security Evaluation of Indonesian LLMs for Digital Business Using STAR Prompt Injection",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10649.txt",
+   "chars": 42996
+  }
+ ]
+}

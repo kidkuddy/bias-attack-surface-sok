@@ -1,0 +1,33 @@
+{
+ "batch": "012",
+ "papers": [
+  {
+   "paper_id": 7026,
+   "title": "Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7026.txt",
+   "chars": 141041
+  },
+  {
+   "paper_id": 1272,
+   "title": "When Agents \"Misremember\" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1272.txt",
+   "chars": 140633
+  },
+  {
+   "paper_id": 1645,
+   "title": "When AI reviews science: Can we trust the referee?",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1645.txt",
+   "chars": 140085
+  },
+  {
+   "paper_id": 131,
+   "title": "Training language models to be warm can reduce accuracy and increase sycophancy.",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/131.txt",
+   "chars": 97784
+  }
+ ]
+}

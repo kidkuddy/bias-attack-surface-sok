@@ -1,0 +1,33 @@
+{
+ "batch": "014",
+ "papers": [
+  {
+   "paper_id": 1506,
+   "title": "Beyond Semantic Relevance: Counterfactual Risk Minimization for Robust Retrieval-Augmented Generation",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1506.txt",
+   "chars": 126277
+  },
+  {
+   "paper_id": 13260,
+   "title": "Refining Positive and Toxic Samples for Dual Safety Self-Alignment of LLMs With Minimal Human Interventions",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13260.txt",
+   "chars": 125571
+  },
+  {
+   "paper_id": 11688,
+   "title": "Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11688.txt",
+   "chars": 122762
+  },
+  {
+   "paper_id": 1746,
+   "title": "Anchoring Bias: A Persistent Fairness Backdoor Attack against MLLMs under Continual Learning",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1746.txt",
+   "chars": 122161
+  }
+ ]
+}

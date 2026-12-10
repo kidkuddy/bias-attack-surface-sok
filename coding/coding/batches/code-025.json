@@ -1,0 +1,47 @@
+{
+ "batch": "025",
+ "papers": [
+  {
+   "paper_id": 73,
+   "title": "Contrastive representation learning for self-supervised deception detection in edge LLMs.",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/73.txt",
+   "chars": 63107
+  },
+  {
+   "paper_id": 177,
+   "title": "When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior.",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/177.txt",
+   "chars": 60637
+  },
+  {
+   "paper_id": 12096,
+   "title": "ETHICAL PROMPTING AND PSYCHOLOGICAL ANALOGIES IN HUMAN\u2013 AI INTERACTION",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12096.txt",
+   "chars": 59861
+  },
+  {
+   "paper_id": 10127,
+   "title": "FreakOut-LLM: The Effect of Emotional Stimuli on Safety Alignment",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10127.txt",
+   "chars": 58222
+  },
+  {
+   "paper_id": 10089,
+   "title": "SmoothGuard: Defending Multimodal Large Language Models with Noise Perturbation and Clustering Aggregation",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10089.txt",
+   "chars": 57787
+  },
+  {
+   "paper_id": 6690,
+   "title": "LLM Inconsistency under Paraphrase Attacks",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6690.txt",
+   "chars": 57040
+  }
+ ]
+}

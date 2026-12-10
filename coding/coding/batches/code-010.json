@@ -1,0 +1,33 @@
+{
+ "batch": "010",
+ "papers": [
+  {
+   "paper_id": 12600,
+   "title": "An LLM-Assisted Easy-to-Trigger Backdoor Attack on Code Completion Models: Injecting Disguised Vulnerabilities against Strong Detection",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12600.txt",
+   "chars": 150327
+  },
+  {
+   "paper_id": 13063,
+   "title": "Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13063.txt",
+   "chars": 148136
+  },
+  {
+   "paper_id": 12584,
+   "title": "PAPILLON: Efficient and Stealthy Fuzz Testing-Powered Jailbreaks for LLMs",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12584.txt",
+   "chars": 146673
+  },
+  {
+   "paper_id": 6382,
+   "title": "Narrative License and Model Sycophancy in LLM Summaries of Scientific Work",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6382.txt",
+   "chars": 73910
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch": "021",
+ "papers": [
+  {
+   "paper_id": 7291,
+   "title": "Have the VLMs Lost Confidence? A Study of Sycophancy in VLMs",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7291.txt",
+   "chars": 97327
+  },
+  {
+   "paper_id": 6539,
+   "title": "Profiling the Irrational Agent: Cognitive Modeling of LLM Behaviors in Sequential Jailbreaks",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6539.txt",
+   "chars": 96678
+  },
+  {
+   "paper_id": 9795,
+   "title": "Distract Large Language Models for Automatic Jailbreak Attack",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9795.txt",
+   "chars": 94342
+  },
+  {
+   "paper_id": 13230,
+   "title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13230.txt",
+   "chars": 93107
+  },
+  {
+   "paper_id": 4774,
+   "title": "Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4774.txt",
+   "chars": 91407
+  },
+  {
+   "paper_id": 2331,
+   "title": "ACR-Net: Mitigating Semantic Dominance via Contrastive Acoustic-Semantic Decoupling",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/2331.txt",
+   "chars": 46175
+  }
+ ]
+}

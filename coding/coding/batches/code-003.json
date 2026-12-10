@@ -1,0 +1,19 @@
+{
+ "batch": "003",
+ "papers": [
+  {
+   "paper_id": 794,
+   "title": "PersistBench: When Should Long-Term Memories Be Forgotten by LLMs?",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/794.txt",
+   "chars": 276567
+  },
+  {
+   "paper_id": 11284,
+   "title": "Cognitive Overload: Jailbreaking Large Language Models with Overloaded Logical Thinking",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11284.txt",
+   "chars": 238675
+  }
+ ]
+}

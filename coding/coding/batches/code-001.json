@@ -1,0 +1,12 @@
+{
+ "batch": "001",
+ "papers": [
+  {
+   "paper_id": 4328,
+   "title": "Algorithmic Authority: How Large Language Models Instantiate the Stanford Prison Experiment",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4328.txt",
+   "chars": 647613
+  }
+ ]
+}

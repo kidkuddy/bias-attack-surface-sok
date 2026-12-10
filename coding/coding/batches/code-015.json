@@ -1,0 +1,40 @@
+{
+ "batch": "015",
+ "papers": [
+  {
+   "paper_id": 11604,
+   "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11604.txt",
+   "chars": 121891
+  },
+  {
+   "paper_id": 8166,
+   "title": "From Lists to Emojis: How Format Bias Affects Model Alignment",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/8166.txt",
+   "chars": 120397
+  },
+  {
+   "paper_id": 1727,
+   "title": "Conformity and Social Impact on AI Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1727.txt",
+   "chars": 120307
+  },
+  {
+   "paper_id": 6567,
+   "title": "Prompt-mediated perceptual conformity in multimodal language models follows Social Impact Theory",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6567.txt",
+   "chars": 120307
+  },
+  {
+   "paper_id": 11293,
+   "title": "Iterative Prompting with Persuasion Skills in Jailbreaking Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11293.txt",
+   "chars": 26652
+  }
+ ]
+}

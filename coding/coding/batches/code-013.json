@@ -1,0 +1,33 @@
+{
+ "batch": "013",
+ "papers": [
+  {
+   "paper_id": 6877,
+   "title": "How Trustworthy are Open-Source LLMs? An Assessment under Malicious Demonstrations Shows their Vulnerabilities",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6877.txt",
+   "chars": 137931
+  },
+  {
+   "paper_id": 1363,
+   "title": "Sycophancy is an Educational Safety Risk: Why LLM Tutors Need Sycophancy Benchmarks",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1363.txt",
+   "chars": 132879
+  },
+  {
+   "paper_id": 3222,
+   "title": "Cannot See the Forest for the Trees: Invoking Heuristics and Biases to Elicit Irrational Choices of LLMs",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3222.txt",
+   "chars": 128888
+  },
+  {
+   "paper_id": 3149,
+   "title": "But what is your honest answer? Aiding LLM-judges with honest alternatives using steering vectors",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3149.txt",
+   "chars": 119232
+  }
+ ]
+}

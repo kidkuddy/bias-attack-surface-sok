@@ -1,0 +1,26 @@
+{
+ "batch": "005",
+ "papers": [
+  {
+   "paper_id": 13028,
+   "title": "The Philosopher's Stone: Trojaning Plugins of Large Language Models",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13028.txt",
+   "chars": 194072
+  },
+  {
+   "paper_id": 9808,
+   "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9808.txt",
+   "chars": 179774
+  },
+  {
+   "paper_id": 12583,
+   "title": "TracLLM: A Generic Framework for Attributing Long Context LLMs",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12583.txt",
+   "chars": 144010
+  }
+ ]
+}

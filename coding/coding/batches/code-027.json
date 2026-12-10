@@ -1,0 +1,47 @@
+{
+ "batch": "027",
+ "papers": [
+  {
+   "paper_id": 3386,
+   "title": "Dynamics of Sincerity Echo: A New Paradigm in Large Language Model Alignment Based on Cognitive Proportionality",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3386.txt",
+   "chars": 41803
+  },
+  {
+   "paper_id": 11416,
+   "title": "Exploiting Helpfulness Bias in Aligned LLMs: A Taxonomy of Persuasion-Based Jailbreak Prompts",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11416.txt",
+   "chars": 40294
+  },
+  {
+   "paper_id": 4716,
+   "title": "Social Engineering of AI Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4716.txt",
+   "chars": 39705
+  },
+  {
+   "paper_id": 10292,
+   "title": "FATS: A Prompt Injection Attack Utilizing Feign Security Agents with Deceptive Few-shots Learning",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10292.txt",
+   "chars": 26598
+  },
+  {
+   "paper_id": 9948,
+   "title": "Round Trip Translation Defence against Large Language Model Jailbreaking Attacks",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9948.txt",
+   "chars": 25145
+  },
+  {
+   "paper_id": 785,
+   "title": "The Hidden Cost of Contextual Sycophancy: an AI Literacy Intervention in Human-AI Collaboration",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/785.txt",
+   "chars": 24088
+  }
+ ]
+}

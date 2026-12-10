@@ -1,0 +1,40 @@
+{
+ "batch": "016",
+ "papers": [
+  {
+   "paper_id": 13407,
+   "title": "MPDA: Multimodal Prompt Decoupling Attack on the Safety Filters in Text-to-Image Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13407.txt",
+   "chars": 119106
+  },
+  {
+   "paper_id": 4533,
+   "title": "Sweet Talkers: How Query Formulation Shapes Sycophancy in Romantic Relationship Advice",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4533.txt",
+   "chars": 118567
+  },
+  {
+   "paper_id": 2206,
+   "title": "Exploiting Positional Bias for Query-Agnostic Generative Content in Search",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/2206.txt",
+   "chars": 117771
+  },
+  {
+   "paper_id": 13238,
+   "title": "Efficient Generation of Targeted and Transferable Adversarial Examples for Vision-Language Models via Diffusion Models",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13238.txt",
+   "chars": 116710
+  },
+  {
+   "paper_id": 11455,
+   "title": "Benchmarking Gaslighting Attacks against Speech Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11455.txt",
+   "chars": 46320
+  }
+ ]
+}

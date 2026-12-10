@@ -1,0 +1,40 @@
+{
+ "batch": "017",
+ "papers": [
+  {
+   "paper_id": 10179,
+   "title": "Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10179.txt",
+   "chars": 115863
+  },
+  {
+   "paper_id": 13225,
+   "title": "Targeted Vaccine: Safety Alignment for Large Language Models Against Harmful Fine-Tuning via Layer-Wise Perturbation",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13225.txt",
+   "chars": 115044
+  },
+  {
+   "paper_id": 10148,
+   "title": "VortexPIA: Indirect Prompt Injection Attack against LLMs for Efficient Extraction of User Privacy",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10148.txt",
+   "chars": 114761
+  },
+  {
+   "paper_id": 9086,
+   "title": "A Lightweight Explainable Guardrail for Prompt Safety",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9086.txt",
+   "chars": 114729
+  },
+  {
+   "paper_id": 4336,
+   "title": "MedOmni-45\u00b0: A Safety-Performance Benchmark for Reasoning-Oriented LLMs in Medicine",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4336.txt",
+   "chars": 58613
+  }
+ ]
+}

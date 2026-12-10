@@ -1,0 +1,40 @@
+{
+ "batch": "018",
+ "papers": [
+  {
+   "paper_id": 182,
+   "title": "Weaponizing cognitive bias in autonomous systems: a framework for black-box inference attacks.",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/182.txt",
+   "chars": 114220
+  },
+  {
+   "paper_id": 6955,
+   "title": "The Decoy Dilemma in Online Medical Information Evaluation: A Comparative Study of Credibility Assessments by LLM and Human Judges",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6955.txt",
+   "chars": 111812
+  },
+  {
+   "paper_id": 4335,
+   "title": "Prompt Leakage effect and mitigation strategies for multi-turn LLM Applications",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4335.txt",
+   "chars": 110523
+  },
+  {
+   "paper_id": 9897,
+   "title": "Do No Harm: Exposing Hidden Vulnerabilities of LLMs via Persona-based Client Simulation Attack in Psychological Counseling",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9897.txt",
+   "chars": 109554
+  },
+  {
+   "paper_id": 6905,
+   "title": "Probing Bias Formation in Medical LLMs through Activation Steering",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6905.txt",
+   "chars": 72630
+  }
+ ]
+}

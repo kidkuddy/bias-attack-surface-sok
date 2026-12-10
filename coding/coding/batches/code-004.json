@@ -1,0 +1,26 @@
+{
+ "batch": "004",
+ "papers": [
+  {
+   "paper_id": 9799,
+   "title": "IndicSafeEval: Safety Robustness of Large Language Models under Multilingual Persuasive Jailbreak Attacks",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9799.txt",
+   "chars": 268796
+  },
+  {
+   "paper_id": 3216,
+   "title": "Trajectory Signatures of Deception in Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3216.txt",
+   "chars": 211977
+  },
+  {
+   "paper_id": 88,
+   "title": "Leveraging Large Language Models to Address Common Vaccination Myths and Misconceptions.",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/88.txt",
+   "chars": 37740
+  }
+ ]
+}

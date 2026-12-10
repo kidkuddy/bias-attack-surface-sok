@@ -1,0 +1,26 @@
+{
+ "batch": "006",
+ "papers": [
+  {
+   "paper_id": 12703,
+   "title": "Investigating the Impact of Dark Patterns on LLM-Based Web Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12703.txt",
+   "chars": 177401
+  },
+  {
+   "paper_id": 1671,
+   "title": "DeceptionBench: A Comprehensive Benchmark for AI Deception Behaviors in Real-world Scenarios",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1671.txt",
+   "chars": 171710
+  },
+  {
+   "paper_id": 2204,
+   "title": "The Cost of Consensus: Isolated Self-Correction Prevails Over Unguided Homogeneous Multi-Agent Debate",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/2204.txt",
+   "chars": 170416
+  }
+ ]
+}

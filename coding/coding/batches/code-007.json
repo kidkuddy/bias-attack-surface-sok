@@ -1,0 +1,33 @@
+{
+ "batch": "007",
+ "papers": [
+  {
+   "paper_id": 4460,
+   "title": "Humans or LLMs as the Judge? A Study on Judgement Bias",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4460.txt",
+   "chars": 167802
+  },
+  {
+   "paper_id": 11952,
+   "title": "Beyond Mere Token Analysis: A Hypergraph Metric Space Framework for Defending Against Socially Engineered LLM Attacks",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11952.txt",
+   "chars": 166733
+  },
+  {
+   "paper_id": 3114,
+   "title": "How Large Language Models Balance Internal Knowledge with User and Document Assertions",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3114.txt",
+   "chars": 164774
+  },
+  {
+   "paper_id": 10880,
+   "title": "Evaluating the Effectiveness of Psychological Prompt Injection Attacks on Large Language Models for Social Engineering Artifact Generation",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10880.txt",
+   "chars": 17011
+  }
+ ]
+}

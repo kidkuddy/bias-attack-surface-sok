@@ -1,0 +1,33 @@
+{
+ "batch": "009",
+ "papers": [
+  {
+   "paper_id": 477,
+   "title": "Bias Beware: The Impact of Cognitive Biases on LLM-Driven Product Recommendations",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/477.txt",
+   "chars": 154329
+  },
+  {
+   "paper_id": 12911,
+   "title": "InceptionRAG: Stealthy Poisoning Attack Against Retrieval-Augmented Generation",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12911.txt",
+   "chars": 152541
+  },
+  {
+   "paper_id": 10174,
+   "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+   "year": 2023,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10174.txt",
+   "chars": 150387
+  },
+  {
+   "paper_id": 8180,
+   "title": "HANS, are you clever? Clever Hans Effect Analysis of Neural Systems",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/8180.txt",
+   "chars": 61142
+  }
+ ]
+}

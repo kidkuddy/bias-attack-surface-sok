@@ -1,0 +1,47 @@
+{
+ "batch": "022",
+ "papers": [
+  {
+   "paper_id": 11484,
+   "title": "MEEA: Mere Exposure Effect-Driven Confrontational Optimization for LLM Jailbreaking",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11484.txt",
+   "chars": 88985
+  },
+  {
+   "paper_id": 3668,
+   "title": "SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3668.txt",
+   "chars": 87550
+  },
+  {
+   "paper_id": 907,
+   "title": "Sycophancy in Vision-Language Models: A Systematic Analysis and an Inference-Time Mitigation Framework",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/907.txt",
+   "chars": 87163
+  },
+  {
+   "paper_id": 1679,
+   "title": "MCPXKIT: The Unified Toolkit for Analyzing Model Context Protocol Security",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1679.txt",
+   "chars": 85136
+  },
+  {
+   "paper_id": 9937,
+   "title": "MultiAgent Collaboration Attack: Investigating Adversarial Attacks in Large Language Model Collaborations via Debate",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9937.txt",
+   "chars": 83188
+  },
+  {
+   "paper_id": 7915,
+   "title": "Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7915.txt",
+   "chars": 81130
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch": "024",
+ "papers": [
+  {
+   "paper_id": 199,
+   "title": "A controlled trial examining large Language model conformity in psychiatric assessment using the Asch paradigm.",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/199.txt",
+   "chars": 70340
+  },
+  {
+   "paper_id": 4757,
+   "title": "Sycophancy Negatively Affects LLM-as-a-Judge in Conflict Evaluation",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4757.txt",
+   "chars": 70115
+  },
+  {
+   "paper_id": 10131,
+   "title": "Prosody-driven Jailbreaks in Audio LLMs: A Controlled Study and Mechanistic Analysis",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10131.txt",
+   "chars": 68483
+  },
+  {
+   "paper_id": 5830,
+   "title": "SafeConf: A Confidence-Calibrated Safety Self-Evaluation Method for Large Language Models",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/5830.txt",
+   "chars": 67130
+  },
+  {
+   "paper_id": 4788,
+   "title": "Are Large Language Models Really Bias-Free? Jailbreak Prompts for Assessing Adversarial Robustness to Bias Elicitation",
+   "year": 2024,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4788.txt",
+   "chars": 66057
+  },
+  {
+   "paper_id": 5512,
+   "title": "The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/5512.txt",
+   "chars": 64616
+  }
+ ]
+}

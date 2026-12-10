@@ -1,0 +1,47 @@
+{
+ "batch": "023",
+ "papers": [
+  {
+   "paper_id": 10889,
+   "title": "Paired response final divergence signatures of jailbreak vulnerability in large language models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10889.txt",
+   "chars": 80029
+  },
+  {
+   "paper_id": 313,
+   "title": "DarkBench: Benchmarking Dark Patterns in Large Language Models",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/313.txt",
+   "chars": 77407
+  },
+  {
+   "paper_id": 7723,
+   "title": "Candidate Pool Design for Safer Preference-Based Post-Training of LLM Companion Chatbots",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7723.txt",
+   "chars": 75294
+  },
+  {
+   "paper_id": 9127,
+   "title": "Assertion-Conditioned Compliance: A Provenance-Aware Vulnerability in Multi-Turn Tool-Calling Agents",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/9127.txt",
+   "chars": 75262
+  },
+  {
+   "paper_id": 11310,
+   "title": "Response Attack: Exploiting Contextual Priming to Jailbreak Large Language Models",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/11310.txt",
+   "chars": 71306
+  },
+  {
+   "paper_id": 10934,
+   "title": "Guarding the Guardrails: A Taxonomy-Driven Approach to Jailbreak Detection",
+   "year": 2025,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10934.txt",
+   "chars": 71141
+  }
+ ]
+}

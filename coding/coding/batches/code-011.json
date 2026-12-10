@@ -1,0 +1,33 @@
+{
+ "batch": "011",
+ "papers": [
+  {
+   "paper_id": 4446,
+   "title": "What About the Scene With the Hitler Reference? HAUNT: A Framework to Probe LLMs' Self-consistency in Closed Domains Via Adversarial Nudge",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4446.txt",
+   "chars": 143475
+  },
+  {
+   "paper_id": 12986,
+   "title": "\"Tab, Tab, Bug\": Security Pitfalls of Next Edit Suggestions in AI-Integrated IDEs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/12986.txt",
+   "chars": 142886
+  },
+  {
+   "paper_id": 13057,
+   "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/13057.txt",
+   "chars": 142356
+  },
+  {
+   "paper_id": 3718,
+   "title": "Protocol-dependent conformity in open-weight large language models under fixed wrong-peer signals",
+   "year": 2026,
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3718.txt",
+   "chars": 91095
+  }
+ ]
+}
