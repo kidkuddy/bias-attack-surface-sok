@@ -39,3 +39,10 @@
 [ 37/177] 2206  cached
 [ 38/177] 2331  cached
 [ 39/177] 2611  cached
+[ 40/177] 2815  FAILED  error: download: download 403
+[ 41/177] 3030  FAILED  error: download: server did not return a PDF (content-type "
+[ 42/177] 3114  cached
+[ 43/177] 3149  cached
+[ 44/177] 3173  FAILED  error: paper has no pdf_url
+[ 45/177] 3216  cached
+[ 46/177] 3222  cached

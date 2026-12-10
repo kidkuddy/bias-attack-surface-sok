@@ -37,7 +37,7 @@ recs = []
 for p in ids:
     pdf, url, doi = con.execute("select pdf_path, url, doi from papers where id=?", (p,)).fetchone()
     recs.append({"id": p, "title": by[p]["title"], "year": by[p]["year"], "pdf": "file://" + pdf if pdf else "",
-                 "url": ("https://doi.org/" + doi) if doi else (url or "")})
+                 "url": ("https://doi.org/" + doi) if doi else (url if (url or "").startswith(("https://", "http://")) else "")})
 
 AX = json.load(open(D / "provisional-recodes.json"))["new_values"] if (D / "provisional-recodes.json").exists() else {}
 FIELDS = {
@@ -113,6 +113,11 @@ $("dl").onclick=()=>{const b=new Blob([JSON.stringify({answers:ans},null,1)],{ty
  const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="recode-answers.json";a.click()};
 render();
 </script></body></html>"""
-page = page.replace("__RECS__", json.dumps(recs)).replace("__FIELDS__", json.dumps(FIELDS))
+def js(obj):
+    # Titles come from scraped metadata; keep them from closing the script element.
+    return json.dumps(obj).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+page = page.replace("__RECS__", js(recs)).replace("__FIELDS__", js(FIELDS))
 OUT.write_text(page)
 print("written %s (%d papers, %d with a local PDF)" % (OUT, len(recs), sum(1 for r in recs if r["pdf"])))

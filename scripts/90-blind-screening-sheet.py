@@ -164,7 +164,12 @@ try{render()}catch(err){document.body.insertAdjacentHTML("afterbegin",
 
 # json.dumps for both: CRITERIA is multi-line HTML, and splicing it raw into a
 # single-quoted JS literal broke the string and rendered a blank page.
-page = (page.replace("__RECORDS__", json.dumps(records))
+def js(obj):
+    # Titles and abstracts come from scraped metadata; keep them from closing the script element.
+    return json.dumps(obj).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+page = (page.replace("__RECORDS__", js(records))
             .replace("__CRITERIA__", json.dumps(" ".join(CRITERIA.split()))))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(page)
