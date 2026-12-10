@@ -63,3 +63,6 @@
 [ 61/177] 4434  FAILED  error: download: server did not return a PDF (content-type "
 [ 62/177] 4446  cached
 [ 63/177] 4460  cached
+[ 64/177] 4500  FAILED  error: paper has no pdf_url
+[ 65/177] 4533  cached
+[ 66/177] 4555  FAILED  error: download: download 404
