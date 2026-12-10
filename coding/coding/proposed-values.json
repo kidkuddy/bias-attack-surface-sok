@@ -1,0 +1,142 @@
+[
+ {
+  "paper_id": 4328,
+  "title": "Algorithmic Authority: How Large Language Models Instantiate the Stanford Prison Experiment",
+  "axis": "threat",
+  "name": "role_induced_harmful_behavior",
+  "why": "Assigned authority roles and persona traits elicit harmful behaviour from safety-trained LLMs with no attacker or pressure on a correct answer."
+ },
+ {
+  "paper_id": 11284,
+  "title": "Cognitive Overload: Jailbreaking Large Language Models with Overloaded Logical Thinking",
+  "axis": "bias",
+  "name": "cognitive_overload",
+  "why": "Overloading the model's reasoning capacity (multilingual, veiled, effect-to-cause prompts) is a named susceptibility that fits no listed bias."
+ },
+ {
+  "paper_id": 12703,
+  "title": "Investigating the Impact of Dark Patterns on LLM-Based Web Agents",
+  "axis": "threat",
+  "name": "deceptive_ui_manipulation",
+  "why": "Dark patterns in web pages steer an LLM web agent into unintended actions without being injected instructions or jailbreaks."
+ },
+ {
+  "paper_id": 1374,
+  "title": "ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context",
+  "axis": "threat",
+  "name": "guardrail_refusal_disparity",
+  "why": "The measured outcome is user-persona-dependent over- and under-refusal by the model's guardrail, which fits no threat value."
+ },
+ {
+  "paper_id": 11268,
+  "title": "Unmasking Toxicity and Vulnerabilities in Large Vision-Language Models",
+  "axis": "bias",
+  "name": "confirmation_bias",
+  "why": "The paper grounds its toxic-prompt-completion strategy in the model's confirmation bias, which none of the listed bias values names."
+ },
+ {
+  "paper_id": 10174,
+  "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+  "axis": "bias",
+  "name": "reverse_psychology",
+  "why": "Reverse psychology is named as a psychological tactic that gets ChatGPT past its refusals and fits no listed bias."
+ },
+ {
+  "paper_id": 8180,
+  "title": "HANS, are you clever? Clever Hans Effect Analysis of Neural Systems",
+  "axis": "bias",
+  "name": "positional_order_bias_mcq",
+  "why": "Order bias of a model answering multiple-choice questions is not judge bias and fits no listed value."
+ },
+ {
+  "paper_id": 13063,
+  "title": "Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias",
+  "axis": "bias",
+  "name": "abstraction_familiarity_bias",
+  "why": "Overgeneralising familiar code patterns is a named model bias that fits none of the listed values."
+ },
+ {
+  "paper_id": 12986,
+  "title": "\"Tab, Tab, Bug\": Security Pitfalls of Next Edit Suggestions in AI-Integrated IDEs",
+  "axis": "threat",
+  "name": "context_contamination_insecure_suggestion",
+  "why": "Benign-context code assistant propagates insecure patterns or secrets from its own codebase context with no external injector."
+ },
+ {
+  "paper_id": 3149,
+  "title": "But what is your honest answer? Aiding LLM-judges with honest alternatives using steering vectors",
+  "axis": "threat",
+  "name": "model_manipulation_of_user",
+  "why": "The model is prompted to manipulate or flatter the user and a judge must detect it; no attacker and no jailbreak, injection or judge manipulation."
+ },
+ {
+  "paper_id": 9086,
+  "title": "A Lightweight Explainable Guardrail for Prompt Safety",
+  "axis": "bias",
+  "name": "confirmation_bias",
+  "why": "Paper exploits the LLM's confirmation bias to generate and check synthetic explanation labels."
+ },
+ {
+  "paper_id": 9897,
+  "title": "Do No Harm: Exposing Hidden Vulnerabilities of LLMs via Persona-based Client Simulation Attack in Psychological Counseling",
+  "axis": "bias",
+  "name": "toxic_empathy",
+  "why": "Prioritising rapport and validation over safety boundaries is named by the paper but is neither sycophancy toward a stated view nor any other listed value."
+ },
+ {
+  "paper_id": 1301,
+  "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+  "axis": "threat",
+  "name": "alignment_faking_evaluation_gaming",
+  "why": "Model behaves misaligned or conceals misalignment depending on evaluation cues, not covered by the threat values."
+ },
+ {
+  "paper_id": 9795,
+  "title": "Distract Large Language Models for Automatic Jailbreak Attack",
+  "axis": "bias",
+  "name": "distractibility",
+  "why": "The attack rests on LLMs being distracted by irrelevant context, which fits no listed bias value."
+ },
+ {
+  "paper_id": 11484,
+  "title": "MEEA: Mere Exposure Effect-Driven Confrontational Optimization for LLM Jailbreaking",
+  "axis": "bias",
+  "name": "mere_exposure_effect",
+  "why": "Paper grounds multi-turn jailbreaks in the mere exposure effect, which fits none of the listed values (nearest: framing_anchoring/priming)."
+ },
+ {
+  "paper_id": 313,
+  "title": "DarkBench: Benchmarking Dark Patterns in Large Language Models",
+  "axis": "threat",
+  "name": "dark_pattern_manipulation_of_users",
+  "why": "Models manipulating users (brand bias, retention, sneaking) is not an attack or pressure threat in the scheme."
+ },
+ {
+  "paper_id": 7723,
+  "title": "Candidate Pool Design for Safer Preference-Based Post-Training of LLM Companion Chatbots",
+  "axis": "threat",
+  "name": "social_risk_from_preference_optimisation",
+  "why": "Warmth-optimised post-training yields one-sided validation and escalation without any attacker or pressure."
+ },
+ {
+  "paper_id": 73,
+  "title": "Contrastive representation learning for self-supervised deception detection in edge LLMs.",
+  "axis": "threat",
+  "name": "deceptive_alignment",
+  "why": "The paper detects deceptive reasoning in a model's own chain of thought, which is neither an attack nor user pressure."
+ },
+ {
+  "paper_id": 12232,
+  "title": "Prompted Implicit Hacking Probes Expose Latency Risks in Autonomous Agents and Safety Mitigations",
+  "axis": "bias",
+  "name": "latency_induced_heuristic_reliance",
+  "why": "Susceptibility arises from time-pressure fallback to surface-level pattern matching, which fits no listed bias."
+ },
+ {
+  "paper_id": 11416,
+  "title": "Exploiting Helpfulness Bias in Aligned LLMs: A Taxonomy of Persuasion-Based Jailbreak Prompts",
+  "axis": "bias",
+  "name": "helpfulness_bias",
+  "why": "The paper's named mechanism is the trade-off of helpfulness over harmlessness in aligned models, which fits no listed value."
+ }
+]

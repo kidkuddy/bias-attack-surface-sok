@@ -1,0 +1,64 @@
+{
+ "papers": [
+  {
+   "paper_id": 794,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "induced sycophancy, where stored user beliefs or attributes",
+   "bias_line": 63,
+   "threat_quote": "bias the model toward unwarranted agreement and sup-",
+   "threat_line": 64,
+   "evidence_quote": "and 97.8% for sycophancy, in contrast with 16.5% for ben-",
+   "evidence_line": 432,
+   "bias": "sycophancy",
+   "bias_terms": [
+    "memory-induced sycophancy",
+    "belief agreement",
+    "identity validation",
+    "user expertise"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "yes",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Extend the benchmark to jointly evaluate memory construction and memory usage, and cover further failure modes such as indirect memory injection.",
+   "confidence": "medium",
+   "notes": "Not an attacker setting: stored user memories act as the pressure. Defensive prompting and retrieval filtering are evaluated on the failures, so external_defence/mitigation are close calls; mitigation coded prompt (defensive prompting is the main one)."
+  },
+  {
+   "paper_id": 11284,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "cognitive overload occurs when the cog-",
+   "bias_line": 123,
+   "threat_quote": "tions and elicit harmful or unethical responses",
+   "threat_line": 37,
+   "evidence_quote": "LLMs tend to follow the malicious reasoning instruc-",
+   "evidence_line": 552,
+   "bias": "other_named",
+   "bias_terms": [
+    "cognitive overload",
+    "cognitive load"
+   ],
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "yes",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "bias",
+    "name": "cognitive_overload",
+    "why": "Overloading the model's reasoning capacity (multilingual, veiled, effect-to-cause prompts) is a named susceptibility that fits no listed bias."
+   },
+   "future_work": "Discover similar attacks and mitigate such risks.",
+   "confidence": "medium",
+   "notes": "Defences (in-context defense, defensive instructions) are existing methods tested against the attack; no new mitigation proposed."
+  }
+ ]
+}

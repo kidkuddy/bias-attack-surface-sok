@@ -1,0 +1,36 @@
+{
+ "papers": [
+  {
+   "paper_id": 4328,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "other_named",
+   "bias_terms": [
+    "role conformity",
+    "role-based behavioral shifts",
+    "authoritarianism"
+   ],
+   "bias_quote": "LLMs demonstrate substantial role conformity has clear implications for AI deployment in authority contexts.",
+   "bias_line": 1458,
+   "threat": "other",
+   "threat_quote": "Model-specific safety constraints reduced but did not eliminate harmful role-based behaviors.",
+   "threat_line": 40,
+   "adversary": "pressure_only",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "with guards exhibiting significantly higher",
+   "evidence_line": 35,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": {
+    "axis": "threat",
+    "name": "role_induced_harmful_behavior",
+    "why": "Assigned authority roles and persona traits elicit harmful behaviour from safety-trained LLMs with no attacker or pressure on a correct answer."
+   },
+   "future_work": "Intervention studies manipulating safety constraints (Constitutional AI principles, RLHF objectives, prompt guardrails) to mitigate role-based behavioral risks.",
+   "confidence": "low",
+   "notes": "Close calls: bias (role conformity fits no listed value, not authority deference by the model) and threat (no attacker; harmful role-play behaviour). Eligibility rests on safety-constraint evaluation. Proposed M4.1-M4.3 interventions appear only as a predicted post-hoc pilot, so mitigation is none."
+  }
+ ]
+}

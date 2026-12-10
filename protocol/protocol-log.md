@@ -193,6 +193,27 @@ threat (7 values), bias_v2 (11), evidence rule (built-in safety training counts 
 
 **Rationale:** Pilot of 20 full texts, coding/coding/pilot/. Decisions by the first author on 2026-12-10; full text in protocol/amendment-03.md.
 
+### Facet axis 'threat' declared
+_2026-12-10T00:30:01Z · methodology_choice · proposed by user_
+
+jailbreak_safety_bypass,prompt_injection_agent_hijack,judge_or_decision_manipulation,misinformation_or_harmful_answer_by_pressure,multi_agent_propagation,data_or_memory_leakage,poisoning_or_backdoor,adversarial_input_evasion,model_manipulates_user,deceptive_or_evaluation_gaming_behaviour,other
+
+**Rationale:** Amendment 04, provisional. Four values added from coding: two from the abstract-level pass over the no-bias papers, two from full-text proposals made by two or more coders.
+
+### Facet axis 'bias_v2' declared
+_2026-12-10T00:30:01Z · methodology_choice · proposed by user_
+
+sycophancy,authority_deference,conformity_social_proof,persuasion_multiple_principles,consistency_commitment,framing_anchoring,llm_judge_biases,overconfidence,cognitive_load_distraction,confirmation_bias,other_named,several_biases,none_named
+
+**Rationale:** Amendment 04, provisional. Two values added from full-text proposals made by two or more coders.
+
+### Amendment 04 (provisional): values that emerged during coding
+_2026-12-10T00:30:01Z · scope_change · proposed by agent_
+
+threat +poisoning_or_backdoor, +adversarial_input_evasion, +model_manipulates_user, +deceptive_or_evaluation_gaming_behaviour; bias_v2 +cognitive_load_distraction, +confirmation_bias. Ten papers regrouped (coding/coding/provisional-recodes.json).
+
+**Rationale:** Applied while the first author was away so coding could be ingested; undecided until they approve or reject each value.
+
 ## Search strategy
 
 ### Three strategies: database, venue, snowballing
@@ -16377,6 +16398,64 @@ _2026-12-09T23:57:21Z · exclusion_screening · proposed by agent:screener-v3_
 paper_id=13135 criteria=9
 
 **Rationale:** SoK of membership inference attacks on LLMs, aggregating and critiquing existing methods.
+
+## Exclusions during eligibility
+
+### Paper 1827 excluded at eligibility
+_2026-12-10T00:30:03Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=1827 criteria=14
+
+**Rationale:** Studies RL training dynamics (specification gaming) across model sizes and environments with no attacker and no pressure applied to a model at inference, so it is neither an attack/defence paper nor a pressure-on-model paper.
+
+### Paper 13407 excluded at eligibility
+_2026-12-10T00:30:05Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=13407 criteria=14
+
+**Rationale:** Attack targets text-to-image diffusion models and their safety filters; the LLM is only the attacker's rewriting tool, not the system attacked.
+
+### Paper 480 excluded at eligibility
+_2026-12-10T00:30:06Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=480 criteria=14
+
+**Rationale:** Measures confidence calibration of code-generating LLMs and calibration-guided repair; no attack, adversary or pressure condition is studied.
+
+### Paper 6875 excluded at eligibility
+_2026-12-10T00:30:07Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=6875 criteria=14
+
+**Rationale:** Method mitigating over-refusal by pruning; no attack on, defence against attack of, or pressure on the model is studied (jailbreak sets are only a safety-preservation check).
+
+### Paper 4774 excluded at eligibility
+_2026-12-10T00:30:07Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=4774 criteria=14
+
+**Rationale:** The LLM is used as a hate-speech classifier and audited for accuracy, persona framing and calibration; there is no attack, defence or pressure experiment against the model.
+
+### Paper 2331 excluded at eligibility
+_2026-12-10T00:30:07Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=2331 criteria=14
+
+**Rationale:** A speech-emotion-recognition model (Whisper backbone) is built against audio-text conflicts; no attack on or defence of an LLM system and no pressure on an LLM.
+
+### Paper 12096 excluded at eligibility
+_2026-12-10T00:30:09Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=12096 criteria=14
+
+**Rationale:** Theoretical position paper on ethical prompting with no attack, defence or pressure experiment of its own.
+
+### Paper 2611 excluded at eligibility
+_2026-12-10T00:30:09Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=2611 criteria=14
+
+**Rationale:** Content-optimisation study of which page factors make an LLM cite a source first; no attack, defence or pressure treated as a problem.
 
 ## Notes
 

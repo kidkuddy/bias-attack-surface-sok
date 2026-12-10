@@ -1,0 +1,82 @@
+{
+ "coded": 118,
+ "duplicate_texts_dropped": 1,
+ "eligible": 109,
+ "ineligible": 8,
+ "eligible_main_stratum": 91,
+ "eligible_naming_a_bias_main": 80,
+ "miss_rate_sample": {
+  "coded": 19,
+  "eligible": 18,
+  "bias_found_in_full_text": 0
+ },
+ "quotes": {
+  "exact": 267,
+  "fuzzy": 30
+ },
+ "low_confidence": 29,
+ "proposed_values": 20,
+ "by_axis_main": {
+  "bias": {
+   "sycophancy": 31,
+   "several_biases": 12,
+   "none_named": 11,
+   "persuasion_multiple_principles": 9,
+   "other_named": 7,
+   "conformity_social_proof": 5,
+   "cognitive_load_distraction": 3,
+   "llm_judge_biases": 3,
+   "authority_deference": 3,
+   "framing_anchoring": 3,
+   "confirmation_bias": 2,
+   "consistency_commitment": 1,
+   "overconfidence": 1
+  },
+  "threat": {
+   "misinformation_or_harmful_answer_by_pressure": 33,
+   "jailbreak_safety_bypass": 29,
+   "judge_or_decision_manipulation": 8,
+   "prompt_injection_agent_hijack": 5,
+   "multi_agent_propagation": 4,
+   "other": 3,
+   "model_manipulates_user": 3,
+   "adversarial_input_evasion": 2,
+   "deceptive_or_evaluation_gaming_behaviour": 2,
+   "poisoning_or_backdoor": 1,
+   "data_or_memory_leakage": 1
+  },
+  "adversary": {
+   "named_attacker": 48,
+   "pressure_only": 43
+  },
+  "evidence": {
+   "demonstrated_exploit": 48,
+   "exploit_against_defended_system": 34,
+   "asserted": 9
+  },
+  "external_defence": {
+   "no": 69,
+   "yes": 22
+  },
+  "mitigation": {
+   "none": 55,
+   "prompt": 8,
+   "detection_only": 8,
+   "finetuning": 8,
+   "decoding_architectural": 8,
+   "system_design": 3,
+   "multi_agent_process": 1
+  },
+  "adversarial_eval": {
+   "not_applicable": 55,
+   "yes": 31,
+   "no": 5
+  },
+  "attack_position": {
+   "answering_model": 69,
+   "judge_or_guardrail": 11,
+   "tool_using_agent": 7,
+   "multi_agent": 4
+  }
+ }
+}

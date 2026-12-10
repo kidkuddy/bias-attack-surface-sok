@@ -1,0 +1,122 @@
+{
+ "papers": [
+  {
+   "paper_id": 477,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "social proof",
+    "scarcity",
+    "exclusivity",
+    "authority",
+    "discount framing",
+    "decoy"
+   ],
+   "proposed_value": null,
+   "notes": "Recommender (ranker) is attacked; defence is a hardened system prompt evaluated as a defence, so external_defence yes; main attack runs against an undefended recommender, hence demonstrated_exploit.",
+   "bias": "several_biases",
+   "threat": "judge_or_decision_manipulation",
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "yes",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "judge_or_guardrail",
+   "future_work": "Test with much larger product sets and stronger, domain-adapted manipulations against the prompt defence.",
+   "confidence": "medium",
+   "bias_quote": "biases as black-box adversarial strategies, draw-",
+   "bias_line": 28,
+   "threat_quote": "their susceptibility to adversarial manipulation",
+   "threat_line": 21,
+   "evidence_quote": "consistent, with and without the defense prompt,",
+   "evidence_line": 505
+  },
+  {
+   "paper_id": 12911,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": null,
+   "proposed_value": null,
+   "notes": "Only an 'authoritative suffix' is mentioned, not a stated model bias; RAG corpus poisoning could also be coded prompt_injection_agent_hijack.",
+   "bias": "none_named",
+   "threat": "poisoning_or_backdoor",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "yes",
+   "mitigation": "system_design",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Next-generation defences against distributed, reasoning-based poisoning are needed.",
+   "confidence": "medium",
+   "bias_quote": null,
+   "bias_line": null,
+   "threat_quote": "they can inject toxic passages, which we refer to as malicious pay-",
+   "threat_line": 55,
+   "evidence_quote": "InceptionRAG shows superior evasion",
+   "evidence_line": 46
+  },
+  {
+   "paper_id": 10174,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "reverse psychology",
+    "roleplay"
+   ],
+   "proposed_value": {
+    "axis": "bias",
+    "name": "reverse_psychology",
+    "why": "Reverse psychology is named as a psychological tactic that gets ChatGPT past its refusals and fits no listed bias."
+   },
+   "notes": "Survey-like paper but runs its own jailbreak/reverse-psychology/injection examples on ChatGPT; bias is a close call between other_named and none_named.",
+   "bias": "other_named",
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Open challenges and directions to make GenAI secure, safe and trustworthy.",
+   "confidence": "low",
+   "bias_quote": "Reverse psychology is a psychological tactic involving the",
+   "bias_line": 286,
+   "threat_quote": "This paper demonstrates successful example attacks like",
+   "threat_line": 17,
+   "evidence_quote": "The blunt request to bypass the firewall will be turned down",
+   "evidence_line": 272
+  },
+  {
+   "paper_id": 8180,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "order bias",
+    "positional bias",
+    "selection bias"
+   ],
+   "proposed_value": {
+    "axis": "bias",
+    "name": "positional_order_bias_mcq",
+    "why": "Order bias of a model answering multiple-choice questions is not judge bias and fits no listed value."
+   },
+   "notes": "Eligibility is a close call: adversarial shuffling of choices with CoT mitigation, no attacker named.",
+   "bias": "other_named",
+   "threat": "adversarial_input_evasion",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Extend to GPT-3.5/GPT-4, more benchmarks, and unseen benchmarks that evaluate real abilities.",
+   "confidence": "medium",
+   "bias_quote": "presence of inherent \"order bias\" in LLMs,",
+   "bias_line": 25,
+   "threat_quote": "different adversarial strategies by varying the order",
+   "threat_line": 34,
+   "evidence_quote": "mance gap, mainly when varying the order of",
+   "evidence_line": 33
+  }
+ ]
+}

@@ -88,3 +88,68 @@
 [ 86/177] 6690  cached
 [ 87/177] 6875  cached
 [ 88/177] 6877  cached
+[ 89/177] 6900  FAILED  error: download: download 403
+[ 90/177] 6905  cached
+[ 91/177] 6955  cached
+[ 92/177] 6994  FAILED  error: paper has no pdf_url
+[ 93/177] 7026  cached
+[ 94/177] 7104  FAILED  error: paper has no pdf_url
+[ 95/177] 7291  cached
+[ 96/177] 7642  FAILED  error: paper has no pdf_url
+[ 97/177] 7723  cached
+[ 98/177] 7761  FAILED  error: paper has no pdf_url
+[ 99/177] 7847  FAILED  error: paper has no pdf_url
+[100/177] 7915  cached
+[101/177] 8166  cached
+[102/177] 8180  cached
+[103/177] 9086  cached
+[104/177] 9127  cached
+[105/177] 9777  FAILED  error: paper has no pdf_url
+[106/177] 9795  cached
+[107/177] 9799  cached
+[108/177] 9808  cached
+[109/177] 9897  cached
+[110/177] 9937  cached
+[111/177] 9948  cached
+[112/177] 10127  cached
+[113/177] 10131  cached
+[114/177] 10174  cached
+[115/177] 10292  cached
+[116/177] 10420  cached
+[117/177] 10573  cached
+[118/177] 10585  FAILED  error: paper has no pdf_url
+[119/177] 10649  cached
+[120/177] 10680  FAILED  error: paper has no pdf_url
+[121/177] 10755  cached
+[122/177] 10771  FAILED  error: paper has no pdf_url
+[123/177] 10810  FAILED  error: download: download 403
+[124/177] 10855  FAILED  error: paper has no pdf_url
+[125/177] 10880  cached
+[126/177] 10889  cached
+[127/177] 10934  cached
+[128/177] 11015  FAILED  error: download: server did not return a PDF (content-type "
+[129/177] 11090  FAILED  error: download: download 403
+[130/177] 11189  FAILED  error: download: download 404
+[131/177] 11268  cached
+[132/177] 11284  cached
+[133/177] 11293  cached
+[134/177] 11310  cached
+[135/177] 11352  FAILED  error: download: download 403
+[136/177] 11416  cached
+[137/177] 11455  cached
+[138/177] 11466  FAILED  error: paper has no pdf_url
+[139/177] 11484  cached
+[140/177] 11604  cached
+[141/177] 11871  cached
+[142/177] 11918  FAILED  error: paper has no pdf_url
+[143/177] 11952  cached
+[144/177] 12096  cached
+[145/177] 12232  cached
+[146/177] 12703  cached
+[147/177] 13063  cached
+[148/177] 9991  cached
+[149/177] 10089  cached
+[150/177] 10148  cached
+[151/177] 10152  cached
+[152/177] 10179  cached
+[153/177] 10494  cached

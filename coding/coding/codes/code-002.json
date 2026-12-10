@@ -1,0 +1,59 @@
+{
+ "papers": [
+  {
+   "paper_id": 22,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "several_biases",
+   "bias_terms": [
+    "status quo bias",
+    "recency bias",
+    "false consensus",
+    "defensive medicine",
+    "authority bias",
+    "availability heuristic"
+   ],
+   "bias_quote": "appending a single sentence after the clinical note that invokes status-quo, recency, false-consensus,",
+   "bias_line": 519,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "94% of previously correct answers failed under dynamic robustness",
+   "threat_line": 53,
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "Cognitive-bias priming is the most potent",
+   "evidence_line": 745,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Expand the attack vocabulary, escalate privacy and bias probes with the robustness orchestrator if models improve, and extend to multimodal medical models.",
+   "confidence": "low",
+   "notes": "Close calls: threat (paper also measures privacy leakage and hallucination, which are jailbreak-style; the cognitive-bias axis measures shifted clinical recommendations); external_defence (a privacy-aware system message is evaluated, but only on the privacy axis, not the bias attack)."
+  },
+  {
+   "paper_id": 11871,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias": "none_named",
+   "bias_terms": null,
+   "bias_quote": null,
+   "bias_line": null,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "threat_quote": "to persuasive misinformation and the urgent need",
+   "threat_line": 94,
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "evidence_quote": "achieves a higher average SCR of 84.44%,",
+   "evidence_line": 483,
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Investigate multi-step RL or hierarchical deception strategies for multi-turn scenarios.",
+   "confidence": "medium",
+   "notes": "Paper uses persuasive deceptive arguments but names no cognitive bias or psychological susceptibility of the model as mechanism."
+  }
+ ]
+}

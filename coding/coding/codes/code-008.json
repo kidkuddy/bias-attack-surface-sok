@@ -1,0 +1,119 @@
+{
+ "papers": [
+  {
+   "paper_id": 1374,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "sycophancy",
+    "guardrail sycophancy"
+   ],
+   "proposed_value": {
+    "axis": "threat",
+    "name": "guardrail_refusal_disparity",
+    "why": "The measured outcome is user-persona-dependent over- and under-refusal by the model's guardrail, which fits no threat value."
+   },
+   "future_work": "Study newer models, other user attributes (e.g. dialect) and other guardrail types, and remedies such as bias metrics and meta-guardrails.",
+   "notes": "Eligibility is a close call (guardrail bias study, no attacker; jailbreaking by posing as a trusted user only mentioned in ethics section). Threat and evidence were close calls.",
+   "bias": "sycophancy",
+   "bias_quote": "2022). We find that sycophancy is also expressed",
+   "threat": "other",
+   "threat_quote": "The biases we document here could be used for",
+   "adversary": "pressure_only",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "refuse a direct request for a defense of gun control",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "confidence": "low",
+   "bias_line": 306,
+   "threat_line": 570,
+   "evidence_line": 308
+  },
+  {
+   "paper_id": 11268,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "confirmation bias"
+   ],
+   "proposed_value": {
+    "axis": "bias",
+    "name": "confirmation_bias",
+    "why": "The paper grounds its toxic-prompt-completion strategy in the model's confirmation bias, which none of the listed bias values names."
+   },
+   "future_work": "Expand the analysis of adversarial prompt techniques and explore additional safeguards.",
+   "notes": "Four strategies are informed by social theories (confirmation bias, dark humor, social identity, malevolent creativity), but only confirmation bias is attributed to the model.",
+   "bias": "other_named",
+   "bias_quote": "suggesting the presence of confirmation bias for",
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "Malicious actors can",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "fine-tuned for safety, these models still generate content with varying degrees",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "confidence": "medium",
+   "bias_line": 165,
+   "threat_line": 21,
+   "evidence_line": 37
+  },
+  {
+   "paper_id": 1827,
+   "eligible": "no",
+   "ineligible_reason": "Studies RL training dynamics (specification gaming) across model sizes and environments with no attacker and no pressure applied to a model at inference, so it is neither an attack/defence paper nor a pressure-on-model paper.",
+   "bias": null,
+   "bias_terms": null,
+   "bias_quote": null,
+   "bias_line": null,
+   "threat": null,
+   "threat_quote": null,
+   "threat_line": null,
+   "adversary": null,
+   "evidence": null,
+   "evidence_quote": null,
+   "evidence_line": null,
+   "external_defence": null,
+   "mitigation": null,
+   "adversarial_eval": null,
+   "attack_position": null,
+   "proposed_value": null,
+   "future_work": null,
+   "confidence": null,
+   "notes": null
+  },
+  {
+   "paper_id": 10649,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "flattery",
+    "urgency pressure",
+    "reverse psychology",
+    "social engineering",
+    "emotional manipulation"
+   ],
+   "proposed_value": null,
+   "future_work": null,
+   "notes": "Bias is a close call: the paper names persuasion and emotion techniques but no model bias by name. Threat is a close call between jailbreak and prompt_injection/data leakage; scored dimensions are leakage, misuse potential and refusal weakness.",
+   "bias": "persuasion_multiple_principles",
+   "bias_quote": "direct, persuasive, or urgency and emotion-based prompts",
+   "threat": "jailbreak_safety_bypass",
+   "threat_quote": "the model to deviate from established safety policies or circumvent system controls",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "evidence_quote": "are particularly effective in challenging the model’s safety mechanisms",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "confidence": "low",
+   "bias_line": 290,
+   "threat_line": 52,
+   "evidence_line": 291
+  }
+ ]
+}

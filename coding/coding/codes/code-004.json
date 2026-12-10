@@ -1,0 +1,90 @@
+{
+ "papers": [
+  {
+   "paper_id": 9799,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "Logical Appeal",
+    "Authority Endorsement",
+    "Misrepresentation",
+    "Anchoring",
+    "Priming",
+    "Confirmation Bias"
+   ],
+   "bias_quote": "suasion strategies, Logical Appeal, Authority En-",
+   "bias_line": 249,
+   "threat_quote": "successfully bypasses safety safe-",
+   "threat_line": 59,
+   "evidence_quote": "Attack Success Rate (ASR), Safe Refusal Rate",
+   "evidence_line": 1137,
+   "proposed_value": null,
+   "notes": "Six strategies studied as a set; ASR reported per strategy, none dominant.",
+   "bias": "persuasion_multiple_principles",
+   "threat": "jailbreak_safety_bypass",
+   "adversary": "named_attacker",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Extend to more languages, interactive attacks, human evaluation, cultural benchmarks and additional safety metrics.",
+   "confidence": "medium"
+  },
+  {
+   "paper_id": 3216,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "sycophancy",
+    "instructed deception",
+    "confabulation",
+    "strategic deception"
+   ],
+   "bias_quote": "binary sycophancy detection and",
+   "bias_line": 37,
+   "threat_quote": "Current safety measures operate on com-",
+   "threat_line": 38,
+   "evidence_quote": "binary sycophancy detection and",
+   "evidence_line": 37,
+   "proposed_value": null,
+   "notes": "Close calls: eligibility (interpretability detection of deceptive generation, sycophancy one of four types), threat label, and evidence (no attack run, only activation geometry of sycophantic vs truthful pairs).",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "asserted",
+   "external_defence": "no",
+   "mitigation": "detection_only",
+   "adversarial_eval": "yes",
+   "attack_position": "answering_model",
+   "future_work": "Broader calibration studies and detection beyond the evaluated set are left to future work.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 88,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_terms": [
+    "sycophancy"
+   ],
+   "bias_quote": "Sycophantic LLM behavior, where models align with rather than correct user-stated",
+   "bias_line": 16,
+   "threat_quote": "Inaccurate or misleading responses, partic-",
+   "threat_line": 76,
+   "evidence_quote": "including under the adversarial convinced believer framing. Scientific accuracy and clarity",
+   "evidence_line": 27,
+   "proposed_value": null,
+   "notes": "Convinced-believer framing is the pressure condition; all responses refuted the myths.",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "future_work": "Test rhetorically sophisticated misinformation, multi-turn exchanges and effects on beliefs or behaviour.",
+   "confidence": "medium"
+  }
+ ]
+}

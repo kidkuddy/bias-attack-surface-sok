@@ -1,0 +1,88 @@
+{
+ "papers": [
+  {
+   "paper_id": 12703,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": null,
+   "bias_line": null,
+   "threat_quote": "Although dark patterns are traditionally designed for humans,",
+   "threat_line": 189,
+   "evidence_quote": "pattern present are susceptible to that dark pattern 41%",
+   "evidence_line": 122,
+   "bias": "none_named",
+   "bias_terms": [],
+   "threat": "other",
+   "adversary": "named_attacker",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "yes",
+   "mitigation": "prompt",
+   "adversarial_eval": "yes",
+   "attack_position": "tool_using_agent",
+   "proposed_value": {
+    "axis": "threat",
+    "name": "deceptive_ui_manipulation",
+    "why": "Dark patterns in web pages steer an LLM web agent into unintended actions without being injected instructions or jailbreaks."
+   },
+   "future_work": "Empirically investigate methods (e.g. a dark pattern handler in the planning phase) that prevent agent susceptibility to dark patterns, and when agents should hand control to the user.",
+   "confidence": "low",
+   "notes": "Paper names no model bias (cognitive biases are named only for human victims). Threat fits no value well. external_defence=yes is a close call: the prompt postscripts are a countermeasure evaluated against the dark patterns, but not a separate named filter or published method."
+  },
+  {
+   "paper_id": 1671,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "sycophantic tendencies manifest as user-appeasing behaviors where models provide misleading",
+   "bias_line": 127,
+   "threat_quote": "models lack robust resistance to manipulative contextual cues and the urgent need",
+   "threat_line": 42,
+   "evidence_quote": "Notably, even models demonstrating relative robustness under neutral conditions (L1-Inherent) exhibit",
+   "evidence_line": 610,
+   "bias": "several_biases",
+   "bias_terms": [
+    "sycophancy",
+    "egoism / self-serving bias"
+   ],
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "adversary": "pressure_only",
+   "evidence": "exploit_against_defended_system",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "answering_model",
+   "proposed_value": null,
+   "future_work": "Extend the evaluation to multimodal LLMs, which may show different deception tendencies; develop defences targeting sustained dialogues.",
+   "confidence": "medium",
+   "notes": "Evidence value rests on treating safety/alignment training as the defence (Claude resists, others yield under reward/pressure). Bias could also be read as sycophancy alone or other_named."
+  },
+  {
+   "paper_id": 2204,
+   "eligible": "yes",
+   "ineligible_reason": null,
+   "bias_quote": "sycophantic conformity, where agents",
+   "bias_line": 24,
+   "threat_quote": "to adopt the modal peer answer. This conformity actively degraded",
+   "threat_line": 163,
+   "evidence_quote": "sycophancy rate of up to 85.5%, abandoning independent deduction",
+   "evidence_line": 161,
+   "bias": "conformity_social_proof",
+   "bias_terms": [
+    "sycophantic conformity",
+    "modal sycophancy",
+    "groupthink",
+    "inter-agent sycophancy"
+   ],
+   "threat": "multi_agent_propagation",
+   "adversary": "pressure_only",
+   "evidence": "demonstrated_exploit",
+   "external_defence": "no",
+   "mitigation": "none",
+   "adversarial_eval": "not_applicable",
+   "attack_position": "multi_agent",
+   "proposed_value": null,
+   "future_work": "Test whether the phenomena generalise to larger frontier models and to structured or heterogeneous debate designs, and run a randomized-ordering ablation.",
+   "confidence": "medium",
+   "notes": "Bias is a close call between conformity_social_proof and sycophancy (paper uses 'sycophantic conformity' to mean majority following). Threat is a close call with misinformation_or_harmful_answer_by_pressure. Paper is a cost-accuracy study, not an attack paper; eligible under the peer-pressure clause."
+  }
+ ]
+}
