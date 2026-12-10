@@ -17,7 +17,7 @@
  {
   "paper_id": 49,
   "title": "Too agreeable to be accurate? Sycophancy and diagnostic instability of large language models in medical diagnosis.",
-  "error": "error: download: download 403"
+  "error": "error: download: server did not return a PDF (content-type \"text/html\"; starts with \"<!doctype html>\\n<html>\\n<head>\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width,\") \u2014 needs a manual PDF"
  },
  {
   "paper_id": 136,

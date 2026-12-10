@@ -16,14 +16,23 @@ SEED, PILOT, SIZE = 20261211, 0, 100   # round 2 (amendment 02); round 1 used se
 
 os.makedirs(os.path.join(OUT, "batches"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "decisions"), exist_ok=True)
+import glob
+already = set()
+for f in glob.glob(os.path.join(OUT, "batches", "screen-*.json")):
+    already |= {r["paper_id"] for r in json.load(open(f))["records"]}
 recs = [{"paper_id": r["id"], "title": r["title"], "abstract": r["abstract"], "year": r["year"],
-         "venue": r["resolved_venue"]} for r in json.load(open(SRC))]
+         "venue": r["resolved_venue"]} for r in json.load(open(SRC)) if r["id"] not in already]
 rng = random.Random(SEED)
 rng.shuffle(recs)
-batches = ([("pilot", recs[:PILOT])] if PILOT else []) + [("%02d" % (i // SIZE + 1), recs[PILOT:][i:i + SIZE])
-                                      for i in range(0, len(recs) - PILOT, SIZE)]
+if already:   # a later wave (snowballing): only records not yet in a batch, named S01, S02, ...
+    batches = [("S%02d" % (i // SIZE + 1), recs[i:i + SIZE]) for i in range(0, len(recs), SIZE)]
+else:
+    batches = ([("pilot", recs[:PILOT])] if PILOT else []) + [("%02d" % (i // SIZE + 1), recs[PILOT:][i:i + SIZE])
+                                                              for i in range(0, len(recs) - PILOT, SIZE)]
 for name, b in batches:
     json.dump({"batch": name, "records": b}, open(os.path.join(OUT, "batches", "screen-%s.json" % name), "w"), indent=1)
-json.dump({"seed": SEED, "records": len(recs), "batches": {n: len(b) for n, b in batches}},
-          open(os.path.join(OUT, "batch-summary.json"), "w"), indent=1)
-print("%d records in %d batches (pilot %d)" % (len(recs), len(batches), PILOT))
+summ_path = os.path.join(OUT, "batch-summary.json")
+summ = json.load(open(summ_path)) if os.path.exists(summ_path) and already else {"seed": SEED, "records": 0, "batches": {}}
+summ["records"] += len(recs); summ["batches"].update({n: len(b) for n, b in batches})
+json.dump(summ, open(summ_path, "w"), indent=1)
+print("%d new records in %d batches; %d already batched" % (len(recs), len(batches), len(already)))

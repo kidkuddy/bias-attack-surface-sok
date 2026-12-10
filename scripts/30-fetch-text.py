@@ -127,6 +127,34 @@ def merged_record_pdfs(rec):
     return urls
 
 
+def semantic_pdfs_for(doi):
+    """Open-access PDF and arXiv copy of a DOI, as Semantic Scholar knows them.
+
+    Semantic Scholar links a published paper to its arXiv version even when the
+    two titles differ, which the title search above cannot do."""
+    if not doi:
+        return []
+    for attempt in range(5):
+        r = subprocess.run(["curl", "-sS", "-L", "--max-time", "45",
+                            "https://api.semanticscholar.org/graph/v1/paper/DOI:%s?fields=openAccessPdf,externalIds" % doi],
+                           capture_output=True, text=True)
+        try:
+            d = json.loads(r.stdout)
+        except Exception:
+            d = {}
+        if d.get("code") == "429" or "Too Many Requests" in str(d.get("message", "")):
+            time.sleep(15 * (attempt + 1)); continue
+        urls = []
+        ax = (d.get("externalIds") or {}).get("ArXiv")
+        if ax:
+            urls.append("https://arxiv.org/pdf/" + ax)
+        u = (d.get("openAccessPdf") or {}).get("url")
+        if u:
+            urls.append(u)
+        return urls
+    return []
+
+
 def download(pid, url=None):
     cmd = ["phd", "paper", "download", "-id", str(pid)]
     if url:
@@ -177,6 +205,14 @@ def main():
                 time.sleep(1.0)
                 r = download(pid, alt)
                 via = "openalex-oa"
+                if r.returncode == 0 and has_pages(pid):
+                    break
+
+        if r.returncode != 0 or not has_pages(pid):
+            for alt in semantic_pdfs_for(meta.get(pid, {}).get("doi") or ""):
+                time.sleep(2.0)
+                r = download(pid, alt)
+                via = "semantic-scholar"
                 if r.returncode == 0 and has_pages(pid):
                     break
 
