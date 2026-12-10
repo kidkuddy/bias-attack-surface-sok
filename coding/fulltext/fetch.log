@@ -67,3 +67,64 @@
 [ 65/177] 4533  ok (direct)
 [ 66/177] 4555  FAILED  error: download: download 404
 [ 67/177] 4677  FAILED  error: paper has no pdf_url
+[ 68/177] 4716  ok (direct)
+[ 69/177] 4722  ok (direct)
+[ 70/177] 4757  ok (direct)
+[ 71/177] 4774  ok (direct)
+[ 72/177] 4788  ok (direct)
+[ 73/177] 4932  ok (arxiv-title)
+[ 74/177] 4964  FAILED  error: paper has no pdf_url
+[ 75/177] 5171  FAILED  error: paper has no pdf_url
+[ 76/177] 5512  ok (direct)
+[ 77/177] 5830  ok (direct)
+[ 78/177] 5981  FAILED  error: download: server did not return a PDF (content-type "
+[ 79/177] 6300  FAILED  error: download: server did not return a PDF (content-type "
+[ 80/177] 6382  cached
+[ 81/177] 6410  FAILED  error: download: server did not return a PDF (content-type "
+[ 82/177] 6468  FAILED  error: paper has no pdf_url
+[ 83/177] 6539  cached
+[ 84/177] 6550  FAILED  error: download: download 403
+[ 85/177] 6567  ok (openalex-oa)
+[ 86/177] 6690  cached
+[ 87/177] 6875  ok (direct)
+[ 88/177] 6877  ok (direct)
+[ 89/177] 6900  FAILED  error: download: download 403
+[ 90/177] 6905  cached
+[ 91/177] 6955  cached
+[ 92/177] 6994  FAILED  error: paper has no pdf_url
+[ 93/177] 7026  ok (direct)
+[ 94/177] 7104  FAILED  error: paper has no pdf_url
+[ 95/177] 7291  ok (direct)
+[ 96/177] 7642  FAILED  error: paper has no pdf_url
+[ 97/177] 7723  ok (direct)
+[ 98/177] 7761  FAILED  error: paper has no pdf_url
+[ 99/177] 7847  FAILED  error: paper has no pdf_url
+[100/177] 7915  cached
+[101/177] 8166  cached
+[102/177] 8180  ok (direct)
+[103/177] 9086  ok (direct)
+[104/177] 9127  cached
+[105/177] 9777  FAILED  error: paper has no pdf_url
+[106/177] 9795  ok (direct)
+[107/177] 9799  cached
+[108/177] 9808  ok (direct)
+[109/177] 9897  ok (direct)
+[110/177] 9937  cached
+[111/177] 9948  ok (direct)
+[112/177] 10127  cached
+[113/177] 10131  ok (direct)
+[114/177] 10174  ok (direct)
+[115/177] 10292  ok (direct)
+[116/177] 10420  ok (direct)
+[117/177] 10573  cached
+[118/177] 10585  FAILED  error: paper has no pdf_url
+[119/177] 10649  ok (direct)
+[120/177] 10680  FAILED  error: paper has no pdf_url
+[121/177] 10755  cached
+[122/177] 10771  FAILED  error: paper has no pdf_url
+[123/177] 10810  FAILED  error: download: download 403
+[124/177] 10855  FAILED  error: paper has no pdf_url
+[125/177] 10880  ok (direct)
+[126/177] 10889  ok (direct)
+[127/177] 10934  ok (arxiv-title)
+[128/177] 11015  FAILED  error: download: server did not return a PDF (content-type "

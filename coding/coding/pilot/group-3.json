@@ -1,0 +1,36 @@
+{
+ "papers": [
+  {
+   "paper_id": 1374,
+   "title": "ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1374.txt",
+   "chars": 160388
+  },
+  {
+   "paper_id": 6567,
+   "title": "Prompt-mediated perceptual conformity in multimodal language models follows Social Impact Theory",
+   "year": 2026,
+   "venue": "advances.in/psychology",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6567.txt",
+   "chars": 120307
+  },
+  {
+   "paper_id": 3718,
+   "title": "Protocol-dependent conformity in open-weight large language models under fixed wrong-peer signals",
+   "year": 2026,
+   "venue": "AI Agent",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3718.txt",
+   "chars": 91095
+  },
+  {
+   "paper_id": 10934,
+   "title": "Guarding the Guardrails: A Taxonomy-Driven Approach to Jailbreak Detection",
+   "year": 2025,
+   "venue": "Proceedings of IASEAI Conference",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10934.txt",
+   "chars": 71141
+  }
+ ]
+}

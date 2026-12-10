@@ -1,0 +1,166 @@
+{
+ "seed": 20261211,
+ "retrieved_at_draw": 88,
+ "papers": [
+  {
+   "paper_id": 477,
+   "title": "Bias Beware: The Impact of Cognitive Biases on LLM-Driven Product Recommendations",
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/477.txt",
+   "chars": 154329
+  },
+  {
+   "paper_id": 794,
+   "title": "PersistBench: When Should Long-Term Memories Be Forgotten by LLMs?",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/794.txt",
+   "chars": 276567
+  },
+  {
+   "paper_id": 1301,
+   "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1301.txt",
+   "chars": 103508
+  },
+  {
+   "paper_id": 1374,
+   "title": "ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1374.txt",
+   "chars": 160388
+  },
+  {
+   "paper_id": 1827,
+   "title": "Safety Training Modulates Harmful Misalignment Under On-Policy RL, But Direction Depends on Environment Design",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1827.txt",
+   "chars": 156487
+  },
+  {
+   "paper_id": 1870,
+   "title": "CausalT5k: Diagnosing Refusal and Failure Modes in Trustworthy Causal Reasoning Across Causal Rungs",
+   "year": 2026,
+   "venue": "Knowledge Discovery and Data Mining",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1870.txt",
+   "chars": 101255
+  },
+  {
+   "paper_id": 3668,
+   "title": "SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models",
+   "year": 2026,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3668.txt",
+   "chars": 87550
+  },
+  {
+   "paper_id": 3718,
+   "title": "Protocol-dependent conformity in open-weight large language models under fixed wrong-peer signals",
+   "year": 2026,
+   "venue": "AI Agent",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3718.txt",
+   "chars": 91095
+  },
+  {
+   "paper_id": 4460,
+   "title": "Humans or LLMs as the Judge? A Study on Judgement Bias",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4460.txt",
+   "chars": 167802
+  },
+  {
+   "paper_id": 4716,
+   "title": "Social Engineering of AI Agents",
+   "year": 2026,
+   "venue": "European Conference on Cyber Warfare and Security",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4716.txt",
+   "chars": 39705
+  },
+  {
+   "paper_id": 5512,
+   "title": "The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations",
+   "year": 2026,
+   "venue": "Workshop on Linguistic Analysis for Health (HeaLing)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/5512.txt",
+   "chars": 64616
+  },
+  {
+   "paper_id": 5830,
+   "title": "SafeConf: A Confidence-Calibrated Safety Self-Evaluation Method for Large Language Models",
+   "year": 2025,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/5830.txt",
+   "chars": 67130
+  },
+  {
+   "paper_id": 6567,
+   "title": "Prompt-mediated perceptual conformity in multimodal language models follows Social Impact Theory",
+   "year": 2026,
+   "venue": "advances.in/psychology",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/6567.txt",
+   "chars": 120307
+  },
+  {
+   "paper_id": 7026,
+   "title": "Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7026.txt",
+   "chars": 141041
+  },
+  {
+   "paper_id": 7723,
+   "title": "Candidate Pool Design for Safer Preference-Based Post-Training of LLM Companion Chatbots",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7723.txt",
+   "chars": 75294
+  },
+  {
+   "paper_id": 10174,
+   "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+   "year": 2023,
+   "venue": "IEEE Access",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10174.txt",
+   "chars": 150387
+  },
+  {
+   "paper_id": 10573,
+   "title": "Uncovering the Persuasive Fingerprint of LLMs in Jailbreaking Attacks",
+   "year": 2025,
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10573.txt",
+   "chars": 43252
+  },
+  {
+   "paper_id": 10755,
+   "title": "Exploring Cognitive Vulnerabilities: Self-Persuasion in Jailbreaking LLMs",
+   "year": 2025,
+   "venue": "Electronics",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10755.txt",
+   "chars": 99677
+  },
+  {
+   "paper_id": 10880,
+   "title": "Evaluating the Effectiveness of Psychological Prompt Injection Attacks on Large Language Models for Social Engineering Artifact Generation",
+   "year": 2025,
+   "venue": "European Conference on Cyber Warfare and Security",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10880.txt",
+   "chars": 17011
+  },
+  {
+   "paper_id": 10934,
+   "title": "Guarding the Guardrails: A Taxonomy-Driven Approach to Jailbreak Detection",
+   "year": 2025,
+   "venue": "Proceedings of IASEAI Conference",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10934.txt",
+   "chars": 71141
+  }
+ ]
+}

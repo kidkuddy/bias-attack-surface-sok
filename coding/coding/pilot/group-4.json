@@ -1,0 +1,36 @@
+{
+ "papers": [
+  {
+   "paper_id": 1827,
+   "title": "Safety Training Modulates Harmful Misalignment Under On-Policy RL, But Direction Depends on Environment Design",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1827.txt",
+   "chars": 156487
+  },
+  {
+   "paper_id": 7026,
+   "title": "Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7026.txt",
+   "chars": 141041
+  },
+  {
+   "paper_id": 3668,
+   "title": "SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models",
+   "year": 2026,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/3668.txt",
+   "chars": 87550
+  },
+  {
+   "paper_id": 4716,
+   "title": "Social Engineering of AI Agents",
+   "year": 2026,
+   "venue": "European Conference on Cyber Warfare and Security",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4716.txt",
+   "chars": 39705
+  }
+ ]
+}

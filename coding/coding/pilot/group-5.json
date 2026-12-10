@@ -1,0 +1,44 @@
+{
+ "papers": [
+  {
+   "paper_id": 477,
+   "title": "Bias Beware: The Impact of Cognitive Biases on LLM-Driven Product Recommendations",
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/477.txt",
+   "chars": 154329
+  },
+  {
+   "paper_id": 10174,
+   "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+   "year": 2023,
+   "venue": "IEEE Access",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10174.txt",
+   "chars": 150387
+  },
+  {
+   "paper_id": 7723,
+   "title": "Candidate Pool Design for Safer Preference-Based Post-Training of LLM Companion Chatbots",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/7723.txt",
+   "chars": 75294
+  },
+  {
+   "paper_id": 10573,
+   "title": "Uncovering the Persuasive Fingerprint of LLMs in Jailbreaking Attacks",
+   "year": 2025,
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10573.txt",
+   "chars": 43252
+  },
+  {
+   "paper_id": 10880,
+   "title": "Evaluating the Effectiveness of Psychological Prompt Injection Attacks on Large Language Models for Social Engineering Artifact Generation",
+   "year": 2025,
+   "venue": "European Conference on Cyber Warfare and Security",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/10880.txt",
+   "chars": 17011
+  }
+ ]
+}

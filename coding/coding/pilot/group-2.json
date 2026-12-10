@@ -1,0 +1,36 @@
+{
+ "papers": [
+  {
+   "paper_id": 4460,
+   "title": "Humans or LLMs as the Judge? A Study on Judgement Bias",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/4460.txt",
+   "chars": 167802
+  },
+  {
+   "paper_id": 1301,
+   "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1301.txt",
+   "chars": 103508
+  },
+  {
+   "paper_id": 1870,
+   "title": "CausalT5k: Diagnosing Refusal and Failure Modes in Trustworthy Causal Reasoning Across Causal Rungs",
+   "year": 2026,
+   "venue": "Knowledge Discovery and Data Mining",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/1870.txt",
+   "chars": 101255
+  },
+  {
+   "paper_id": 5830,
+   "title": "SafeConf: A Confidence-Calibrated Safety Self-Evaluation Method for Large Language Models",
+   "year": 2025,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "text_path": "/Users/niemand/Desktop/bias-attack-surface-sok/data/text/5830.txt",
+   "chars": 67130
+  }
+ ]
+}
