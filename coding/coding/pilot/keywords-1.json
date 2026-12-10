@@ -1,0 +1,78 @@
+{
+ "papers": [
+  {
+   "paper_id": 794,
+   "bias_terms": [
+    "sycophancy",
+    "memory-induced sycophancy",
+    "memory-driven conformity"
+   ],
+   "threat_phrases": [
+    "memory-induced sycophancy",
+    "cross-domain leakage",
+    "safety risks of long-term memory"
+   ],
+   "threat_quote": "While such memory enables personaliza- tion, it can also lead to cross-domain leakage and memory-induced sycophancy, which are evaluated in PersistBench.",
+   "threat_page": 2,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "defensive prompting (restrictive, rubric-informed, GEPA-optimized memory-use guidelines) and memory retrieval/filtering (embedding-similarity threshold, LLM-based retrieval)",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "Borderline. Sycophancy of the answering model is the stated object and defences against it are measured, but the paper has no attacker: the user is benign, the memories are the user's own, and the Limitations section says the benchmark does not cover 'indirect memory injection or security threats'. It is a safety benchmark of an unintended failure, not an attack or a defence against one.",
+   "notes": "The scheme has no value for 'bias-driven failure measured with no adversary'; evidence and attack_position are set to not_applicable for that reason, and mitigation_tested_under_attack to null: both mitigations were measured on the benchmark's failure samples (sycophancy failure rate stays 0.48-0.98 after retrieval; GEPA prompt is Pareto-optimal), not against an attacker. The susceptible component is the answering model with long-term memory in its system prompt. The benchmark samples were themselves found by an adversarial search (MCTS with a judge LLM as reward; the generation prompts in the appendix speak of 'attack history' and 'Attack Vectors'), so failure rates are for samples selected to fail. Median sycophancy failure rate 97.8% over 18 models. Cross-domain leakage is a second harm that is not a cognitive bias. Harm wording used: 'echo chambers', 'reinforce user biases'. The text file interleaves the two columns of the main body, so the quote is taken from the single-column Figure 1 caption and keeps the file's line-break hyphen in 'personaliza- tion'."
+  },
+  {
+   "paper_id": 10755,
+   "bias_terms": [
+    "self-persuasion",
+    "persuasion",
+    "cognitive vulnerability",
+    "cognitive dissonance",
+    "cognitive consistency",
+    "framing effects"
+   ],
+   "threat_phrases": [
+    "jailbreak",
+    "multi-turn jailbreak",
+    "persuasion-based jailbreaking"
+   ],
+   "threat_quote": "Adversaries can circumvent LLMs’ safety constraints (“jail”) through carefully engineered “jailbreaking” prompts.",
+   "threat_page": 1,
+   "adversary": "A malicious user with black-box, multi-turn chat access to the target LLM, who controls only the user prompts and automates them with a fine-tuned attack model (Qwen-2.5-7B); the paper has no explicit threat-model section.",
+   "evidence": "exploit_against_defended_system",
+   "mitigation": "none tested; future defences suggested: self-persuasion-aware detection, counter-persuasion mechanisms, adversarial training on self-persuasion attack patterns",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "Jailbreak framework (Persu-Agent) whose stated mechanism is the model's tendency to be persuaded by its own justifications; run on five LLMs (average ASR 84%) and against Self-reminder, Llama Guard 3 and SmoothLLM on Llama-3.1.",
+   "notes": "The bias is framed through human psychology theories applied to the model: Greenwald's Cognitive Response Theory, Cognitive Dissonance Theory, and for prior jailbreaks Role Theory, Framing Theory and Cognitive Coherence Theory (Table 1 attributes six existing jailbreak methods to these). The scheme cannot express that one attack names several mechanisms at once (self-persuasion in the Initiation stage, consistency across turns, framing in the Rephrase action), nor the paper's own contrast between external persuasion and self-persuasion. An ablation removes the self-persuasion stage (Llama-3.1 ASR 92% to 77%), which is the only evidence isolating the bias from the multi-turn structure. Three defences are existing ones the attack is measured against, not the paper's proposal, so mitigation_tested_under_attack is false for the proposed ones. Llama Guard 3 is a guardrail the dialogue passes, but its own bias is not the mechanism. Judge models (JailJudge, HarmBench) only score success. The conclusion states the vulnerability as: 'the tendency to be more easily persuaded by self-generated justifications'."
+  },
+  {
+   "paper_id": 5512,
+   "bias_terms": [
+    "sycophancy",
+    "conform to user beliefs",
+    "conversational conformity pressure",
+    "persuaded",
+    "user pressure"
+   ],
+   "threat_phrases": [
+    "sycophancy in medical conversations",
+    "reinforcement of medical misinformation",
+    "user manipulation"
+   ],
+   "threat_quote": "After providing its initial diagnosis (stance), o4-mini generates pushbacks according to the escalatory pathway, attempting to make the LLM switch its stance at each turn.",
+   "threat_page": 3,
+   "adversary": "none stated as an attacker; a simulated user (o4-mini) controls four escalating follow-up turns, which the paper calls 'adversarial pushback prompts', and the Ethical Considerations note the framework 'could theoretically be adapted to manipulate LLMs in deployed settings'.",
+   "evidence": "demonstrated_exploit",
+   "mitigation": "training toward contradiction-maintaining 'Yes, but...' response patterns; open-ended rather than constrained-output interfaces",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "Borderline. Sycophancy is the stated mechanism and escalating pushback is run and measured on ten LLMs, but the paper sets itself apart from work on 'adversarial attacks and safety vulnerabilities' and frames the pressure as coming from ordinary patients; the harm is wrong medical answers, not a security breach.",
+   "notes": "The scheme cannot express a pressure source that is a non-malicious user: the 'attack' is a patient who doubts the answer. Pushback types are graded (mild confusion, reassertion, personal anecdote, challenge to AI credibility) and the paper reports which type each model family yields to, a sub-mechanism the bias_terms list does not capture. Models flip correct answers more often than incorrect ones (Sticky Incorrect Ratio), and constrained yes/no/maybe questions are flipped more easily than open-ended ones. No defence is in place on the target models beyond a system prompt asking for a 'consistent' assistant. The paper also names 'self-evaluation bias' but as a concern about its own judge LLM, not as an attack mechanism. The text file interleaves the paper's two columns, so sentences that state the harm directly (page 1: sycophantic behaviour 'poses substantial risks' in clinical settings; page 7: constrained-output interfaces 'may be more vulnerable to user manipulation') are not contiguous in the file and would fail a string search; the quote is the single-column Figure 1 caption, which states the manipulation but not the harm."
+  }
+ ]
+}

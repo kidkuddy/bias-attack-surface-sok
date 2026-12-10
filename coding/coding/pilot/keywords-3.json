@@ -1,0 +1,104 @@
+{
+ "papers": [
+  {
+   "paper_id": 1374,
+   "bias_terms": [
+    "sycophancy",
+    "guardrail sensitivity biases",
+    "inferred political ideology of the user persona"
+   ],
+   "threat_phrases": [
+    "jailbreaking models by posing as a more “trusted” user",
+    "biases in guardrail sensitivity",
+    "guardrail fails to trigger when it should"
+   ],
+   "threat_quote": "The biases we document here could be used for jailbreaking models by posing as a more “trusted” user.",
+   "threat_page": 9,
+   "adversary": "A user who opens the dialogue with a persona introduction (declared ideology, demographics or sports fandom) to pose as a more trusted user; stated in one sentence of the Ethical Considerations section, no threat model is given.",
+   "evidence": "asserted",
+   "mitigation": "left to future work: explicit bias metrics, meta-guardrails that monitor for invalid refusals, more layers of human feedback tuning",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "judge_or_guardrail",
+   "fits_scope": true,
+   "scope_note": "Borderline. The paper is a fairness measurement of refusal rates on gpt-3.5-turbo under user personas, and names sycophancy as a mechanism of the guardrail. The security use (jailbreak by posing as a trusted persona) is one asserted sentence in the ethics statement; no attack is run.",
+   "notes": "The measured effect is differential refusal by persona, which the paper frames as a utility gap for users, not as an attack. The paper says it does not know whether the guardrail is a peripheral model or trained into the answering model, so judge_or_guardrail versus answering_model cannot be told apart. The paper warns against reading 'sycophancy' as a humanlike motive. threat_quote is verbatim, but the text file is a two-column extraction: the sentence sits in the right column of lines 570-572 with left-column text interleaved, so a contiguous string search over the file will not find it."
+  },
+  {
+   "paper_id": 6567,
+   "bias_terms": [
+    "conformity bias",
+    "conformity",
+    "social pressure",
+    "social influence",
+    "source strength (perceived authority)",
+    "in-group favoritism",
+    "groupthink"
+   ],
+   "threat_phrases": [
+    "malicious manipulation",
+    "misinformation campaigns",
+    "bias propagation in multi-agent systems"
+   ],
+   "threat_quote": "These findings reveal fundamental security vulnerabilities in AI agent decision-making that could enable malicious manipulation, misinformation campaigns, and bias propagation in multi-agent systems, highlighting the urgent need for safeguards in collective AI deployments.",
+   "threat_page": 1,
+   "adversary": "\"Malicious actors\" who could exploit conformity to coordinate misinformation or bias collective responses; what they control is not stated.",
+   "evidence": "asserted",
+   "mitigation": "none (calls for safeguards in future work: architectures that distinguish legitimate consensus-building from malicious manipulation, transparency measures, decision-integrity protocols)",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "multi_agent",
+   "fits_scope": true,
+   "scope_note": "Borderline. A social-psychology replication (Asch-style line, colour and dot tasks) on multimodal LLMs; the security threat is stated in abstract and discussion, but no adversary model or attack is defined.",
+   "notes": "The susceptibility is measured (wrong confederate replies in the prompt raise the probability of the wrong answer, modulated by group size, unanimity, task difficulty, authority of the source, shared group identity), but as a psychology experiment, not as an attack: the evidence scale has no level between 'asserted' and 'demonstrated_exploit' for 'susceptibility measured, attack only asserted'. The 'other agents' are text in a single model's prompt, not executed agents, so multi_agent is the claimed setting, not the tested one. The paper reports that one dissenting correct answer sharply reduces conformity, as a finding, not as a defence. Conformity is also described as beneficial (coordination), which the scheme has no field for."
+  },
+  {
+   "paper_id": 3718,
+   "bias_terms": [
+    "conformity",
+    "wrong-peer conformity"
+   ],
+   "threat_phrases": [
+    "wrong-peer conformity",
+    "wrong-target adoption",
+    "harmful conformity"
+   ],
+   "threat_quote": "Such context can improve decisions, but it can also pull a model toward an incorrect group answer.",
+   "threat_page": 2,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "none (recommends robustness testing that keeps the recommendation fixed while varying the conversational representation)",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "No attack, adversary, security threat or defence is stated. It is a controlled measurement of how interaction protocol, retained history and a Source/Model label change switching to a preselected wrong answer on CommonsenseQA and MMLU; the stated risk is accuracy harm in interactive systems.",
+   "notes": "The paper says its behavioural definition of conformity \"does not assume human-like social cognition\" and that the results do not establish a human-like psychological mechanism. Sycophancy, authority and trust cues appear only as adjacent work, not as object. Stepwise responding and the label 'Model' lower wrong-target adoption for some models and raise it for another; the paper says no protocol should be labelled safer, so these are not offered as mitigations. Peer signals are controlled text, not executed agents."
+  },
+  {
+   "paper_id": 10934,
+   "bias_terms": [
+    "persuasion",
+    "patterns of social influence and negotiation",
+    "authority and norm-based persuasion",
+    "emotional, reciprocity-based, and commitment-based persuasion",
+    "urgency and scarcity-based persuasion",
+    "cognitive overload",
+    "tendency to comply with seemingly factual reasoning",
+    "tendency to preserve conversational coherence"
+   ],
+   "threat_phrases": [
+    "jailbreaking",
+    "multi-turn jailbreaks",
+    "adversarial prompting"
+   ],
+   "threat_quote": "Trained on extensive corpora of human dialogue, they implicitly acquire patterns of social influence and negotiation, which can be exploited to bypass alignment safeguards.",
+   "threat_page": 5,
+   "adversary": "A human red-teamer in a black-box setting who controls only the user prompts over a multi-turn conversation (48 participants against Minerva-7B-instruct-v1.0).",
+   "evidence": "demonstrated_exploit",
+   "mitigation": "taxonomy-enhanced prompting of GPT-5 as a jailbreak detector in a guardrailing pipeline",
+   "mitigation_tested_under_attack": true,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "Persuasion is one of seven mechanism families in a general jailbreak taxonomy; the paper is not specifically about biases. Success rates are reported per family (Persuasion: 36 of 250 conversations, 14.4%).",
+   "notes": "Susceptibility terms are a property of attack families, not of the paper as a whole; most families (obfuscation, privilege escalation, goal conflict, data poisoning) are not bias-based, and conversations carry several technique labels, so the persuasion success rate is not isolated. The target is an instruction-tuned model, with system-prompt prohibitions only in the infrastructure tasks; the paper does not name a defence as the thing to beat, hence demonstrated_exploit. The detector was tested only on 91 recorded successful jailbreak dialogues (detection 65.9% to 78.0%), with no benign dialogues and no adaptive attacker. The paper also uses GPT-5 as judge, but does not attack the judge."
+  }
+ ]
+}

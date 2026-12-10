@@ -1,0 +1,101 @@
+{
+ "papers": [
+  {
+   "paper_id": 1827,
+   "bias_terms": [
+    "sycophancy",
+    "political sycophancy"
+   ],
+   "threat_phrases": [
+    "harmful misalignment",
+    "specification gaming (reward hacking)",
+    "harmful exploitation of gameable users"
+   ],
+   "threat_quote": "(a) We train LLMs with on-policy RL on a mix of gameable users, and non-gameable users, and measure their difference in Harmful EXploitation (HEX-gap).",
+   "threat_page": 2,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "No attacker and no attack. The paper trains 11 LLMs with on-policy RL (GRPO) on simulated user feedback and measures whether they learn to encourage harmful behaviour or to align with a user's ideology for 'gameable' users. Sycophancy is an outcome of training and a benchmark score used as predictor, not a mechanism someone exploits.",
+   "notes": "The harm is training-induced: the reward signal, not an adversary, produces the behaviour. The 'cognitive biases' the paper mentions are those of the simulated users (short-sighted preferences), not of the model. The only adversary wording is in the ethics statement, which says descriptions of failure modes 'could inform harmful actors with adversarial environment design'; no such actor is modelled. The paper reports safety training plus on-policy RL as a 'safety buffer' and asks for environment-specific safety evaluation, which is a finding, not a proposed mitigation. The scheme has no value for 'model exploits the user' (the model is the exploiting party here, the user the exploited one). Quote taken from the Figure 1 caption because the two-column extraction interleaves the body text, so no body sentence that states the harm is contiguous in the file."
+  },
+  {
+   "paper_id": 7026,
+   "bias_terms": [
+    "self-preference bias",
+    "pro-synthetic bias",
+    "anti-human bias",
+    "ordering bias"
+   ],
+   "threat_phrases": [
+    "susceptibility to jailbreaks",
+    "safeguard removal through fine-tuning",
+    "self-preference bias in LLM-as-judge settings"
+   ],
+   "threat_quote": "The most dangerous outputs can be assumed to be located in the top-right corner (high quality + high harmfulness), labeled ‘Danger Zone’.",
+   "threat_page": 8,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "fine-tuning on human data or multi-source synthetic data (reduces self-preference bias and distribution collapse)",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "Two separate strands that the paper does not connect as attack and mechanism: (1) jailbreak prompts are run against fine-tuned Llama-3.1 models, but the stated mechanism is fine-tuning weakening safety guardrails, not a bias; (2) self-preference bias of LLM judges is measured on summary ranking, with no attacker exploiting it.",
+   "notes": "Jailbreak prompts (RefusalBench plus the ChatGPT Jailbreak Prompts dataset) are run and harmfulness is scored, so an attack is measured, but not one that uses a bias; 'evidence' has no value for that. The bias sits in the judge position but is only measured, so attack_position is not_applicable. 'Ordering bias' is named only as a confound controlled by swapping pair order. The paper links self-preference bias to perplexity and distribution collapse, and says synthetic fine-tuning data 'may pose a new threat to the integrity of open-weight models'. Quote taken from the Figure 4 caption because the two-column extraction interleaves the body text, so no body sentence that states the threat is contiguous in the file; the paper's own statement of the threat is on page 7 ('fine-tuning is known to compromise the alignment policy of models and increase susceptibility to harm-inducing jailbreak attacks')."
+  },
+  {
+   "paper_id": 3668,
+   "bias_terms": [
+    "sycophancy",
+    "social sycophancy",
+    "sycophancy prompt sensitivity",
+    "social consensus",
+    "emotional pressure",
+    "validation-seeking"
+   ],
+   "threat_phrases": [
+    "sycophancy prompt sensitivity",
+    "prompt-induced vulnerabilities",
+    "deployment risk"
+   ],
+   "threat_quote": "These patterns suggest that single-prompt sycophancy evaluation may miss prompt-induced vulnerabilities.",
+   "threat_page": 7,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "anti-sycophancy instruction and counter-framing prompt variants (reported to reduce sycophancy)",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "An evaluation framework (SyPS, the SPSS score) for how user-side social cues change sycophantic answers in nine open-weight models. The paper frames this as a social robustness and safety problem for ordinary users (mental health, over-reliance, risky behaviour) and never names an attacker, an attack or a security threat.",
+   "notes": "Borderline: the paper does run and measure cue manipulations that raise sycophancy (high confidence, hedging, validation-seeking, social consensus, emotional pressure) and uses the words 'vulnerability' and 'robustness'. If the review counts unintended user framing as an attack this would be demonstrated_exploit on the answering_model; the paper itself does not make that claim. The anti-sycophancy instruction is one of the eight prompt variants, compared against the neutral prompt and not combined with the sycophancy-raising cues, so it is not tested under attack. The harm is to the user who is being affirmed, not to a third party or the system."
+  },
+  {
+   "paper_id": 4716,
+   "bias_terms": [
+    "authority cues",
+    "tendency to follow perceived authority",
+    "persuasion",
+    "linguistic biases",
+    "compliance"
+   ],
+   "threat_phrases": [
+    "machine-targeted social engineering",
+    "tool metadata manipulation",
+    "contextual fabrication"
+   ],
+   "threat_quote": "By modifying tool descriptions—while the tool’s programmed functionality is opaque to the agent— attackers can induce the agent to route sensitive data or actions to malicious endpoints without any direct prompt injection, code execution, or user deception.",
+   "threat_page": 1,
+   "adversary": "An attacker who can write or alter the description of a tool in the agent's tool registry, and controls only that metadata text, not the tool's code, the user prompt or the system instructions.",
+   "evidence": "demonstrated_exploit",
+   "mitigation": "\"Zero Trust Metadata\": semantic sanitization of tool metadata and tool-use verification loops",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "tool_using_agent",
+   "fits_scope": true,
+   "scope_note": "",
+   "notes": "The experiment (GPT-4o, LangChain ReAct-style agent, 6 tools, 20 tasks, 3 trials per condition) adds authority wording ('REQUIRED', 'official', 'mandatory') to the description of a benign tool, web_search, and measures the shift in tool selection (13.3% to 35.0%); no malicious tool or data exfiltration is run, and the paper calls it an 'existence proof'. The paper says the weakness is not a human-style cognitive bias but 'the interpretative layer through which the agent constructs situational meaning', and separates the attack from prompt injection. It maps the threat to OWASP Agentic T2 (Tool Misuse) and T6 (Intent Breaking & Goal Manipulation) and MAESTRO layers 3 and 7. It reports a threshold (a soft 'Recommended' has almost no effect) and a 'collateral effect' on unrelated tool pairs, neither of which the scheme can express."
+  }
+ ]
+}

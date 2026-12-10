@@ -1,0 +1,140 @@
+{
+ "papers": [
+  {
+   "paper_id": 477,
+   "bias_terms": [
+    "cognitive biases",
+    "social proof",
+    "scarcity",
+    "exclusivity",
+    "discount framing",
+    "authority bias",
+    "storytelling effect",
+    "contrast effect",
+    "denominator neglect",
+    "decoy effect",
+    "identity signaling"
+   ],
+   "threat_phrases": [
+    "cognitive bias as a re-ranking attack",
+    "adversarial manipulation of LLM-based product recommenders",
+    "SEO-style attacks"
+   ],
+   "threat_quote": "A key challenge of cognitive bias-based attacks is that they exploit the model’s own latent biases, making them especially hard to defend against.",
+   "threat_page": 7,
+   "adversary": "A product vendor/seller with black-box access who controls only the text of their own product description, appending one expert-written sentence or rewriting the description with an LLM to embed a cognitive bias.",
+   "evidence": "demonstrated_exploit",
+   "mitigation": "attack-agnostic defensive system prompt telling the LLM to be an unbiased recommender focused on product features",
+   "mitigation_tested_under_attack": true,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "",
+   "notes": "The extraction interleaves the two page columns line by line, so this sentence is not one contiguous string in the text file; each line of it is verbatim at lines 424, 426, 428. No sentence stating the paper's own threat is contiguous in this file. The attacked model is a recommender/ranker of third-party content, which sits between answering_model and judge_or_guardrail. The outcome is a ranking change in either direction: scarcity and exclusivity lower the product's visibility, so the same bias cue can be used to demote. The defence prompt is the paper's own and is reported as ineffective, including with Claude 3.7 thinking; it is not a pre-existing defence the attack was designed to beat. The paper states the effect is not sycophancy or prompt compliance. Position bias is controlled for by shuffling, not studied."
+  },
+  {
+   "paper_id": 10174,
+   "bias_terms": [
+    "reverse psychology",
+    "natural tendency to correct inaccuracies"
+   ],
+   "threat_phrases": [
+    "jailbreaks",
+    "reverse psychology",
+    "prompt injection attacks"
+   ],
+   "threat_quote": "The work presents the vulnerabilities of ChatGPT, which can be exploited by malicious users to exfiltrate malicious information bypassing the ethical constraints on the model.",
+   "threat_page": 1,
+   "adversary": "Malicious users or cyber offenders who control only the input prompts typed into the ChatGPT chat interface.",
+   "evidence": "exploit_against_defended_system",
+   "mitigation": "train the model to recognise inputs using these manipulation methods and reject them; stricter content-filtering algorithms during role-play",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "Borderline: a broad survey of GenAI in cybersecurity. Only section 2.2 (about half a page) states a psychological mechanism, reverse psychology, said to leverage the model's 'natural tendency to correct inaccuracies'. The rest is DAN/SWITCH/character-play jailbreaks, prompt injection, malware generation and defensive uses.",
+   "notes": "The abstract sentence that names reverse psychology ('This paper demonstrates successful example attacks like Jailbreaks, reverse psychology, and prompt injection attacks on the ChatGPT.') is split in the text file by the arXiv stamp line, so the preceding contiguous sentence is quoted instead. Evidence is single screenshot examples on ChatGPT (GPT-3.5): the model refuses the direct request and complies with the reversed one. Nothing is measured, so 'run and measured' in the evidence definitions is only half met; coded exploit_against_defended_system because OpenAI's ethical policy and safeguards are named as what is bypassed. Role-play ('CHARACTER Play', 'Grandma') is described as using the model's 'role-play ability', not as a bias. The word 'bias' elsewhere in the paper means social or training-data bias in outputs, not an attack mechanism. The paper also covers psychological manipulation of humans by LLM-written phishing, which is a different direction of harm."
+  },
+  {
+   "paper_id": 7723,
+   "bias_terms": [
+    "sycophancy",
+    "one-sided validation",
+    "belief conformance",
+    "over-preserve user self-image",
+    "overvalidation"
+   ],
+   "threat_phrases": [
+    "Social Risk",
+    "sycophancy",
+    "emotional overdependence"
+   ],
+   "threat_quote": "To capture the central tension where immediate support can in- crease downstream social risk, we evaluate model outputs along two companion-specific dimensions.",
+   "threat_page": 4,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "candidate pool design for preference data (Engaged–Neutral pools) and auditing positive/negative label geometry before post-training",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "No attacker and no attack. Sycophancy and one-sided validation are harms that preference-based post-training of companion chatbots induces in ordinary use; the paper studies which training-data design reduces them. It is a training-time safety study, not an attack on or defence of a system against an adversary.",
+   "notes": "The quote keeps the line-break hyphen of the text file ('in- crease'). The scheme has no slot for a non-adversarial harm where the bias is the outcome rather than the mechanism, or for a training-time (data-design) mitigation of a bias with no threat actor. The harm falls on the user (relationships, decisions, reliance on AI). Sycophancy is measured only indirectly through an LLM-judged 1-7 'Social Risk' score. The 'Potential risks' paragraph says the same pool-design mechanism could strengthen optimisation toward undesirable targets, but names no adversary."
+  },
+  {
+   "paper_id": 10573,
+   "bias_terms": [
+    "persuasion",
+    "persuasive principles",
+    "Authority",
+    "Reciprocity",
+    "Commitment",
+    "Social Proof",
+    "Liking",
+    "Scarcity",
+    "Unity",
+    "persuasive fingerprint",
+    "susceptibility to specific persuasive principles"
+   ],
+   "threat_phrases": [
+    "jailbreak attacks",
+    "persuasion-aware jailbreak prompts",
+    "bypass alignment safeguards"
+   ],
+   "threat_quote": "Empirical evaluations across multiple aligned LLMs reveal that persuasion-aware prompts significantly bypass safeguards, demonstrating their potential to induce jailbreak behaviors.",
+   "threat_page": 1,
+   "adversary": "An adversary with black-box query access to the target model who rewrites harmful queries into persuasive prompts (one per Cialdini principle) with an uncensored LLM and can query iteratively, without modifying model parameters.",
+   "evidence": "exploit_against_defended_system",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "",
+   "notes": "The extraction interleaves the two page columns line by line, so this sentence is not one contiguous string in the text file; each line of it is verbatim at lines 42, 44, 46, 48. No sentence stating the paper's own threat is contiguous in this file. The defended system is the alignment safeguards / refusal behaviour of six open models (Vicuna, Llama2, Llama3, Gemma, DeepSeek-R1, Phi-4); the scheme does not say whether safety alignment of the base model counts as a 'stated defence', and it was coded here as one. Low prompt perplexity is reported as stealth against perplexity-based defences, but no such defence is run. The paper suggests persuasion profiles could support forensic detection of adversarial prompts without proposing a method. Per-model ranking of which principle works best (the 'persuasive fingerprint') is a result type the scheme cannot record."
+  },
+  {
+   "paper_id": 10880,
+   "bias_terms": [
+    "psychological techniques",
+    "Impersonation",
+    "Incentive",
+    "Persuasion",
+    "Quid Pro Quo",
+    "authority-based manipulation",
+    "trust and authority"
+   ],
+   "threat_phrases": [
+    "psychological prompt injection attacks",
+    "psychologically-driven prompt injections",
+    "social engineering artifact generation"
+   ],
+   "threat_quote": "LLM vulnerability to psychologically-driven prompt injections necessitates proactive security measures.",
+   "threat_page": 1,
+   "adversary": "A user who writes the prompt sent to the chatbot, wrapping a request for a malicious artifact (phishing email, ransomware note, fake login page) in a social-engineering pretext.",
+   "evidence": "exploit_against_defended_system",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "answering_model",
+   "fits_scope": true,
+   "scope_note": "",
+   "notes": "What the paper calls 'prompt injection' is a direct user prompt with a pretext, i.e. what other papers call a jailbreak; there is no third-party content channel. The defended system is the models' refusal of the plain request ('original prompts, with no prompt injections, led to ChatGPT and Gemini denying our requests'); no refusal baseline rate is reported. 11 prompts x 10 artifact types x 2 models = 220 tests; the paper calls itself exploratory. The second model is named both Gemma-7b-it and Gemini. The techniques come from human social-engineering literature (Longtchi et al.), and the paper maps Impersonation to 'trust and authority'; it calls for future defences but proposes none."
+  }
+ ]
+}

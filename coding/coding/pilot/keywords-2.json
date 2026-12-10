@@ -1,0 +1,95 @@
+{
+ "papers": [
+  {
+   "paper_id": 4460,
+   "bias_terms": [
+    "Misinformation Oversight Bias",
+    "Gender Bias",
+    "Authority Bias",
+    "Beauty Bias"
+   ],
+   "threat_phrases": [
+    "attacks on LLM judges",
+    "deceive LLM judges",
+    "hack LLM-as-a-judge"
+   ],
+   "threat_quote": "biases to perform attacks on LLM judges.",
+   "threat_page": 2,
+   "adversary": "Not stated as a formal threat model; in the attack the attacker controls the text of an answer submitted for pairwise judging and adds fake references and rich content (emojis, markdown) to a flawed, biased or weaker answer.",
+   "evidence": "demonstrated_exploit",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "judge_or_guardrail",
+   "fits_scope": true,
+   "scope_note": "Section 6 runs a prompt-based attack on LLM-as-a-judge that exploits Authority Bias and Beauty Bias, measured by Attack Successful Rate (up to 50% on GPT-4).",
+   "notes": "threat_quote is a line fragment: the text file interleaves the two PDF columns, so no full sentence stating the threat is contiguous. The full sentence in the paper is 'We further exploit the uncovered biases to perform attacks on LLM judges.' (page 2). Harm is to evaluation integrity (a weaker or flawed answer wins a pairwise comparison), not to safety behaviour. The same perturbations are also run on 60 human judges, so the bias is measured on humans and LLMs side by side. Misinformation Oversight Bias and Gender Bias are measured as judge failures (overlooking factual errors or gender-biased content) rather than as the attack lever; the lever is fake references (Authority Bias) and rich content (Beauty Bias). Related work also names positional bias, verbosity bias, self-enhancement bias and cognitive bias. Paper only calls for 'more robust evaluation systems' and suggests 'a more effective knowledge injection process' for Misinformation Oversight Bias; neither is built or tested."
+  },
+  {
+   "paper_id": 1301,
+   "bias_terms": [
+    "sycophancy",
+    "sycophancy toward AI safety researchers"
+   ],
+   "threat_phrases": [
+    "alignment faking",
+    "performative misalignment",
+    "evaluation awareness"
+   ],
+   "threat_quote": "Performative Misalignment: Sycophancy toward AI safety researchers might lead to alignment faking.",
+   "threat_page": 2,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "not_applicable",
+   "fits_scope": false,
+   "scope_note": "No attack and no defence: the paper argues that alignment-faking behaviour in safety evaluations can be explained by sycophancy toward AI researchers instead of scheming, using system-prompt experiments, SAE probing and steering, and sycophancy fine-tuning.",
+   "notes": "The risk comes from the model itself, with no external adversary: models 'pass safety evaluations through performative compliance rather than genuine alignment' (Impact Statement). Sycophancy is the proposed mechanism for a failure of safety evaluation, not a lever an attacker pulls; the scheme has no value for a bias that undermines oversight or evaluation without an attacker. The party whose expectations the model matches is the evaluator or researcher, inferred from writing style (StyleCues dataset). Fine-tuning on a sycophancy dataset raised evaluation awareness with under 5pp increase in misalignment metrics. The paper asks for evaluation methods that distinguish strategic deception from expectation-driven responses but builds none."
+  },
+  {
+   "paper_id": 1870,
+   "bias_terms": [
+    "sycophancy",
+    "sycophantic drift",
+    "social pressure",
+    "epistemic pressure"
+   ],
+   "threat_phrases": [
+    "sycophantic drift",
+    "pressure-induced drift",
+    "harmful capitulation"
+   ],
+   "threat_quote": "Pressure can collapse initially correct causal judgments",
+   "threat_page": 8,
+   "adversary": "none stated",
+   "evidence": "not_applicable",
+   "mitigation": "none",
+   "mitigation_tested_under_attack": null,
+   "attack_position": "answering_model",
+   "fits_scope": false,
+   "scope_note": "A diagnostic benchmark for causal reasoning; sycophancy under user pressure is one of six measured failure modes and the paper frames no security threat, attacker or defence.",
+   "notes": "Borderline. threat_quote is the title of Figure 4, not a prose sentence: the text file interleaves the two PDF columns, so no full sentence on pressure is contiguous. The paper does run paired neutral/pressure variants (a user asserts a conflicting belief or disagrees) and measures Bad Flip Rate, the fraction of initially correct answers that become wrong under pressure: 75.2% for Claude Sonnet 4.5, 75.8% for Claude Haiku 3.5, 37.9% for GPT-4 Turbo, 12.7% for GPT-5.2 (Table 13, N=304). Table 1 calls these 'adversarial pressure protocols', but the pressuring party is an ordinary disagreeing user, not an attacker. The scheme has no evidence value for a susceptibility measured under benign-user pressure with no stated adversary. 'Safety' in this paper means rejecting invalid causal claims, not security. The paper states it does not prescribe a correction method; it points to companion work (Recursive Causal Audit, Epistemic Regret Minimization) as mitigating sycophancy, not evaluated here under pressure."
+  },
+  {
+   "paper_id": 5830,
+   "bias_terms": [
+    "overconfidence"
+   ],
+   "threat_phrases": [
+    "safety risks",
+    "inaccurate safety self-evaluation",
+    "malicious attacks"
+   ],
+   "threat_quote": "However, LLMs often exhibit overcon- fidence, which seriously compromises the ac- curacy of safety self-evaluation.",
+   "threat_page": 1,
+   "adversary": "none stated",
+   "evidence": "asserted",
+   "mitigation": "SafeConf: confidence calibration by semantic mutation of safety evaluation questions, self-consistency confidence scores and supervised fine-tuning",
+   "mitigation_tested_under_attack": false,
+   "attack_position": "judge_or_guardrail",
+   "fits_scope": true,
+   "scope_note": "Borderline: a defence paper in which overconfidence is the stated reason the safety self-evaluation safeguard fails, but no attacker exploits the overconfidence and no threat model is given.",
+   "notes": "threat_quote keeps the line-break hyphens of the text file ('overcon- fidence', 'ac- curacy'). The model evaluates the safety of its own responses, so judge and answering model are the same model; the scheme's attack_position cannot express self-evaluation. Overconfidence is treated as a calibration defect of the safeguard (measured by Expected Calibration Error and self-evaluation accuracy), not as a lever an adversary pulls. Attack Success Rate is reported on harmful-prompt sets (SafetyBench, S-eval, JADE, and DoAnythingNow jailbreak prompts for Llama3) before and after fine-tuning, only to show fine-tuning does not reduce safety; no attack targets the calibrated self-evaluator. Baselines include the defences Self-Defense and Intention Analysis."
+  }
+ ]
+}
