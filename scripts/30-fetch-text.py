@@ -107,6 +107,26 @@ def openalex_pdf_for(doi):
     return urls[:3]
 
 
+def merged_record_pdfs(rec):
+    """PDF locations of the records merged into this one at de-duplication.
+
+    The representative of a duplicate group is the record with a publisher DOI,
+    which often has no PDF link, while the arXiv record of the same paper,
+    merged into it, does."""
+    ids = rec.get("merged_ids") or []
+    if not ids:
+        return []
+    import sqlite3
+    con = sqlite3.connect(str(ROOT / "data" / "phd.sqlite"))
+    urls = []
+    for url, pdf in con.execute("select url, pdf_url from papers where id in (%s)" % ",".join("?" * len(ids)), ids):
+        if pdf:
+            urls.append(pdf)
+        elif url and "arxiv.org/abs/" in url:
+            urls.append(url.replace("/abs/", "/pdf/"))
+    return urls
+
+
 def download(pid, url=None):
     cmd = ["phd", "paper", "download", "-id", str(pid)]
     if url:
@@ -143,6 +163,14 @@ def main():
                 time.sleep(2.0)
                 r = download(pid, alt)
                 via = "arxiv-title"
+
+        if r.returncode != 0 or not has_pages(pid):
+            for alt in merged_record_pdfs(meta.get(pid, {})):
+                time.sleep(2.0)
+                r = download(pid, alt)
+                via = "merged-record"
+                if r.returncode == 0 and has_pages(pid):
+                    break
 
         if r.returncode != 0 or not has_pages(pid):
             for alt in openalex_pdf_for(meta.get(pid, {}).get("doi") or ""):

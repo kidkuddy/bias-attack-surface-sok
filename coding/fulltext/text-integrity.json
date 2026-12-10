@@ -1,0 +1,14 @@
+{
+ "threshold": 0.6,
+ "checked": 119,
+ "passed": 118,
+ "failed": 1,
+ "failures": [
+  {
+   "paper_id": 53,
+   "title": "Exposing the fragility of LLM reasoning through bias-inducing prompts: evidence from BiasMedQA.",
+   "hit_rate": 0.56,
+   "title_words": 9
+  }
+ ]
+}
