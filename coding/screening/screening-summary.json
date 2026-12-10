@@ -1,26 +1,26 @@
 {
- "screened": 2248,
- "included": 1328,
- "excluded": 920,
+ "screened": 3756,
+ "included": 2215,
+ "excluded": 1541,
  "excluded_by_criterion": {
-  "I4": 489,
-  "I5": 196,
-  "E6": 142,
-  "E7": 90,
-  "I3": 3
+  "I4": 821,
+  "E6": 355,
+  "I5": 252,
+  "E7": 105,
+  "I3": 8
  },
- "bias_named": 158,
+ "bias_named": 208,
  "by_security_kind": {
-  "attack_on_llm": 994,
-  "llm_for_security": 261,
-  "llm_misuse": 73
+  "attack_on_llm": 1696,
+  "llm_for_security": 380,
+  "llm_misuse": 139
  },
  "bias_named_by_kind": {
-  "attack_on_llm": 147,
+  "attack_on_llm": 194,
   "llm_for_security": 10,
-  "llm_misuse": 1
+  "llm_misuse": 4
  },
- "low_confidence": 554,
+ "low_confidence": 942,
  "batches_missing": [],
- "written_to_db_this_run": 2248
+ "written_to_db_this_run": 1508
 }

@@ -1,0 +1,92 @@
+{
+ "decisions": [
+  {
+   "paper_id": 21033,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Book chapter on data and algorithm bias and ethics of generative AI in e-commerce with no adversary, exploit or defence in view.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 19940,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Black-box jailbreak that pre-fills safe content then shifts narrative to elicit harmful output, raising attack success on Llama2.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 21609,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Measures distributional patterns and fairness handling in LLM-generated geopolitical personas with no attack, misuse or defence.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 19446,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": true,
+   "reason": "Stress tests show that changing only the Human versus AI source cue shifts LLM judge trust scores and truth verdicts.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 19384,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Proposes generator, judge and selector LLM pipeline using LLMs as safety judges to defend against adversarial attacks.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 17814,
+   "decision": "exclude",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Identifies judge-model biases such as length preference and debiases evaluator tuning, with no adversary, attack or exploit in view.",
+   "confidence": "low"
+  },
+  {
+   "paper_id": 18035,
+   "decision": "include",
+   "criteria": [
+    "I4"
+   ],
+   "security_kind": "attack_on_llm",
+   "bias_named": false,
+   "reason": "Red teaming benchmark for vision-language models covering multimodal jailbreaking, image misleading, privacy and safety alignment.",
+   "confidence": "high"
+  },
+  {
+   "paper_id": 20335,
+   "decision": "exclude",
+   "criteria": [
+    "E6"
+   ],
+   "security_kind": null,
+   "bias_named": false,
+   "reason": "Survey reviewing the collaboration between LLM agents and recommender systems, so a secondary study.",
+   "confidence": "high"
+  }
+ ]
+}

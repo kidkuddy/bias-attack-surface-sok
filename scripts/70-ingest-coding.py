@@ -146,8 +146,7 @@ json.dump(summary, open(D / "coding-summary.json", "w"), indent=1)
 con = sqlite3.connect(str(ROOT / "data" / "phd.sqlite"))
 el2 = con.execute("select id from criteria where text like 'EL2:%'").fetchone()[0]
 done_e = {r[0] for r in con.execute("select paper_id from screening_decisions where stage!='screening' and decided_by=?", (CODER,))}
-done_f = {(r[0], r[1]) for r in con.execute("select paper_id, axis from facet_assignments where assigned_by=?", (CODER,))} \
-    if con.execute("select 1 from sqlite_master where name='facet_assignments'").fetchone() else set()
+done_f = {(r[0], r[1]): r[2] for r in con.execute("select paper_id, axis, value from facet_assignments where assigned_by=?", (CODER,))}
 con.close()
 
 
@@ -167,8 +166,11 @@ for r in live:
         continue
     for ax in AXES:
         dbax = DB_AXIS.get(ax, ax)
-        if (r["paper_id"], dbax) in done_f:
+        have = done_f.get((r["paper_id"], dbax))
+        if have == r[ax]:
             continue
+        if have is not None:   # the code changed since it was stored (a recode): replace, never keep two values on an axis
+            run(["phd", "facet", "rm", "-topic-id", TOPIC, "-paper-id", pid, "-axis", dbax])
         just = r.get(ax + "_quote") or ("Coded from full text; see coding/coding/codes-all.json (batch %s)." % r["batch"])
         run(["phd", "facet", "assign", "-topic-id", TOPIC, "-paper-id", pid, "-axis", dbax, "-value", r[ax],
              "-justification", just[:900], "-assigned-by", CODER])
