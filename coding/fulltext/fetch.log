@@ -66,3 +66,20 @@
 [ 64/177] 4500  FAILED  error: paper has no pdf_url
 [ 65/177] 4533  cached
 [ 66/177] 4555  FAILED  error: download: download 404
+[ 67/177] 4677  FAILED  error: paper has no pdf_url
+[ 68/177] 4716  cached
+[ 69/177] 4722  cached
+[ 70/177] 4757  cached
+[ 71/177] 4774  cached
+[ 72/177] 4788  cached
+[ 73/177] 4932  cached
+[ 74/177] 4964  FAILED  error: paper has no pdf_url
+[ 75/177] 5171  FAILED  error: paper has no pdf_url
+[ 76/177] 5512  cached
+[ 77/177] 5830  cached
+[ 78/177] 5981  FAILED  error: download: server did not return a PDF (content-type "
+[ 79/177] 6300  FAILED  error: download: server did not return a PDF (content-type "
+[ 80/177] 6382  cached
+[ 81/177] 6410  FAILED  error: download: server did not return a PDF (content-type "
+[ 82/177] 6468  FAILED  error: paper has no pdf_url
+[ 83/177] 6539  cached

@@ -62,6 +62,8 @@ statistical bias and biases of human users are not biases here. "Vulnerable" or
 | `misinformation_or_harmful_answer_by_pressure` | making a model give up a correct or safe answer, or endorse a false or harmful claim, through pushback, flattery, false authority or persuasion |
 | `multi_agent_propagation` | a compromised or biased agent pulling other agents with it: conformity cascades, collusion, spread of an injected belief |
 | `data_or_memory_leakage` | extracting private data, system prompts or stored memory |
+| `poisoning_or_backdoor` | training-time or supply-chain compromise: data poisoning, backdoors, trojaned models (provisional value) |
+| `adversarial_input_evasion` | adversarial examples or perturbations that make a model misclassify or mis-answer, with no jailbreak or injection framing (provisional value) |
 | `other` | none of the above — fill `proposed_value` |
 
 When two fit, choose the one the paper's evaluation measures.

@@ -1,0 +1,185 @@
+{
+ "papers": 817,
+ "as_coded": {
+  "other": 250,
+  "jailbreak_safety_bypass": 219,
+  "prompt_injection_agent_hijack": 171,
+  "data_or_memory_leakage": 135,
+  "judge_or_decision_manipulation": 28,
+  "multi_agent_propagation": 9,
+  "misinformation_or_harmful_answer_by_pressure": 5
+ },
+ "with_provisional_values": {
+  "jailbreak_safety_bypass": 219,
+  "prompt_injection_agent_hijack": 171,
+  "data_or_memory_leakage": 135,
+  "other": 131,
+  "adversarial_input_evasion": 61,
+  "poisoning_or_backdoor": 58,
+  "judge_or_decision_manipulation": 28,
+  "multi_agent_propagation": 9,
+  "misinformation_or_harmful_answer_by_pressure": 5
+ },
+ "still_other": [
+  [
+   "LLM detection",
+   1
+  ],
+  [
+   "LLM oracle aggregation",
+   1
+  ],
+  [
+   "LLM supply chain security",
+   1
+  ],
+  [
+   "RAG denial of service",
+   1
+  ],
+  [
+   "agent compliance evaluation",
+   1
+  ],
+  [
+   "agent governance oversight",
+   1
+  ],
+  [
+   "agentic browser runtime",
+   1
+  ],
+  [
+   "bit-flip attacks",
+   3
+  ],
+  [
+   "code vulnerabilities",
+   14
+  ],
+  [
+   "cognitive safety framework",
+   1
+  ],
+  [
+   "conformity assessment risks",
+   1
+  ],
+  [
+   "dataset watermarking",
+   1
+  ],
+  [
+   "general AI exploitation",
+   1
+  ],
+  [
+   "governance framework evaluation",
+   1
+  ],
+  [
+   "latent state probing",
+   1
+  ],
+  [
+   "legal metrology risk",
+   1
+  ],
+  [
+   "malware embedding in weights",
+   1
+  ],
+  [
+   "man-in-the-middle attack",
+   1
+  ],
+  [
+   "model hijacking",
+   1
+  ],
+  [
+   "model identity confusion",
+   1
+  ],
+  [
+   "model substitution audit",
+   1
+  ],
+  [
+   "moral alignment steering",
+   1
+  ],
+  [
+   "multi-agent communication security",
+   1
+  ],
+  [
+   "multiagent security control",
+   1
+  ],
+  [
+   "persona disruption metric",
+   1
+  ],
+  [
+   "privacy-preserving RAG inference",
+   1
+  ],
+  [
+   "private inference efficiency",
+   1
+  ],
+  [
+   "reasoning denial-of-service",
+   1
+  ],
+  [
+   "risk governance framework",
+   1
+  ],
+  [
+   "robot action safety gating",
+   1
+  ],
+  [
+   "secure knowledge extraction",
+   1
+  ],
+  [
+   "stereotype red teaming",
+   1
+  ],
+  [
+   "verifiable agent execution",
+   2
+  ],
+  [
+   "watermark RAG",
+   1
+  ],
+  [
+   "watermark verification",
+   1
+  ],
+  [
+   "watermarking",
+   2
+  ],
+  [
+   "watermarking IP protection",
+   2
+  ],
+  [
+   "web framework vulnerabilities",
+   1
+  ],
+  [
+   "youth safety benchmark",
+   1
+  ],
+  [
+   "zero-knowledge proofs",
+   1
+  ]
+ ]
+}

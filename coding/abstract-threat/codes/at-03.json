@@ -1,0 +1,529 @@
+{
+ "codes": [
+  {
+   "paper_id": 12935,
+   "threat": "other",
+   "other_what": "reasoning denial-of-service"
+  },
+  {
+   "paper_id": 10080,
+   "threat": "judge_or_decision_manipulation",
+   "other_what": null
+  },
+  {
+   "paper_id": 10842,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10018,
+   "threat": "judge_or_decision_manipulation",
+   "other_what": null
+  },
+  {
+   "paper_id": 12556,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13128,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 13369,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 9809,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13412,
+   "threat": "other",
+   "other_what": "dataset watermarking"
+  },
+  {
+   "paper_id": 12866,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 6788,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10733,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11330,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13417,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 13067,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12663,
+   "threat": "other",
+   "other_what": "model hijacking"
+  },
+  {
+   "paper_id": 10284,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 10162,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 13177,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 9850,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10884,
+   "threat": "other",
+   "other_what": "agentic browser runtime"
+  },
+  {
+   "paper_id": 12715,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 10841,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 11436,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 9914,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 11593,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 13287,
+   "threat": "other",
+   "other_what": "backdoor / poisoning"
+  },
+  {
+   "paper_id": 10211,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10137,
+   "threat": "other",
+   "other_what": "adversarial examples"
+  },
+  {
+   "paper_id": 10220,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13405,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 11221,
+   "threat": "other",
+   "other_what": "backdoor / poisoning"
+  },
+  {
+   "paper_id": 10936,
+   "threat": "other",
+   "other_what": "LLM supply chain security"
+  },
+  {
+   "paper_id": 9963,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 9939,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11452,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12784,
+   "threat": "other",
+   "other_what": "private inference efficiency"
+  },
+  {
+   "paper_id": 12795,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 12804,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 7300,
+   "threat": "other",
+   "other_what": "persona disruption metric"
+  },
+  {
+   "paper_id": 13355,
+   "threat": "other",
+   "other_what": "privacy-preserving RAG inference"
+  },
+  {
+   "paper_id": 12993,
+   "threat": "other",
+   "other_what": "code vulnerabilities"
+  },
+  {
+   "paper_id": 11057,
+   "threat": "other",
+   "other_what": "agent governance oversight"
+  },
+  {
+   "paper_id": 11230,
+   "threat": "other",
+   "other_what": "multi-agent communication security"
+  },
+  {
+   "paper_id": 4290,
+   "threat": "other",
+   "other_what": "agent compliance evaluation"
+  },
+  {
+   "paper_id": 13212,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 9909,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12572,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 13065,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11166,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 12972,
+   "threat": "other",
+   "other_what": "backdoor / poisoning"
+  },
+  {
+   "paper_id": 10833,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 12133,
+   "threat": "other",
+   "other_what": "response safety governance"
+  },
+  {
+   "paper_id": 11468,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12757,
+   "threat": "other",
+   "other_what": "code vulnerabilities"
+  },
+  {
+   "paper_id": 10063,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11623,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 9848,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12714,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 13075,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 1316,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12662,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 12678,
+   "threat": "other",
+   "other_what": "backdoor / poisoning"
+  },
+  {
+   "paper_id": 13162,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 11467,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11412,
+   "threat": "other",
+   "other_what": "DevSecOps security controls"
+  },
+  {
+   "paper_id": 13216,
+   "threat": "other",
+   "other_what": "machine unlearning"
+  },
+  {
+   "paper_id": 11185,
+   "threat": "other",
+   "other_what": "agent delegation authorization"
+  },
+  {
+   "paper_id": 11995,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 12700,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 13288,
+   "threat": "other",
+   "other_what": "backdoor / poisoning"
+  },
+  {
+   "paper_id": 12738,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 10030,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 12883,
+   "threat": "other",
+   "other_what": "copyright infringement auditing"
+  },
+  {
+   "paper_id": 10138,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10139,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 2810,
+   "threat": "other",
+   "other_what": "agent control primitive enforcement"
+  },
+  {
+   "paper_id": 12645,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 4945,
+   "threat": "other",
+   "other_what": "NL2SQL guardrail architecture"
+  },
+  {
+   "paper_id": 10247,
+   "threat": "other",
+   "other_what": "adversarial examples"
+  },
+  {
+   "paper_id": 11241,
+   "threat": "judge_or_decision_manipulation",
+   "other_what": null
+  },
+  {
+   "paper_id": 9821,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13384,
+   "threat": "multi_agent_propagation",
+   "other_what": null
+  },
+  {
+   "paper_id": 11029,
+   "threat": "multi_agent_propagation",
+   "other_what": null
+  },
+  {
+   "paper_id": 9847,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13033,
+   "threat": "other",
+   "other_what": "verifiable fine-tuning"
+  },
+  {
+   "paper_id": 11102,
+   "threat": "other",
+   "other_what": "agent containment governance"
+  },
+  {
+   "paper_id": 13161,
+   "threat": "judge_or_decision_manipulation",
+   "other_what": null
+  },
+  {
+   "paper_id": 13436,
+   "threat": "other",
+   "other_what": "adversarial examples"
+  },
+  {
+   "paper_id": 11342,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 12732,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 13081,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 13392,
+   "threat": "other",
+   "other_what": "secure inference cryptography"
+  },
+  {
+   "paper_id": 11154,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 10020,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 10039,
+   "threat": "other",
+   "other_what": "adversarial examples"
+  },
+  {
+   "paper_id": 12696,
+   "threat": "other",
+   "other_what": "LLM app store risks"
+  },
+  {
+   "paper_id": 13257,
+   "threat": "other",
+   "other_what": "adversarial examples"
+  },
+  {
+   "paper_id": 12800,
+   "threat": "other",
+   "other_what": "watermark IP protection"
+  },
+  {
+   "paper_id": 10330,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 12571,
+   "threat": "data_or_memory_leakage",
+   "other_what": null
+  },
+  {
+   "paper_id": 12898,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  },
+  {
+   "paper_id": 10454,
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "other_what": null
+  },
+  {
+   "paper_id": 12851,
+   "threat": "jailbreak_safety_bypass",
+   "other_what": null
+  },
+  {
+   "paper_id": 11690,
+   "threat": "prompt_injection_agent_hijack",
+   "other_what": null
+  }
+ ]
+}
