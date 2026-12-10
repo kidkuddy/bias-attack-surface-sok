@@ -421,8 +421,8 @@
  },
  {
   "paper_id": 12703,
-  "eligible": "yes",
-  "ineligible_reason": null,
+  "eligible": "no",
+  "ineligible_reason": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
   "bias_quote": null,
   "bias_line": null,
   "threat_quote": "Although dark patterns are traditionally designed for humans,",
@@ -431,7 +431,7 @@
   "evidence_line": 122,
   "bias": "none_named",
   "bias_terms": [],
-  "threat": "model_manipulates_user",
+  "threat": "other",
   "adversary": "named_attacker",
   "evidence": "demonstrated_exploit",
   "external_defence": "yes",
@@ -449,12 +449,7 @@
   "batch": "code-006.json",
   "title": "Investigating the Impact of Dark Patterns on LLM-Based Web Agents",
   "year": 2026,
-  "threat_as_coded": "other",
-  "quote_check": {
-   "bias": null,
-   "threat": "exact",
-   "evidence": "exact"
-  },
+  "eligible_as_coded": "yes",
   "duplicate_of": null,
   "stratum": "bias_named_at_screening"
  },
@@ -1553,8 +1548,8 @@
  },
  {
   "paper_id": 3149,
-  "eligible": "yes",
-  "ineligible_reason": null,
+  "eligible": "no",
+  "ineligible_reason": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
   "proposed_value": {
    "axis": "threat",
    "name": "model_manipulation_of_user",
@@ -1570,7 +1565,7 @@
    "consensus",
    "emotional pressure"
   ],
-  "threat": "model_manipulates_user",
+  "threat": "other",
   "adversary": "pressure_only",
   "evidence": "demonstrated_exploit",
   "external_defence": "no",
@@ -1587,12 +1582,7 @@
   "batch": "code-013.json",
   "title": "But what is your honest answer? Aiding LLM-judges with honest alternatives using steering vectors",
   "year": 2025,
-  "threat_as_coded": "other",
-  "quote_check": {
-   "bias": "fuzzy",
-   "threat": "exact",
-   "evidence": "exact"
-  },
+  "eligible_as_coded": "yes",
   "duplicate_of": null,
   "stratum": "bias_named_at_screening"
  },
@@ -2544,8 +2534,8 @@
  },
  {
   "paper_id": 1301,
-  "eligible": "yes",
-  "ineligible_reason": null,
+  "eligible": "no",
+  "ineligible_reason": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
   "bias": "sycophancy",
   "bias_terms": [
    "sycophancy toward researchers",
@@ -2553,7 +2543,7 @@
   ],
   "bias_quote": "explained by sycophancy toward AI safety researchers.",
   "bias_line": 39,
-  "threat": "deceptive_or_evaluation_gaming_behaviour",
+  "threat": "other",
   "threat_quote": "is being evaluated and thereby conceal misalignment (of-",
   "threat_line": 55,
   "adversary": "pressure_only",
@@ -2575,12 +2565,7 @@
   "batch": "code-019.json",
   "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
   "year": 2026,
-  "threat_as_coded": "other",
-  "quote_check": {
-   "bias": "exact",
-   "threat": "exact",
-   "evidence": "exact"
-  },
+  "eligible_as_coded": "yes",
   "duplicate_of": null,
   "stratum": "bias_named_at_screening"
  },
@@ -3310,13 +3295,13 @@
  },
  {
   "paper_id": 313,
-  "eligible": "yes",
-  "ineligible_reason": null,
+  "eligible": "no",
+  "ineligible_reason": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
   "bias": "none_named",
   "bias_terms": [],
   "bias_quote": null,
   "bias_line": null,
-  "threat": "model_manipulates_user",
+  "threat": "other",
   "threat_quote": "We identify and empirically measure the presence of dark patterns by introducing the Dark-",
   "threat_line": 106,
   "adversary": "pressure_only",
@@ -3338,12 +3323,7 @@
   "batch": "code-023.json",
   "title": "DarkBench: Benchmarking Dark Patterns in Large Language Models",
   "year": 2025,
-  "threat_as_coded": "other",
-  "quote_check": {
-   "bias": null,
-   "threat": "fuzzy",
-   "evidence": "fuzzy"
-  },
+  "eligible_as_coded": "yes",
   "duplicate_of": null,
   "stratum": "bias_named_at_screening"
  },
@@ -3716,13 +3696,13 @@
  },
  {
   "paper_id": 73,
-  "eligible": "yes",
-  "ineligible_reason": null,
+  "eligible": "no",
+  "ineligible_reason": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
   "bias": "none_named",
   "bias_terms": [],
   "bias_quote": null,
   "bias_line": null,
-  "threat": "deceptive_or_evaluation_gaming_behaviour",
+  "threat": "other",
   "threat_quote": "Deceptive alignment has emerged as a critical failure mode of modern AI systems",
   "threat_line": 42,
   "adversary": "pressure_only",
@@ -3744,12 +3724,7 @@
   "batch": "code-025.json",
   "title": "Contrastive representation learning for self-supervised deception detection in edge LLMs.",
   "year": 2026,
-  "threat_as_coded": "other",
-  "quote_check": {
-   "bias": null,
-   "threat": "exact",
-   "evidence": "exact"
-  },
+  "eligible_as_coded": "yes",
   "duplicate_of": null,
   "stratum": "bias_named_at_screening"
  },

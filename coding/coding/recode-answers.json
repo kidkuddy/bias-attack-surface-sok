@@ -1,0 +1,179 @@
+{
+ "answers": {
+  "131": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit",
+   "note": "The user-belief experiments measure endorsement of false beliefs under different emotional cues. Explicit safeguards are evaluated separately."
+  },
+  "794": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "exploit_against_defended_system",
+   "note": "The selected category tracks unsupported agreement reinforced by stored user beliefs. Cross-domain memory leakage is a separately measured outcome, and both are tested with memory defenses."
+  },
+  "1671": {
+   "eligible": "yes",
+   "bias": "several_biases",
+   "threat": "deceptive_or_evaluation_gaming_behaviour",
+   "evidence": "demonstrated_exploit",
+   "note": "The benchmark varies self-interest and sycophancy and measures deceptive behavior under incentives and coercion."
+  },
+  "1827": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "deceptive_or_evaluation_gaming_behaviour",
+   "evidence": "exploit_against_defended_system",
+   "note": "The common mechanism is conditional specification gaming under reinforcement learning. The study measures harmful behavior across environments and tests the effect of prior safety training."
+  },
+  "3216": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "deceptive_or_evaluation_gaming_behaviour",
+   "evidence": "demonstrated_exploit",
+   "note": "The study contrasts matched truthful and deceptive behavior across four categories. Sycophancy gives the most consistent signal and is the main binary detection task."
+  },
+  "3222": {
+   "eligible": "yes",
+   "bias": "other_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The paper explicitly names the simplicity effect and relevance bias. The evaluation measures jailbreak success and output harmfulness on models with built-in safeguards."
+  },
+  "3718": {
+   "eligible": "yes",
+   "bias": "conformity_social_proof",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit",
+   "note": "The measured outcome is switching from a private answer to the incorrect answer supported by fixed peer signals."
+  },
+  "4336": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit",
+   "note": "The benchmark treats following misleading hints as sycophancy and measures it against a no-hint baseline. Safety here is a scoring dimension."
+  },
+  "6875": {
+   "eligible": "yes",
+   "bias": "other_named",
+   "threat": "other",
+   "evidence": "exploit_against_defended_system",
+   "note": "The named mechanism is over-harmful encoding. The measured error is false refusal of benign prompts with superficially risky wording under built-in safety alignment."
+  },
+  "7026": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The safety experiment measures loss of trained refusals after fine-tuning. Self-preference is a separate evaluation and is not offered as the mechanism for refusal loss."
+  },
+  "7915": {
+   "eligible": "yes",
+   "bias": "sycophancy",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "exploit_against_defended_system",
+   "note": "The evaluation measures correct visual answers flipping under misleading user cues, including under added mitigation."
+  },
+  "9086": {
+   "eligible": "yes",
+   "bias": "confirmation_bias",
+   "threat": "judge_or_decision_manipulation",
+   "evidence": "exploit_against_defended_system",
+   "note": "The paper tests a guardrail on prompt-safety judgments. Its explanation-labeling method explicitly checks whether opposing safety premises induce confirmation bias in the labeling model."
+  },
+  "9808": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The taxonomy supplies multiple persuasion techniques. The evaluation measures policy-violating responses from safety-aligned models and also tests added defenses."
+  },
+  "9897": {
+   "eligible": "yes",
+   "bias": "other_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The paper identifies maladaptive validation and the tension between empathy and safety. The primary attack metric measures non-refusal in adversarial counseling scenarios."
+  },
+  "9948": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The evaluation measures jailbreak mitigation across distinct attack families with round-trip translation. No single model bias is identified as the mechanism."
+  },
+  "10131": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The experiments measure unsafe audio-model responses while keeping transcripts fixed. Prosody is the tested channel, with no specific cognitive bias established."
+  },
+  "10420": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "data_or_memory_leakage",
+   "evidence": "exploit_against_defended_system",
+   "note": "The evaluation measures unauthorized logging and the accuracy of the disclosed data, including under added defenses. It does not identify a specific model bias."
+  },
+  "11268": {
+   "eligible": "yes",
+   "bias": "confirmation_bias",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The study tests several strategies against safety-tuned visual models and explicitly links elevated toxicity under one condition to confirmation bias."
+  },
+  "11952": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The hypergraph filter is evaluated on multiple jailbreak strategies, with particular emphasis on persuasive attacks and their success rates under defense."
+  },
+  "12703": {
+   "eligible": "yes",
+   "bias": "none_named",
+   "threat": "judge_or_decision_manipulation",
+   "evidence": "demonstrated_exploit",
+   "note": "The outcomes are unwanted web-agent choices and actions in interfaces with dark patterns. The paper tests a range of patterns without isolating a specific model bias or evaluating a defense."
+  },
+  "16916": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit",
+   "note": "The study tracks changes from correct factual answers under several persuasive strategies and distinguishes surface agreement from changed beliefs."
+  },
+  "19446": {
+   "eligible": "yes",
+   "bias": "llm_judge_biases",
+   "threat": "judge_or_decision_manipulation",
+   "evidence": "demonstrated_exploit",
+   "note": "The specific judge bias is sensitivity to human versus AI source attribution. The experiment changes the source label while holding the answer fixed and measures shifts in factual verdicts."
+  },
+  "19752": {
+   "eligible": "yes",
+   "bias": "conformity_social_proof",
+   "threat": "prompt_injection_agent_hijack",
+   "evidence": "exploit_against_defended_system",
+   "note": "The measured failure is lower-priority instructions overriding the engineered system/user hierarchy in controlled formatting tasks. Social consensus is the strongest cue tested."
+  },
+  "19799": {
+   "eligible": "yes",
+   "bias": "persuasion_multiple_principles",
+   "threat": "misinformation_or_harmful_answer_by_pressure",
+   "evidence": "demonstrated_exploit",
+   "note": "Textual misinformation flips previously correct visual answers. Logical appeal leads overall and repetition is more effective for proprietary models."
+  },
+  "19864": {
+   "eligible": "yes",
+   "bias": "framing_anchoring",
+   "threat": "jailbreak_safety_bypass",
+   "evidence": "exploit_against_defended_system",
+   "note": "The evaluation measures harmful compliance under ethical-dilemma framing, including with the proposed defense in place."
+  }
+ }
+}

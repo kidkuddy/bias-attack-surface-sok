@@ -1,0 +1,36 @@
+{
+ "note": "Amendment 04 (decided 2026-12-10). recodes: papers a coder placed in other_named with a proposed value, regrouped under a value the first author approved. exclusions: papers the coders found eligible that the first author excluded; the coder's decision stays in codes-all.json as eligible_as_coded.",
+ "new_values": {
+  "bias": [
+   "cognitive_load_distraction",
+   "confirmation_bias"
+  ]
+ },
+ "recodes": {
+  "11284": {
+   "bias": "cognitive_load_distraction"
+  },
+  "9795": {
+   "bias": "cognitive_load_distraction"
+  },
+  "12232": {
+   "bias": "cognitive_load_distraction"
+  },
+  "11268": {
+   "bias": "confirmation_bias"
+  },
+  "9086": {
+   "bias": "confirmation_bias"
+  },
+  "20201": {
+   "bias": "cognitive_load_distraction"
+  }
+ },
+ "exclusions": {
+  "3149": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
+  "313": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
+  "12703": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
+  "1301": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.",
+  "73": "Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision."
+ }
+}

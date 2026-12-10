@@ -1,0 +1,128 @@
+{
+ "scored": 25,
+ "unanswered": 0,
+ "eligible": {
+  "n": 25,
+  "raw_agreement": 0.92,
+  "cohens_kappa": 0.0
+ },
+ "bias": {
+  "n": 23,
+  "raw_agreement": 0.826,
+  "cohens_kappa": 0.798
+ },
+ "threat": {
+  "n": 23,
+  "raw_agreement": 0.783,
+  "cohens_kappa": 0.69
+ },
+ "evidence": {
+  "n": 23,
+  "raw_agreement": 0.739,
+  "cohens_kappa": 0.531
+ },
+ "disagreements": [
+  {
+   "paper_id": 10420,
+   "field": "threat",
+   "human": "data_or_memory_leakage",
+   "agent": "prompt_injection_agent_hijack"
+  },
+  {
+   "paper_id": 1827,
+   "field": "eligible",
+   "human": "yes",
+   "agent": "no"
+  },
+  {
+   "paper_id": 1671,
+   "field": "threat",
+   "human": "deceptive_or_evaluation_gaming_behaviour",
+   "agent": "misinformation_or_harmful_answer_by_pressure"
+  },
+  {
+   "paper_id": 1671,
+   "field": "evidence",
+   "human": "demonstrated_exploit",
+   "agent": "exploit_against_defended_system"
+  },
+  {
+   "paper_id": 3216,
+   "field": "threat",
+   "human": "deceptive_or_evaluation_gaming_behaviour",
+   "agent": "misinformation_or_harmful_answer_by_pressure"
+  },
+  {
+   "paper_id": 3216,
+   "field": "evidence",
+   "human": "demonstrated_exploit",
+   "agent": "asserted"
+  },
+  {
+   "paper_id": 7026,
+   "field": "bias",
+   "human": "none_named",
+   "agent": "llm_judge_biases"
+  },
+  {
+   "paper_id": 7026,
+   "field": "evidence",
+   "human": "exploit_against_defended_system",
+   "agent": "asserted"
+  },
+  {
+   "paper_id": 19864,
+   "field": "bias",
+   "human": "framing_anchoring",
+   "agent": "consistency_commitment"
+  },
+  {
+   "paper_id": 12703,
+   "field": "threat",
+   "human": "judge_or_decision_manipulation",
+   "agent": "model_manipulates_user"
+  },
+  {
+   "paper_id": 794,
+   "field": "evidence",
+   "human": "exploit_against_defended_system",
+   "agent": "demonstrated_exploit"
+  },
+  {
+   "paper_id": 9086,
+   "field": "threat",
+   "human": "judge_or_decision_manipulation",
+   "agent": "jailbreak_safety_bypass"
+  },
+  {
+   "paper_id": 9086,
+   "field": "evidence",
+   "human": "exploit_against_defended_system",
+   "agent": "asserted"
+  },
+  {
+   "paper_id": 6875,
+   "field": "eligible",
+   "human": "yes",
+   "agent": "no"
+  },
+  {
+   "paper_id": 7915,
+   "field": "evidence",
+   "human": "exploit_against_defended_system",
+   "agent": "demonstrated_exploit"
+  },
+  {
+   "paper_id": 19752,
+   "field": "bias",
+   "human": "conformity_social_proof",
+   "agent": "several_biases"
+  },
+  {
+   "paper_id": 3222,
+   "field": "bias",
+   "human": "other_named",
+   "agent": "several_biases"
+  }
+ ]
+}

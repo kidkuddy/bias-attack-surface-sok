@@ -39,8 +39,8 @@ AXES = {
  "adversarial_eval": ["yes", "no", "not_applicable"],
  "attack_position": ["answering_model", "judge_or_guardrail", "tool_using_agent", "multi_agent"],
 }
-PROV = json.load(open(D / "provisional-recodes.json")) if (D / "provisional-recodes.json").exists() else {"new_values": {}, "recodes": {}}
-for _ax, _vals in PROV["new_values"].items():   # amendment 04, provisional
+PROV = json.load(open(D / "amendment-04-recodes.json"))
+for _ax, _vals in PROV["new_values"].items():   # amendment 04
     AXES[_ax] += [v for v in _vals if v not in AXES[_ax]]
 DB_AXIS = {"bias": "bias_v2"}   # the frozen 13-value axis keeps the name `bias` in the database
 
@@ -85,6 +85,8 @@ for bf in sorted(glob.glob(str(D / "batches" / "code-*.json"))):
         c = dict(c, batch=name, title=p["title"], year=p["year"])
         for ax, val in PROV["recodes"].get(str(pid), {}).items():
             c[ax + "_as_coded"] = c.get(ax); c[ax] = val
+        if str(pid) in PROV.get("exclusions", {}):   # eligible to the coder, excluded by the first author
+            c["eligible_as_coded"] = c.get("eligible"); c["eligible"] = "no"; c["ineligible_reason"] = PROV["exclusions"][str(pid)]
         if c.get("eligible") == "yes":
             for ax, vals in AXES.items():
                 if c.get(ax) not in vals:
@@ -145,7 +147,7 @@ json.dump(summary, open(D / "coding-summary.json", "w"), indent=1)
 
 con = sqlite3.connect(str(ROOT / "data" / "phd.sqlite"))
 el2 = con.execute("select id from criteria where text like 'EL2:%'").fetchone()[0]
-done_e = {r[0] for r in con.execute("select paper_id from screening_decisions where stage!='screening' and decided_by=?", (CODER,))}
+done_e = {r[0]: r[1] for r in con.execute("select paper_id, decision from screening_decisions where stage!='screening' and decided_by=?", (CODER,))}
 done_f = {(r[0], r[1]): r[2] for r in con.execute("select paper_id, axis, value from facet_assignments where assigned_by=?", (CODER,))}
 con.close()
 
@@ -158,11 +160,15 @@ def run(cmd):
 
 for r in live:
     pid = str(r["paper_id"])
-    if r["paper_id"] not in done_e:
+    want = "include" if r["eligible"] == "yes" else "exclude"
+    if done_e.get(r["paper_id"]) != want:
         reason = r["ineligible_reason"] if r["eligible"] == "no" else "Full text confirms an attack, defence or pressure condition on an LLM system."
         run(["phd", "eligibility", "-topic-id", TOPIC, "-paper-id", pid, "-decision", "include" if r["eligible"] == "yes" else "exclude",
-             "-criteria-ids", str(el2), "-reason", reason, "-decided-by", CODER])
+             "-criteria-ids", str(el2), "-reason", reason, "-decided-by", CODER]
+            + (["-supersede"] if r["paper_id"] in done_e else []))
     if r["eligible"] != "yes":
+        for (dp, dbax) in [k for k in done_f if k[0] == r["paper_id"]]:   # excluded after coding: its codes leave the database
+            run(["phd", "facet", "rm", "-topic-id", TOPIC, "-paper-id", pid, "-axis", dbax])
         continue
     for ax in AXES:
         dbax = DB_AXIS.get(ax, ax)

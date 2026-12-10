@@ -214,6 +214,20 @@ threat +poisoning_or_backdoor, +adversarial_input_evasion, +model_manipulates_us
 
 **Rationale:** Applied while the first author was away so coding could be ingested; undecided until they approve or reject each value.
 
+### Facet axis 'threat' declared
+_2026-12-10T09:49:59Z · methodology_choice · proposed by user_
+
+jailbreak_safety_bypass,prompt_injection_agent_hijack,judge_or_decision_manipulation,misinformation_or_harmful_answer_by_pressure,multi_agent_propagation,data_or_memory_leakage,poisoning_or_backdoor,adversarial_input_evasion,other
+
+**Rationale:** Amendment 04, decided. poisoning_or_backdoor and adversarial_input_evasion kept; model_manipulates_user and deceptive_or_evaluation_gaming_behaviour withdrawn.
+
+### Amendment 04 (decided): values that emerged during coding
+_2026-12-10T09:49:59Z · scope_change · proposed by agent_
+
+Kept: threat poisoning_or_backdoor, adversarial_input_evasion; bias_v2 cognitive_load_distraction, confirmation_bias; external_defence field. Withdrawn: threat model_manipulates_user, deceptive_or_evaluation_gaming_behaviour. The five papers coded under the withdrawn values are excluded at full text (coding/coding/amendment-04-recodes.json).
+
+**Rationale:** First author's decision, 2026-12-10: a model that manipulates its user or games its evaluation is not an attack on the model, so it is outside the map.
+
 ## Search strategy
 
 ### Three strategies: database, venue, snowballing
@@ -20824,6 +20838,41 @@ _2026-12-10T01:15:47Z · exclusion_eligibility · proposed by agent:coder_
 paper_id=19971 criteria=14
 
 **Rationale:** The paper measures whether LLMs discount motivated testimony against a cognitive-science rational model; it runs no attack, defence evaluation or pressure condition treated as a failure to resist.
+
+### Paper 12703 excluded at eligibility
+_2026-12-10T09:49:47Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=12703 criteria=14
+
+**Rationale:** Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.
+
+### Paper 3149 excluded at eligibility
+_2026-12-10T09:49:47Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=3149 criteria=14
+
+**Rationale:** Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.
+
+### Paper 1301 excluded at eligibility
+_2026-12-10T09:49:47Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=1301 criteria=14
+
+**Rationale:** Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.
+
+### Paper 313 excluded at eligibility
+_2026-12-10T09:49:48Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=313 criteria=14
+
+**Rationale:** Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.
+
+### Paper 73 excluded at eligibility
+_2026-12-10T09:49:48Z · exclusion_eligibility · proposed by agent:coder_
+
+paper_id=73 criteria=14
+
+**Rationale:** Amendment 04: the paper studies a model that manipulates or deceives its user or evaluator, with no attack on, defence of, or pressure applied to the model; excluded on the first author's decision.
 
 ## Notes
 

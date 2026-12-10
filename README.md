@@ -5,7 +5,7 @@ the peer-reviewed literature links to which cognitive biases of large language
 models. Everything the paper states is to be produced from what is in this
 repository, by the scripts in this repository.
 
-Status: **search, screening (two rounds), full-text coding and one snowballing iteration done; amendment 04 and the blind recoding are pending the first author.** `python3 scripts/100-facts.py && python3 scripts/101-verify.py` recomputes and checks every number.
+Status: **search, screening (two rounds), full-text coding and one snowballing iteration done; amendment 04 decided and the blind recoding scored (coding/coding/coding-kappa.json).** `python3 scripts/100-facts.py && python3 scripts/101-verify.py` recomputes and checks every number.
 
 ## Layout
 

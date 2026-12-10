@@ -108,6 +108,7 @@ F["fulltext_coded"] = len(srch)
 F["fulltext_ineligible"] = sum(1 for r in srch if r["eligible"] != "yes")
 F["snow_ineligible"] = sum(1 for r in main if r["paper_id"] in snow_ids and r["eligible"] != "yes")
 F["snow_not_retrieved"] = len(snow_ids) - sum(1 for r in main if r["paper_id"] in snow_ids)
+F["amendment_excluded"] = sum(1 for r in main if r.get("eligible_as_coded") == "yes" and r["eligible"] == "no")
 F["map_papers"] = len(E_)
 F["map_from_snowball"] = sum(1 for r in E_ if r["paper_id"] in snow_ids)
 F["map_bias_named"] = sum(1 for r in E_ if r["bias"] != "none_named")
@@ -136,6 +137,11 @@ F["external_defence_among_defended"] = sum(1 for r in B if r["evidence"] == "exp
 F["pressure_only_pct"] = pct(F.get("adversary_pressure_only", 0), len(B))
 F["low_confidence_codes"] = sum(1 for r in E_ if r.get("confidence") == "low")
 F["future_work_stated"] = sum(1 for r in B if r.get("future_work"))
+# ponytail: keyword counts over the coders' one-line future-work summaries, not a coded field
+fw = lambda pat: sum(1 for r in B if re.search(pat, str(r.get("future_work") or ""), re.I))
+F["future_multi_turn"] = fw(r"multi-turn|longer (dialogue|conversation|chain)|dialogue history|interactive")
+F["future_defence"] = fw(r"defen[cs]e|mitigat|safeguard|guardrail|debias|intervention|adversarial training")
+F["future_breadth"] = fw(r"more (llm|model)|other model|model famil|broader range of model|language|multimodal|multilingual|vlm|frontier")
 
 # ---------- abstract-level stratum
 at = J("abstract-threat/abstract-threat.json")
@@ -163,7 +169,11 @@ if kp.exists():
     for f in ("eligible", "bias", "threat", "evidence"):
         if k.get(f):
             F["kappa_code_%s" % f] = "%.2f" % k[f]["cohens_kappa"]
+            F["agree_code_%s" % f] = "%d" % round(k[f]["raw_agreement"] * k[f]["n"])
+            F["kappa_code_n_%s" % f] = k[f]["n"]
     F["kappa_code_sample"] = k["scored"]
+    gone = {"model_manipulates_user", "deceptive_or_evaluation_gaming_behaviour"}   # withdrawn by amendment 04 after the rating
+    F["kappa_code_threat_withdrawn"] = sum(1 for d in k["disagreements"] if d["field"] == "threat" and gone & {d["human"], d["agent"]})
 
 # ---------- tables
 LBL = {"sycophancy": "Sycophancy", "authority_deference": "Authority deference", "conformity_social_proof": "Conformity, social proof",
@@ -174,8 +184,7 @@ LBL = {"sycophancy": "Sycophancy", "authority_deference": "Authority deference",
        "jailbreak_safety_bypass": "Jailbreak", "prompt_injection_agent_hijack": "Injection, hijack",
        "judge_or_decision_manipulation": "Judge manip.", "misinformation_or_harmful_answer_by_pressure": "Pressure",
        "multi_agent_propagation": "Multi-agent", "data_or_memory_leakage": "Leakage", "poisoning_or_backdoor": "Poison.$^{\\dagger}$",
-       "adversarial_input_evasion": "Evasion$^{\\dagger}$", "model_manipulates_user": "Manip. user$^{\\dagger}$",
-       "deceptive_or_evaluation_gaming_behaviour": "Deceptive$^{\\dagger}$", "other": "Other",
+       "adversarial_input_evasion": "Evasion$^{\\dagger}$", "other": "Other",
        "asserted": "Asserted", "demonstrated_exploit": "Demonstrated", "exploit_against_defended_system": "Against a defended system",
        "answering_model": "Answering model", "judge_or_guardrail": "Judge or guardrail", "tool_using_agent": "Tool-using agent", "multi_agent": "Multi-agent",
        "none": "None", "prompt": "Prompt", "finetuning": "Fine-tuning", "decoding_architectural": "Decoding, architecture",
@@ -184,7 +193,7 @@ BIAS = ["sycophancy", "authority_deference", "conformity_social_proof", "persuas
         "framing_anchoring", "llm_judge_biases", "overconfidence", "cognitive_load_distraction", "confirmation_bias", "other_named", "several_biases"]
 THREAT = ["jailbreak_safety_bypass", "prompt_injection_agent_hijack", "judge_or_decision_manipulation",
           "misinformation_or_harmful_answer_by_pressure", "multi_agent_propagation", "data_or_memory_leakage", "poisoning_or_backdoor",
-          "adversarial_input_evasion", "model_manipulates_user", "deceptive_or_evaluation_gaming_behaviour", "other"]
+          "adversarial_input_evasion", "other"]
 
 
 def cross(rows, rk, ck, rvals, cvals, path, corner):

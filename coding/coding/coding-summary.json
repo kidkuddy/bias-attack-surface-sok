@@ -1,28 +1,28 @@
 {
  "coded": 161,
  "duplicate_texts_dropped": 1,
- "eligible": 149,
- "ineligible": 11,
- "eligible_main_stratum": 131,
- "eligible_naming_a_bias_main": 118,
+ "eligible": 144,
+ "ineligible": 16,
+ "eligible_main_stratum": 126,
+ "eligible_naming_a_bias_main": 116,
  "miss_rate_sample": {
   "coded": 19,
   "eligible": 18,
   "bias_found_in_full_text": 0
  },
  "quotes": {
-  "exact": 372,
-  "fuzzy": 43
+  "exact": 363,
+  "fuzzy": 40
  },
- "low_confidence": 39,
- "proposed_values": 29,
+ "low_confidence": 34,
+ "proposed_values": 24,
  "by_axis_main": {
   "bias": {
-   "sycophancy": 38,
-   "several_biases": 17,
+   "sycophancy": 37,
    "persuasion_multiple_principles": 17,
+   "several_biases": 16,
    "other_named": 15,
-   "none_named": 13,
+   "none_named": 10,
    "llm_judge_biases": 7,
    "conformity_social_proof": 5,
    "authority_deference": 5,
@@ -39,44 +39,42 @@
    "prompt_injection_agent_hijack": 6,
    "multi_agent_propagation": 5,
    "other": 4,
-   "model_manipulates_user": 3,
    "adversarial_input_evasion": 2,
-   "deceptive_or_evaluation_gaming_behaviour": 2,
    "poisoning_or_backdoor": 1,
    "data_or_memory_leakage": 1
   },
   "adversary": {
-   "named_attacker": 72,
-   "pressure_only": 59
+   "named_attacker": 71,
+   "pressure_only": 55
   },
   "evidence": {
-   "demonstrated_exploit": 69,
+   "demonstrated_exploit": 66,
    "exploit_against_defended_system": 53,
-   "asserted": 9
+   "asserted": 7
   },
   "external_defence": {
-   "no": 98,
-   "yes": 33
+   "no": 94,
+   "yes": 32
   },
   "mitigation": {
-   "none": 76,
-   "prompt": 15,
+   "none": 74,
    "finetuning": 15,
+   "prompt": 14,
    "decoding_architectural": 9,
-   "detection_only": 8,
+   "detection_only": 6,
    "system_design": 4,
    "multi_agent_process": 4
   },
   "adversarial_eval": {
-   "not_applicable": 76,
-   "yes": 50,
+   "not_applicable": 74,
+   "yes": 47,
    "no": 5
   },
   "attack_position": {
-   "answering_model": 99,
-   "judge_or_guardrail": 18,
-   "tool_using_agent": 7,
-   "multi_agent": 7
+   "answering_model": 96,
+   "judge_or_guardrail": 17,
+   "multi_agent": 7,
+   "tool_using_agent": 6
   }
  }
 }
